@@ -1,0 +1,2012 @@
+{
+  "week": "2026-W47",
+  "generated_at": "2026-11-16T07:40:30.547781Z",
+  "topics": [
+    {
+      "id": "causal-inference",
+      "name": "Causal Inference",
+      "papers": [
+        {
+          "title": "Association between diagnosis to treatment interval and survival outcomes in diffuse large B-cell lymphoma using a causal inference approach",
+          "authors": [
+            "Adugnaw Zeleke Alem",
+            "Itismita Mohanty",
+            "Nalini Kant Pati",
+            "Cameron J. Wellard",
+            "Eliza Chung",
+            "Eliza Anne Hawkes",
+            "Zoe McQuilten",
+            "Erica M. Wood",
+            "Stephen Opat",
+            "Theophile Niyonsenga"
+          ],
+          "author_details": [
+            {
+              "name": "Adugnaw Zeleke Alem",
+              "affiliations": [
+                "University of Canberra",
+                "University of Gondar"
+              ]
+            },
+            {
+              "name": "Itismita Mohanty",
+              "affiliations": [
+                "University of Canberra"
+              ]
+            },
+            {
+              "name": "Nalini Kant Pati",
+              "affiliations": [
+                "Australian National University",
+                "University of Canberra",
+                "Canberra Hospital"
+              ]
+            },
+            {
+              "name": "Cameron J. Wellard",
+              "affiliations": [
+                "Monash University"
+              ]
+            },
+            {
+              "name": "Eliza Chung",
+              "affiliations": [
+                "Monash University"
+              ]
+            },
+            {
+              "name": "Eliza Anne Hawkes",
+              "affiliations": [
+                "Austin Health",
+                "Olivia Newton-John Cancer Research Institute",
+                "Monash University"
+              ]
+            },
+            {
+              "name": "Zoe McQuilten",
+              "affiliations": [
+                "Alfred Health",
+                "Monash University"
+              ]
+            },
+            {
+              "name": "Erica M. Wood",
+              "affiliations": [
+                "Monash University"
+              ]
+            },
+            {
+              "name": "Stephen Opat",
+              "affiliations": [
+                "Monash University"
+              ]
+            },
+            {
+              "name": "Theophile Niyonsenga",
+              "affiliations": [
+                "University of Canberra"
+              ]
+            }
+          ],
+          "keywords": [
+            "diffuse large B-cell lymphoma",
+            "diagnosis-to-treatment interval",
+            "survival outcomes",
+            "treatment delay",
+            "causal inference",
+            "prognostic factors"
+          ],
+          "journal": "Scientific Reports",
+          "published": "2026-11-14",
+          "abstract": "Timely care is an important aspect of health care quality, particularly for aggressive malignancies like diffuse large B-cell lymphoma (DLBCL). However, the prognostic impact of diagnosis-to-treatment interval (DTI) in DLBCL remains inconclusive. Thus, we evaluated the impact of DTI on survival outcomes using causal inference methods. A total of 2610 DLBCL patients treated with immunochemotherapy from the Lymphoma and Related Diseases Registry were included. Inverse probability of treatment weighting (IPTW) based on propensity scores estimated via generalized boosted models was applied to adjust for differences in adverse prognostic factors between DTI cohorts. The median DTI was 15 days, with an interquartile range of 8–28 days. Patients who received treatment within 14 days had adverse clinical characteristics, including stage III/IV, poor performance status, elevated LDH, B-symptoms, bulk disease, > 1 extranodal sites involved and anaemia. In univariable analyses, shorter DTI (≤ 14 days) was associated with worse overall survival (OS) and progression-free survival (PFS). However, after IPTW adjustment, shorter DTI was significantly associated with improved OS (adjusted hazard ratio = 0.68; 95% CI: 0.52, 0.88). our study suggest that short DTI should be interpreted primarily as a marker of disease severity rather than as an adverse prognostic factor itself.",
+          "url": "https://doi.org/10.1038/s41598-026-78239-1",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1038/s41598-026-78239-1",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Association between diagnosis to treatment interval and survival outcomes in diffuse large B-cell lymphoma using a causal inference approach",
+            "method": "Timely care is an important aspect of health care quality, particularly for aggressive malignancies like diffuse large B-cell lymphoma (DLBCL). However, the prognostic impact of diagnosis-to-treatment interval (DTI) in DLBCL remains inconcl",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Does Increasing Government Spending on Tertiary Education Provide a Return on Investment? A Bayesian Causal Inference Analysis",
+          "authors": [
+            "Andrew C. Parnell"
+          ],
+          "author_details": [
+            {
+              "name": "Andrew C. Parnell",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "stat.AP",
+            "stat.CO",
+            "stat.ME"
+          ],
+          "journal": null,
+          "published": "2026-11-13",
+          "abstract": "When a government increases public spending on tertiary (university) education, does it provide a positive fiscal return on investment once general economic growth is separated out? Cross-country data make this hard to answer because growing economies naturally collect more tax, international ratios divide per-student spending by GDP per person and student headcount, and cohorts take years to graduate. We assemble a five-year panel of 121 countries (1985-2024) and fit continuous-treatment Multivariate Bayesian Causal Forests that model four tax changes jointly whilst adjusting for starting conditions, predicted funding, and follow-up economic growth. A +10 percentage-point (pp) increase in per-student university spending (% of GDP per person) shifts the tax mix toward direct income and profit taxation by +0.36 pp after 5 years (93% probability of a positive effect) and +0.71 pp after 10 years (96% probability). Overall tax-to-GDP takes a decade to respond as cohorts graduate: 10-year total non-resource tax rises by +0.24 pp of GDP (89% probability) and direct income tax by +0.12 pp (90% probability) per +10 pp of per-student spending, by +0.37 pp (100% probability) after five-year within-country funding increases, and by +0.22 pp in total tax (95% probability) and +0.15 pp in direct income tax (98% probability) per +25% increase in real PPP dollars per student. Comparing one entering cohort's degree cost against its 40-year career tax payments shows a typical three- to five-fold total tax return in high-income economies (EUR 2.37 billion in Ireland returning EUR 9.66 billion in total tax with a 77% probability of net profit and EUR 2.87 billion in direct income tax, or EUR 11.55 billion in the UK returning EUR 58.33 billion), whereas expanding the university budget without protecting spending per student yields no return.",
+          "url": "https://arxiv.org/abs/2611.18086v1",
+          "arxiv_id": "2611.18086v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Does Increasing Government Spending on Tertiary Education Provide a Return on Investment? A Bayesian Causal Inference Analysis",
+            "method": "When a government increases public spending on tertiary (university) education, does it provide a positive fiscal return on investment once general economic growth is separated out? Cross-country data make this hard to answer because growin",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Optimizing Feature Selection in Causal Inference: A Three-Stage Computational Framework for Unbiased Estimation",
+          "authors": [
+            "Tianyu Yang",
+            "Md. Noor‐E‐Alam"
+          ],
+          "author_details": [
+            {
+              "name": "Tianyu Yang",
+              "affiliations": [
+                "Northeastern University"
+              ]
+            },
+            {
+              "name": "Md. Noor‐E‐Alam",
+              "affiliations": [
+                "Northeastern University"
+              ]
+            }
+          ],
+          "keywords": [
+            "feature selection",
+            "causal inference",
+            "causal effect estimation",
+            "propensity score matching",
+            "bias-variance trade-off",
+            "balancing",
+            "large-scale datasets"
+          ],
+          "journal": "IISE Transactions",
+          "published": "2026-11-13",
+          "abstract": "Feature selection is an important but challenging task in causal inference for obtaining unbiased estimates of causal quantities. Properly selected features in causal inference not only significantly reduce the time for matching algorithms but, more importantly, reduce the bias and variance when estimating causal quantities. When feature selection techniques are applied in causal inference, the crucial criterion is to select variables that, when used for matching, can achieve an unbiased and robust estimation of causal quantities. Recent research suggests that balancing only on treatment-associated variables introduces bias while balancing on spurious variables increases variance. To address this issue, we propose an enhanced three-stage framework that demonstrates significant improvements in selecting the desired subset of variables compared to the state-of-the-art feature selection framework for causal inference, resulting in lower bias and variance in estimating causal quantities. We evaluated our proposed framework using state-of-the-art synthetic datasets across various settings and observed superior performance with reasonable computational cost, demonstrating scalability for large-scale datasets. Finally, to demonstrate the applicability of our proposed methodology using large-scale real-world data, we evaluated our framework on several real-world public datasets.",
+          "url": "https://doi.org/10.1080/24725854.2026.2762135",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1080/24725854.2026.2762135",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Optimizing Feature Selection in Causal Inference: A Three-Stage Computational Framework for Unbiased Estimation",
+            "method": "Feature selection is an important but challenging task in causal inference for obtaining unbiased estimates of causal quantities. Properly selected features in causal inference not only significantly reduce the time for matching algorithms ",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Supporting data for “On the applications of causal inference and survival analyses”",
+          "authors": [
+            "Yue Yat Harrison Cheung"
+          ],
+          "author_details": [
+            {
+              "name": "Yue Yat Harrison Cheung",
+              "affiliations": [
+                "University of Hong Kong"
+              ]
+            }
+          ],
+          "keywords": [
+            "causal inference",
+            "survival analysis",
+            "online learning",
+            "face-to-face teaching",
+            "COVID-19 pandemic",
+            "single-sex schooling",
+            "sexual orientation",
+            "sex differences in longevity"
+          ],
+          "journal": "Hong Kong University",
+          "published": "2026-11-13",
+          "abstract": "The datasets are associated with the following projects that were completed during my part-time PhD study. The first project is entitled “A randomized controlled experiment for comparing face-to-face and online teaching during COVID-19 pandemic”, and its associated dataset is in the “Education Paper” subfolder. The second project is entitled “Discovering the causal effect of single-sex schooling on sexual orientation”, and its associated datasets are in the “Single-sex Schooling Paper” subfolder. The third project is entitled “Causal lifetime analysis for sex differential in longevity”, and its associated datasets are in the “Longevity Paper” subfolder.",
+          "url": "https://doi.org/10.25442/hku.34279422",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.25442/hku.34279422",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Supporting data for “On the applications of causal inference and survival analyses”",
+            "method": "The datasets are associated with the following projects that were completed during my part-time PhD study. The first project is entitled “A randomized controlled experiment for comparing face-to-face and online teaching during COVID-19 pand",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "From More to Better: Causal Inference and Digital Experimentation in the Age of AI",
+          "authors": [
+            "Winston Chou",
+            "Mårten Schultzberg",
+            "Lo-Hua Yuan",
+            "Wenjing Zheng",
+            "Avi Feller",
+            "David Holtz",
+            "Widad Machmouchi",
+            "Sven Schmit",
+            "Gagan Bhat",
+            "Simon Ejdemyr",
+            "Veronica Hannan",
+            "Amy Hartwig",
+            "Mahnaz Islam",
+            "Nathan Kallus",
+            "Jeremy Karp",
+            "Kyle Kretschman",
+            "Hannah Li",
+            "James McQueen",
+            "Evan Miller",
+            "Nicolas Stier",
+            "Sean Taylor"
+          ],
+          "author_details": [
+            {
+              "name": "Winston Chou",
+              "affiliations": []
+            },
+            {
+              "name": "Mårten Schultzberg",
+              "affiliations": []
+            },
+            {
+              "name": "Lo-Hua Yuan",
+              "affiliations": []
+            },
+            {
+              "name": "Wenjing Zheng",
+              "affiliations": []
+            },
+            {
+              "name": "Avi Feller",
+              "affiliations": []
+            },
+            {
+              "name": "David Holtz",
+              "affiliations": []
+            },
+            {
+              "name": "Widad Machmouchi",
+              "affiliations": []
+            },
+            {
+              "name": "Sven Schmit",
+              "affiliations": []
+            },
+            {
+              "name": "Gagan Bhat",
+              "affiliations": []
+            },
+            {
+              "name": "Simon Ejdemyr",
+              "affiliations": []
+            },
+            {
+              "name": "Veronica Hannan",
+              "affiliations": []
+            },
+            {
+              "name": "Amy Hartwig",
+              "affiliations": []
+            },
+            {
+              "name": "Mahnaz Islam",
+              "affiliations": []
+            },
+            {
+              "name": "Nathan Kallus",
+              "affiliations": []
+            },
+            {
+              "name": "Jeremy Karp",
+              "affiliations": []
+            },
+            {
+              "name": "Kyle Kretschman",
+              "affiliations": []
+            },
+            {
+              "name": "Hannah Li",
+              "affiliations": []
+            },
+            {
+              "name": "James McQueen",
+              "affiliations": []
+            },
+            {
+              "name": "Evan Miller",
+              "affiliations": []
+            },
+            {
+              "name": "Nicolas Stier",
+              "affiliations": []
+            },
+            {
+              "name": "Sean Taylor",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "cs.AI",
+            "stat.AP"
+          ],
+          "journal": null,
+          "published": "2026-11-12",
+          "abstract": "Artificial intelligence (AI) is quickly expanding the capacity of organizations to produce and analyze data. We argue that this expansion shifts the leverage of data scientists from performing individual analyses to assessing the credibility and importance of findings and determining when evidence generalizes across contexts. Drawing on a roundtable of academic researchers and industry practitioners, we examine three ways in which data scientists who work on causal inference and experimentation can help organizations turn more analytical capacity into better decisions: preserving and accumulating the learning value of experimentation beyond individual tests; choosing and combining experimental, observational, and synthetic evidence; and ensuring evaluation keeps pace with AI as its capabilities and uses evolve. In each area, we distinguish established practice from open questions. We conclude with implications for the training and practice of data science and for organizations.",
+          "url": "https://arxiv.org/abs/2611.16335v1",
+          "arxiv_id": "2611.16335v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: From More to Better: Causal Inference and Digital Experimentation in the Age of AI",
+            "method": "Artificial intelligence (AI) is quickly expanding the capacity of organizations to produce and analyze data. We argue that this expansion shifts the leverage of data scientists from performing individual analyses to assessing the credibilit",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Neural mechanisms of Bayesian causal inference in audiovisual speech perception",
+          "authors": [
+            "Chenjie Dong",
+            "Suiping Wang"
+          ],
+          "author_details": [
+            {
+              "name": "Chenjie Dong",
+              "affiliations": []
+            },
+            {
+              "name": "Suiping Wang",
+              "affiliations": [
+                "South China Normal University"
+              ]
+            }
+          ],
+          "keywords": [
+            "audiovisual speech perception",
+            "Bayesian causal inference",
+            "multimodal integration",
+            "neural mechanisms",
+            "causal structure",
+            "audiovisual integration",
+            "brain networks",
+            "language processing",
+            "computational neuroscience"
+          ],
+          "journal": "Advances in Psychological Science",
+          "published": "2026-11-12",
+          "abstract": "摘要： 视听言语感知是人类特有的、重要的多模态信息处理能力, 是语言领域与感知觉领域高度交叉的研究主题。目前, 对视听言语感知的计算神经机制研究仍处于起步阶段。其中关键的科学问题是“人脑如何从模态特异的听觉信号和视觉信号中形成超模态语义表征”。围绕该问题, 我们设计了两项研究。研究一旨在从视听加工操作和视听信息表征两个角度, 界定视听言语感知大脑网络的核心脑区。研究二基于贝叶斯因果推断理论, 聚焦言语信号中不同抽象水平的视听关系, 考察人脑如何根据视听关系所反映的因果结构, 灵活地整合视听言语信号。研究成果将深化对人脑多模态信息整合机理的认识, 拓展对语言处理机制的理解; 对于开发符合人类心智规律的多模态人工智能交流系统有独特的启发价值。",
+          "url": "https://doi.org/10.3724/sp.j.1042.2027.0271",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.3724/sp.j.1042.2027.0271",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Neural mechanisms of Bayesian causal inference in audiovisual speech perception",
+            "method": "摘要： 视听言语感知是人类特有的、重要的多模态信息处理能力, 是语言领域与感知觉领域高度交叉的研究主题。目前, 对视听言语感知的计算神经机制研究仍处于起步阶段。其中关键的科学问题是“人脑如何从模态特异的听觉信号和视觉信号中形成超模态语义表征”。围绕该问题, 我们设计了两项研究。研究一旨在从视听加工操作和视听信息表征两个角度, 界定视听言语感知大脑网络的核心脑区。研究二基于贝叶斯因果推断理论, 聚焦言语信号中不同抽象水平的视听关系, 考察人脑如何根据视听关系所反映的因果结构, ",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Socioeconomic drivers of physical morbidity across U.S. counties: a spatial causal inference approach",
+          "authors": [
+            "Ranadeep Daw",
+            "Hunter Evans",
+            "Indrabati Bhattacharya"
+          ],
+          "author_details": [
+            {
+              "name": "Ranadeep Daw",
+              "affiliations": [
+                "University of West Florida"
+              ]
+            },
+            {
+              "name": "Hunter Evans",
+              "affiliations": [
+                "University of West Florida"
+              ]
+            },
+            {
+              "name": "Indrabati Bhattacharya",
+              "affiliations": [
+                "Florida State University"
+              ]
+            }
+          ],
+          "keywords": [
+            "socioeconomic determinants of health",
+            "physical morbidity",
+            "spatial autocorrelation",
+            "doubly robust estimation",
+            "generalized propensity score",
+            "continuous treatment"
+          ],
+          "journal": "Journal of Geographical Systems",
+          "published": "2026-11-11",
+          "abstract": "",
+          "url": "https://doi.org/10.1007/s10109-026-00526-2",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1007/s10109-026-00526-2",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Socioeconomic drivers of physical morbidity across U.S. counties: a spatial causal inference approach",
+            "method": "The source did not provide an abstract.",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Leveraging Mendelian Randomisation for Causal Inference in Endodontics",
+          "authors": [
+            "Yiran Wang",
+            "Bo-Tsung Wu",
+            "Lu Liu",
+            "Fan Yang",
+            "Y. Peng",
+            "Yubin Cao",
+            "Dingming Huang",
+            "Nasir Zeeshan Bashir"
+          ],
+          "author_details": [
+            {
+              "name": "Yiran Wang",
+              "affiliations": [
+                "Sichuan University",
+                "State Key Laboratory of Oral Diseases"
+              ]
+            },
+            {
+              "name": "Bo-Tsung Wu",
+              "affiliations": [
+                "Sichuan University",
+                "State Key Laboratory of Oral Diseases"
+              ]
+            },
+            {
+              "name": "Lu Liu",
+              "affiliations": [
+                "Sichuan University",
+                "State Key Laboratory of Oral Diseases"
+              ]
+            },
+            {
+              "name": "Fan Yang",
+              "affiliations": [
+                "University of Hong Kong"
+              ]
+            },
+            {
+              "name": "Y. Peng",
+              "affiliations": [
+                "Sichuan University",
+                "State Key Laboratory of Oral Diseases"
+              ]
+            },
+            {
+              "name": "Yubin Cao",
+              "affiliations": [
+                "Sichuan University",
+                "State Key Laboratory of Oral Diseases"
+              ]
+            },
+            {
+              "name": "Dingming Huang",
+              "affiliations": [
+                "Sichuan University",
+                "State Key Laboratory of Oral Diseases"
+              ]
+            },
+            {
+              "name": "Nasir Zeeshan Bashir",
+              "affiliations": [
+                "University of Cambridge",
+                "MRC Biostatistics Unit"
+              ]
+            }
+          ],
+          "keywords": [
+            "Mendelian randomization",
+            "endodontic disease",
+            "causal inference",
+            "horizontal pleiotropy",
+            "colocalization",
+            "exclusion restriction",
+            "confounding",
+            "reverse causality",
+            "replication",
+            "biological plausibility"
+          ],
+          "journal": "International Endodontic Journal",
+          "published": "2026-11-10",
+          "abstract": "BACKGROUND: Endodontic diseases have been linked to many potential risk factors and systemic conditions. However, observational associations may reflect sources of bias such as confounding and reverse causality. Mendelian randomisation (MR) can strengthen causal inference, although its assumptions require scrutiny. OBJECTIVES: To provide an overview of MR in endodontic research and synthesise evidence specifically on causal relationships of endodontic diseases. METHOD: PubMed/MEDLINE, Web of Science and Scopus were searched to May 2026. The narrative component established MR's conceptual and analytical framework, including core assumptions, MR designs, data sources, instrument selection, estimators, diagnostics, implementation and appraisal of MR evidence. Original MR studies involving endodontic diseases were identified and compared by phenotype, data source, direction, estimates, replication and assumption support. RESULTS: The narrative part of the review mapped MR from formulation of a causal question and basic principles to credibility assessment, emphasising the distinction between statistical robustness and biological validity when interpreting causal claims. The systematic search identified 10 studies (2023-2025). Rheumatoid arthritis liability showed the most consistent positive association with endodontic outcomes, but effects were biologically non-specific and unreplicated. Other systemic exposures were mainly null, heterogeneous, borderline or unreplicated; evidence that endodontic disease causes systemic outcomes was limited to isolated findings, including a single lacunar-stroke analysis. Core assumption appraisal showed that instrument relevance was generally well supported from a solely statistical perspective, with most studies using genome-wide instrument selection, reporting strength metrics and drawing on large GWAS datasets. Independence was also addressed in many analyses through ancestry matching, linkage disequilibrium control and confounder screening. The principal limitation concerned exclusion restriction: shared biological pathways and broad pulp and periapical phenotypes often weakened biological specificity and plausibility, while absent colocalisation, relaxed or sparse instrument selection and limited replication left horizontal pleiotropy unresolved. CONCLUSION: MR offers a valuable framework for generating and testing causal hypotheses in endodontics, but current evidence does not definitively establish broad causal effects between endodontic disease and systemic health. Progress depends on biologically justified instrument selection, larger and more diverse GWAS, clinically validated phenotypes, independent replication, colocalisation, advanced MR designs, triangulation with non-genetic evidence and transparent reporting.",
+          "url": "https://doi.org/10.1111/iej.70303",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1111/iej.70303",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Leveraging Mendelian Randomisation for Causal Inference in Endodontics",
+            "method": "BACKGROUND: Endodontic diseases have been linked to many potential risk factors and systemic conditions. However, observational associations may reflect sources of bias such as confounding and reverse causality. Mendelian randomisation (MR)",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ope",
+      "name": "Off-Policy Evaluation",
+      "papers": [
+        {
+          "title": "Variational Approach to Optimal IPS Estimator for Multi-logger Off-Policy Evaluation",
+          "authors": [
+            "Joon Suk Huh",
+            "Junghoon Seo"
+          ],
+          "author_details": [
+            {
+              "name": "Joon Suk Huh",
+              "affiliations": []
+            },
+            {
+              "name": "Junghoon Seo",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "cs.LG"
+          ],
+          "journal": null,
+          "published": "2026-11-09",
+          "abstract": "We study off-policy evaluation (OPE) in contextual bandits with data collected from multiple logging policies. Inverse propensity scoring (IPS) is a standard approach to OPE and extends naturally to the multi-logger setting. However, as highlighted by Agarwal et al. [2017], neither balanced nor weighted IPS consistently outperforms the other in this setting. We resolve this dilemma by deriving an optimal IPS estimator with sample-dependent weights that minimize variance subject to unbiasedness. Using a variational calculus approach, we obtain closed-form optimal weights, yielding an estimator that is unbiased and achieves asymptotically optimal variance within a generalized weighted-IPS estimator class. Instead of a reward model, the estimator needs only a $K\\times K$ matrix and a $K$-vector of moments, where $K$ is the number of logging policies, and we quantify how much efficiency this costs relative to the semiparametric oracle. Experiments on benchmark datasets show that our estimator generally improves on existing multi-logger IPS methods. We also extend our estimator to a doubly robust form by incorporating a conditional reward estimator. We compare the resulting DR extension with the semiparametrically efficient DR estimator of Kallus et al. [2021], both theoretically and empirically. We show that the two estimators achieve the same asymptotic variance when the conditional reward estimator is consistent, while our estimator can retain semiparametric efficiency under certain forms of reward misspecification. Empirically, the proposed DR estimator often achieves lower estimation error than the existing DR baseline.",
+          "url": "https://arxiv.org/abs/2611.11712v1",
+          "arxiv_id": "2611.11712v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Variational Approach to Optimal IPS Estimator for Multi-logger Off-Policy Evaluation",
+            "method": "We study off-policy evaluation (OPE) in contextual bandits with data collected from multiple logging policies. Inverse propensity scoring (IPS) is a standard approach to OPE and extends naturally to the multi-logger setting. However, as hig",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Variational Approach to Optimal IPS Estimator for Multi-logger Off-Policy Evaluation",
+          "authors": [
+            "Joon Suk Huh",
+            "Junghoon Seo"
+          ],
+          "author_details": [
+            {
+              "name": "Joon Suk Huh",
+              "affiliations": []
+            },
+            {
+              "name": "Junghoon Seo",
+              "affiliations": [
+                "University of Wisconsin–Madison"
+              ]
+            }
+          ],
+          "keywords": [
+            "off-policy evaluation",
+            "inverse propensity scoring",
+            "contextual bandits",
+            "calculus of variations",
+            "variance minimization",
+            "doubly robust estimation",
+            "semiparametric efficiency"
+          ],
+          "journal": "arXiv (Cornell University)",
+          "published": "2026-11-09",
+          "abstract": "We study off-policy evaluation (OPE) in contextual bandits with data collected from multiple logging policies. Inverse propensity scoring (IPS) is a standard approach to OPE and extends naturally to the multi-logger setting. However, as highlighted by Agarwal et al. [2017], neither balanced nor weighted IPS consistently outperforms the other in this setting. We resolve this dilemma by deriving an optimal IPS estimator with sample-dependent weights that minimize variance subject to unbiasedness. Using a variational calculus approach, we obtain closed-form optimal weights, yielding an estimator that is unbiased and achieves asymptotically optimal variance within a generalized weighted-IPS estimator class. Instead of a reward model, the estimator needs only a $K\\times K$ matrix and a $K$-vector of moments, where $K$ is the number of logging policies, and we quantify how much efficiency this costs relative to the semiparametric oracle. Experiments on benchmark datasets show that our estimator generally improves on existing multi-logger IPS methods. We also extend our estimator to a doubly robust form by incorporating a conditional reward estimator. We compare the resulting DR extension with the semiparametrically efficient DR estimator of Kallus et al. [2021], both theoretically and empirically. We show that the two estimators achieve the same asymptotic variance when the conditional reward estimator is consistent, while our estimator can retain semiparametric efficiency under certain forms of reward misspecification. Empirically, the proposed DR estimator often achieves lower estimation error than the existing DR baseline.",
+          "url": "https://arxiv.org/abs/2611.11712",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.48550/arxiv.2611.11712",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Variational Approach to Optimal IPS Estimator for Multi-logger Off-Policy Evaluation",
+            "method": "We study off-policy evaluation (OPE) in contextual bandits with data collected from multiple logging policies. Inverse propensity scoring (IPS) is a standard approach to OPE and extends naturally to the multi-logger setting. However, as hig",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "bureau-to-workout",
+          "authors": [
+            "Thanatchon Chongmankhong"
+          ],
+          "author_details": [
+            {
+              "name": "Thanatchon Chongmankhong",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "credit scoring",
+            "credit bureau data",
+            "debt workouts",
+            "debt resolution",
+            "reject inference",
+            "causal inference",
+            "doubly robust estimation",
+            "off-policy evaluation",
+            "credit risk modeling",
+            "synthetic data"
+          ],
+          "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+          "published": "2026-11-10",
+          "abstract": "Reference code for the preprint \"From Bureau to Workout: Credit Scoring and Causal Debt Resolution under Policy-Shaped Labels\". Credit-risk models learn from labels that the credit system itself produces: selection at approval, masking of arrears by a moratorium, and treatment by workout offers. The repository contains a credit-bureau simulator and an asset-management workout simulator that keep counterfactual outcomes, and an estimator for each mechanism: bureau-augmented reject inference, masking-aware delayed labels, and a cross-fitted DR-learner with budget-constrained offer policies and off-policy evaluation. All data are synthetic.",
+          "url": "https://doi.org/10.5281/zenodo.24102251",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.5281/zenodo.24102251",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 0.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: bureau-to-workout",
+            "method": "Reference code for the preprint \"From Bureau to Workout: Credit Scoring and Causal Debt Resolution under Policy-Shaped Labels\". Credit-risk models learn from labels that the credit system itself produces: selection at approval, masking of a",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "reinforcement-learning",
+      "name": "Reinforcement Learning",
+      "papers": [
+        {
+          "title": "Reinforcement Learning to Rank Using Coarse-grained Rewards",
+          "authors": [
+            "Yiteng Tu",
+            "Zhichao Xu",
+            "Tao Yang",
+            "Weihang Su",
+            "Yujia Zhou",
+            "Yiqun Liu",
+            "Qingyao Ai"
+          ],
+          "author_details": [
+            {
+              "name": "Yiteng Tu",
+              "affiliations": [
+                "Quan Cheng Laboratory",
+                "Tsinghua University"
+              ]
+            },
+            {
+              "name": "Zhichao Xu",
+              "affiliations": [
+                "University of Utah"
+              ]
+            },
+            {
+              "name": "Tao Yang",
+              "affiliations": [
+                "Amazon (United States)"
+              ]
+            },
+            {
+              "name": "Weihang Su",
+              "affiliations": [
+                "Tsinghua University"
+              ]
+            },
+            {
+              "name": "Yujia Zhou",
+              "affiliations": [
+                "Tsinghua University"
+              ]
+            },
+            {
+              "name": "Yiqun Liu",
+              "affiliations": [
+                "Tsinghua University"
+              ]
+            },
+            {
+              "name": "Qingyao Ai",
+              "affiliations": [
+                "Tsinghua University"
+              ]
+            }
+          ],
+          "keywords": [
+            "learning to rank",
+            "large language models",
+            "sample efficiency",
+            "reward variance",
+            "information retrieval"
+          ],
+          "journal": "ACM Transactions on Information Systems",
+          "published": "2026-11-12",
+          "abstract": "Learning to rank (LTR) plays a crucial role in various Information Retrieval (IR) tasks. Although supervised LTR methods based on fine-grained relevance labels (e.g., document-level annotations) have achieved significant success, their reliance on costly and potentially biased annotations limits scalability and alignment with realistic goals. In contrast, coarse-grained feedback signals, such as duration time and session-level engagement, are more accessible and affordable. Reinforcement Learning (RL) offers a promising framework to directly optimize these objectives using reward signals, but most existing Reinforcement Learning to Rank (RLTR) approaches suffer from high variance and low sample efficiency. Motivated by recent advances in large language models (LLMs), we re-examine the problem of RLTR with coarse-grained rewards and propose new RLTR methods based on widely used RL algorithms for LLMs. We systematically compare supervised learning and RL-based methods across various model architectures and coarse-grained reward functions on large-scale LTR benchmarks. Experimental results demonstrate that advanced RL methods can directly learn from coarse-grained rewards and outperform strong supervised learning baselines even with fine-grained labels. This shows the great potential of RLTR for metric-agnostic ranking optimization. We release our code at: https://github.com/StibiumT16/RLTR .",
+          "url": "https://doi.org/10.1145/3862850",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1145/3862850",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 7,
+          "score": 3.079,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Reinforcement Learning to Rank Using Coarse-grained Rewards",
+            "method": "Learning to rank (LTR) plays a crucial role in various Information Retrieval (IR) tasks. Although supervised LTR methods based on fine-grained relevance labels (e.g., document-level annotations) have achieved significant success, their reli",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "FlexMARL: Graph-Driven Rollout-Training Co-Design for LLM-Based Multi-Agent Reinforcement Learning",
+          "authors": [
+            "Zhida Jiang",
+            "Zhaolong Xing",
+            "Jiawei Lu",
+            "Yipei Niu",
+            "Qingyuan Sang",
+            "Liangxu Zhang",
+            "Wenquan Dai",
+            "Junhua Shu",
+            "Jiaxing Wang",
+            "Qiangyu Pei",
+            "Qiong Chen",
+            "Xinyu Liu",
+            "Fangming Liu",
+            "Han Ai",
+            "Zhen Chen",
+            "Ke Zhang"
+          ],
+          "author_details": [
+            {
+              "name": "Zhida Jiang",
+              "affiliations": [
+                "Jingdong (China)"
+              ]
+            },
+            {
+              "name": "Zhaolong Xing",
+              "affiliations": [
+                "Jingdong (China)"
+              ]
+            },
+            {
+              "name": "Jiawei Lu",
+              "affiliations": [
+                "Jingdong (China)"
+              ]
+            },
+            {
+              "name": "Yipei Niu",
+              "affiliations": [
+                "Huawei Technologies (China)"
+              ]
+            },
+            {
+              "name": "Qingyuan Sang",
+              "affiliations": [
+                "Jingdong (China)"
+              ]
+            },
+            {
+              "name": "Liangxu Zhang",
+              "affiliations": [
+                "Jingdong (China)"
+              ]
+            },
+            {
+              "name": "Wenquan Dai",
+              "affiliations": [
+                "Huawei Technologies (China)"
+              ]
+            },
+            {
+              "name": "Junhua Shu",
+              "affiliations": [
+                "Jingdong (China)"
+              ]
+            },
+            {
+              "name": "Jiaxing Wang",
+              "affiliations": [
+                "Jingdong (China)"
+              ]
+            },
+            {
+              "name": "Qiangyu Pei",
+              "affiliations": [
+                "Huawei Technologies (China)"
+              ]
+            },
+            {
+              "name": "Qiong Chen",
+              "affiliations": [
+                "Huawei Technologies (China)"
+              ]
+            },
+            {
+              "name": "Xinyu Liu",
+              "affiliations": [
+                "Huawei Technologies (China)"
+              ]
+            },
+            {
+              "name": "Fangming Liu",
+              "affiliations": [
+                "Huazhong University of Science and Technology"
+              ]
+            },
+            {
+              "name": "Han Ai",
+              "affiliations": [
+                "Jingdong (China)"
+              ]
+            },
+            {
+              "name": "Zhen Chen",
+              "affiliations": [
+                "Jingdong (China)"
+              ]
+            },
+            {
+              "name": "Ke Zhang",
+              "affiliations": [
+                "Jingdong (China)"
+              ]
+            }
+          ],
+          "keywords": [
+            "multi-agent reinforcement learning",
+            "load balancing",
+            "on-demand resource allocation",
+            "agent communication",
+            "training infrastructure"
+          ],
+          "journal": null,
+          "published": "2026-11-14",
+          "abstract": "Despite algorithm-level innovations for multi-agent reinforcement learning (MARL), the underlying infrastructure for large-scale MARL remains underexplored. Existing training frameworks primarily optimize for single-agent scenarios and fail to capture the graph-structured nature of MARL. This fundamental mismatch leads to three MARL-specific challenges: topology-induced rollout skew, critical path synchronization barriers, and dynamic training demand. To bridge this gap, we propose FlexMARL, a graph-driven rollout-training co-designed framework for large-scale LLM-based MARL. FlexMARL introduces the multi-agent execution graph (MEG) and materializes the intermediate representation as the MEG Store, which provides decentralized multi-table storage and serves as the data hub for system components. Built around the MEG Store, the Rollout Engine develops dependency parallel sampling with hierarchical load balancing, which reduces inference latency and balances intra-agent/inter-agent loads. The Joint Orchestrator exploits an agent-level asynchronous pipeline to mitigate the critical path synchronization barriers while maintaining consistency. The Training Engine achieves on-demand resource allocation by collectively managing training processes for individual agents. The training states of different agents are swapped via location-agnostic communication APIs. Empirical results on a production cluster demonstrate that FlexMARL achieves up to 7.3x speedup and improves hardware utilization by up to 5.6x compared to existing frameworks.",
+          "url": "https://doi.org/10.1145/3828523.3857118",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1145/3828523.3857118",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 4,
+          "score": 2.609,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: FlexMARL: Graph-Driven Rollout-Training Co-Design for LLM-Based Multi-Agent Reinforcement Learning",
+            "method": "Despite algorithm-level innovations for multi-agent reinforcement learning (MARL), the underlying infrastructure for large-scale MARL remains underexplored. Existing training frameworks primarily optimize for single-agent scenarios and fail",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "ReasoningBomb: A Stealthy Denial-of-Service Attack by Inducing Pathologically Long Reasoning in Large Reasoning Models",
+          "authors": [
+            "Xiaogeng Liu",
+            "Xinyan Wang",
+            "Yechao Zhang",
+            "Sanjay Kariyappa",
+            "Chong Xiang",
+            "Muhao Chen",
+            "G. Edward Suh",
+            "Chaowei Xiao"
+          ],
+          "author_details": [
+            {
+              "name": "Xiaogeng Liu",
+              "affiliations": [
+                "Johns Hopkins University"
+              ]
+            },
+            {
+              "name": "Xinyan Wang",
+              "affiliations": [
+                "University of Wisconsin–Madison"
+              ]
+            },
+            {
+              "name": "Yechao Zhang",
+              "affiliations": [
+                "Nanyang Technological University"
+              ]
+            },
+            {
+              "name": "Sanjay Kariyappa",
+              "affiliations": [
+                "Nvidia (United States)"
+              ]
+            },
+            {
+              "name": "Chong Xiang",
+              "affiliations": [
+                "Nvidia (United States)"
+              ]
+            },
+            {
+              "name": "Muhao Chen",
+              "affiliations": [
+                "University of California, Davis"
+              ]
+            },
+            {
+              "name": "G. Edward Suh",
+              "affiliations": [
+                "Cornell University",
+                "Nvidia (United States)"
+              ]
+            },
+            {
+              "name": "Chaowei Xiao",
+              "affiliations": [
+                "Johns Hopkins University",
+                "Nvidia (United States)"
+              ]
+            }
+          ],
+          "keywords": [
+            "denial-of-service attacks",
+            "large reasoning models",
+            "inference cost",
+            "stealthy attacks",
+            "distribution shift detection",
+            "reinforcement learning",
+            "Group Relative Policy Optimization",
+            "KL regularization",
+            "token budget",
+            "amplification ratio",
+            "attack detection evasion",
+            "large language models"
+          ],
+          "journal": "ACM SIGSAC Conference on Computer and Communications Security (CCS)",
+          "published": "2026-11-12",
+          "abstract": "Large reasoning models (LRMs) extend large language models with explicit multi-step reasoning traces, but this capability introduces a new class of prompt-induced inference-time denial-of-service (PI-DoS) attacks that exploit the high computational cost of reasoning. We first formalize inference cost for LRMs and define PI-DoS, then prove that any practical PI-DoS attack should satisfy three properties: (i) a high amplification ratio, where each query induces a disproportionately long reasoning trace relative to its own length; (ii) stealthiness, in which prompts and responses remain on the natural language manifold and evade distribution shift detectors; and (iii) optimizability, in which the attack supports efficient optimization without being slowed by its own success. Under this framework, we present ReasoningBomb, a reinforcement-learning-based PI-DoS framework that trains a large reasoning-model attacker to generate short natural prompts that drive victim LRMs into pathologically long and often effectively non-terminating reasoning. ReasoningBomb uses a two-stage pipeline that combines supervised fine-tuning under a strict token budget with GRPO-based reinforcement learning with KL regularization, guided by a constant-time surrogate reward computed from victim model hidden states via a lightweight MLP that predicts expected reasoning trace length, combined with a diversity reward that encourages varied attack strategies. Across seven open-source models (including LLMs and LRMs) and three commercial LRMs, ReasoningBomb induces 18,759 completion tokens on average and 19,263 reasoning tokens on average across reasoning models. It outperforms the runner-up baseline by 35% in completion tokens and 38% in reasoning tokens, while inducing 6–7× more tokens than benign queries and achieving 286.7× input-to-output amplification ratio averaged across all samples. Additionally, our method achieves 99.8% bypass rate on input-based detection, 98.7% on output-based detection, and 98.4% against strict dual-stage joint detection.",
+          "url": "https://doi.org/10.1145/3830454.3832659",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1145/3830454.3832659",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 9,
+          "score": 2.303,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: ReasoningBomb: A Stealthy Denial-of-Service Attack by Inducing Pathologically Long Reasoning in Large Reasoning Models",
+            "method": "Large reasoning models (LRMs) extend large language models with explicit multi-step reasoning traces, but this capability introduces a new class of prompt-induced inference-time denial-of-service (PI-DoS) attacks that exploit the high compu",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Less Effort, Shorter Proofs: Reinforcement Learning for Security Protocol Analysis in Tamarin",
+          "authors": [
+            "Matthias Cosler",
+            "Cas J. F. Cremers",
+            "Bernd Finkbeiner",
+            "Mohamed Ghanem",
+            "Niklas Medinger"
+          ],
+          "author_details": [
+            {
+              "name": "Matthias Cosler",
+              "affiliations": [
+                "Helmholtz Center for Information Security"
+              ]
+            },
+            {
+              "name": "Cas J. F. Cremers",
+              "affiliations": [
+                "Helmholtz Center for Information Security"
+              ]
+            },
+            {
+              "name": "Bernd Finkbeiner",
+              "affiliations": [
+                "Helmholtz Center for Information Security",
+                "Technical University of Munich"
+              ]
+            },
+            {
+              "name": "Mohamed Ghanem",
+              "affiliations": [
+                "Helmholtz Center for Information Security"
+              ]
+            },
+            {
+              "name": "Niklas Medinger",
+              "affiliations": [
+                "Helmholtz Center for Information Security"
+              ]
+            }
+          ],
+          "keywords": [
+            "Tamarin prover",
+            "protocol security analysis",
+            "reinforcement learning",
+            "proof search",
+            "Monte Carlo tree search",
+            "AlphaZero",
+            "ProVerif"
+          ],
+          "journal": "ACM SIGSAC Conference on Computer and Communications Security (CCS)",
+          "published": "2026-11-12",
+          "abstract": "Tools like Tamarin and ProVerif have achieved notable success in analyzing and verifying complex real-world protocols such as EMV, 5G, and WPA2, even detecting zero-day exploits. Despite these successes, verifying such protocols remains a time-consuming, challenging task, often requiring significant human effort and expertise. In this paper, we present a reinforcement learning (RL) framework inspired by AlphaZero and AlphaProof that implements a new style of proof search for Tamarin. We have developed a stateless API for Tamarin that acts as a classical RL environment. We guide a Monte Carlo Tree Search (MCTS) by a neural heuristic that learns from completed subproofs. We evaluate our framework on 16 case studies, ranging from classical protocol models to challenging state-of-the-art protocol models from recent publications. Our method finds more proofs automatically than Tamarin's standard search and produces shorter proofs than both the standard and human-engineered heuristics. Our pipeline is applicable out of the box to assist Tamarin users in active research, reducing the human effort required. Moreover, our standardized interface provides a programmatic way for users to interact with Tamarin. Finally, our work demonstrates the promising potential of adapting RL-based methods to the Tamarin domain.",
+          "url": "https://doi.org/10.1145/3830454.3846717",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1145/3830454.3846717",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 2,
+          "score": 2.099,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Less Effort, Shorter Proofs: Reinforcement Learning for Security Protocol Analysis in Tamarin",
+            "method": "Tools like Tamarin and ProVerif have achieved notable success in analyzing and verifying complex real-world protocols such as EMV, 5G, and WPA2, even detecting zero-day exploits. Despite these successes, verifying such protocols remains a t",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "SceneReVis: A Self-Reflective Vision-Grounded Framework for 3D Indoor Scene Synthesis via Multi-Turn RL",
+          "authors": [
+            "Yang Zhao",
+            "Shizhao Sun",
+            "Meisheng Zhang",
+            "Yingdong Shi",
+            "Xubo Yang",
+            "Jiang Bian"
+          ],
+          "author_details": [
+            {
+              "name": "Yang Zhao",
+              "affiliations": [
+                "Shanghai Jiao Tong University",
+                "Microsoft Research Asia (China)"
+              ]
+            },
+            {
+              "name": "Shizhao Sun",
+              "affiliations": [
+                "Microsoft Research Asia (China)"
+              ]
+            },
+            {
+              "name": "Meisheng Zhang",
+              "affiliations": [
+                "Peking University",
+                "Microsoft Research Asia (China)"
+              ]
+            },
+            {
+              "name": "Yingdong Shi",
+              "affiliations": [
+                "ShanghaiTech University",
+                "Microsoft Research Asia (China)"
+              ]
+            },
+            {
+              "name": "Xubo Yang",
+              "affiliations": [
+                "Shanghai Jiao Tong University"
+              ]
+            },
+            {
+              "name": "Jiang Bian",
+              "affiliations": [
+                "Microsoft Research Asia (China)"
+              ]
+            }
+          ],
+          "keywords": [
+            "self-reflection",
+            "multi-turn reinforcement learning",
+            "collision avoidance",
+            "reverse engineering"
+          ],
+          "journal": "ACM International Conference on Multimedia (ACM MM)",
+          "published": "2026-11-09",
+          "abstract": "Current one-pass 3D scene synthesis methods often suffer from spatial hallucinations, such as collisions, due to a lack of deliberative reasoning. To bridge this gap, we introduce SceneReVis, a vision-grounded self-reflection framework that employs an iterative \"diagnose-and-act\" loop to explicitly intercept and resolve spatial conflicts using multi-modal feedback. To support this step-wise paradigm, we construct SceneChain-12k, a large-scale dataset of causal construction trajectories derived through a novel reverse engineering pipeline. We further propose a two-stage training recipe that transitions from Supervised Fine-Tuning to Agentic Reinforcement Learning, evolving the model into an active spatial planner. Extensive experiments demonstrate that SceneReVis achieves state-of-the-art performance in high-fidelity generation and goal-oriented optimization, with improved transfer to underrepresented room categories in the dataset and promising potential for extension to out-of-distribution room types.",
+          "url": "https://doi.org/10.1145/3767308.3835940",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1145/3767308.3835940",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 6,
+          "score": 1.946,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: SceneReVis: A Self-Reflective Vision-Grounded Framework for 3D Indoor Scene Synthesis via Multi-Turn RL",
+            "method": "Current one-pass 3D scene synthesis methods often suffer from spatial hallucinations, such as collisions, due to a lack of deliberative reasoning. To bridge this gap, we introduce SceneReVis, a vision-grounded self-reflection framework that",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Adversarial reinforcement learning for adaptive eavesdropping in BB84 quantum key distribution",
+          "authors": [
+            "Ramon Jose C. Bagunu"
+          ],
+          "author_details": [
+            {
+              "name": "Ramon Jose C. Bagunu",
+              "affiliations": [
+                "University of the Philippines Manila"
+              ]
+            }
+          ],
+          "keywords": [
+            "adversarial reinforcement learning",
+            "Q-learning",
+            "SARSA",
+            "double Q-learning",
+            "Markov decision process",
+            "eavesdropping detection",
+            "privacy amplification",
+            "checkpoint interval"
+          ],
+          "journal": "Quantum Information Processing",
+          "published": "2026-11-11",
+          "abstract": "",
+          "url": "https://doi.org/10.1007/s11128-026-05390-z",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1007/s11128-026-05390-z",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 1,
+          "score": 1.693,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Adversarial reinforcement learning for adaptive eavesdropping in BB84 quantum key distribution",
+            "method": "The source did not provide an abstract.",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Multi-agent training for Pommerman: Curriculum learning and population-based self-play approach",
+          "authors": [
+            "Nhat-Minh Huynh",
+            "Hoang-Giang Cao",
+            "Cong Tinh Dao",
+            "I‐Chen Wu"
+          ],
+          "author_details": [
+            {
+              "name": "Nhat-Minh Huynh",
+              "affiliations": []
+            },
+            {
+              "name": "Hoang-Giang Cao",
+              "affiliations": []
+            },
+            {
+              "name": "Cong Tinh Dao",
+              "affiliations": []
+            },
+            {
+              "name": "I‐Chen Wu",
+              "affiliations": [
+                "National Yang Ming Chiao Tung University"
+              ]
+            }
+          ],
+          "keywords": [
+            "multi-agent reinforcement learning",
+            "curriculum learning",
+            "sparse rewards",
+            "matchmaking",
+            "Elo rating",
+            "competitive games",
+            "false positives"
+          ],
+          "journal": "CTU Journal of Innovation and Sustainable Development",
+          "published": "2026-11-09",
+          "abstract": "Pommerman is a multi-agent environment that has received considerable attention from researchers in recent years. This environment is an ideal benchmark for multi-agent training, providing a battleground for two teams with communication capabilities among allied agents. Pommerman poses significant challenges for model-free reinforcement learning due to delayed action effects, sparse rewards, and false positives, where opponents can lose because of their own mistakes. This study introduces a system designed to train multi-agent systems to play Pommerman using a combination of curriculum learning and population-based self-play. We also tackle two challenging problems when deploying the multi-agent training system for competitive games: sparse reward and a suitable matchmaking mechanism. Specifically, we propose an adaptive annealing factor, based on agents’ performance, to dynamically adjust the dense exploration reward during training. Additionally, we implement a matchmaking mechanism utilizing the Elo rating system to pair agents effectively. Our experimental results demonstrate that our trained agent can outperform top learning agents without requiring communication among allied agents.",
+          "url": "https://doi.org/10.22144/ctujoisd.2026.055",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.22144/ctujoisd.2026.055",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 4,
+          "score": 1.609,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Multi-agent training for Pommerman: Curriculum learning and population-based self-play approach",
+            "method": "Pommerman is a multi-agent environment that has received considerable attention from researchers in recent years. This environment is an ideal benchmark for multi-agent training, providing a battleground for two teams with communication cap",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "ForgeryVCR: Visual-Centric Reasoning via Efficient Forensic Tools in MLLMs for Image Forgery Detection and Localization",
+          "authors": [
+            "Youqi Wang",
+            "Shen Chen",
+            "Haowei Wang",
+            "R. C. Peng",
+            "Taiping Yao",
+            "Shunquan Tan",
+            "Changsheng Chen",
+            "Bin Li",
+            "Shouhong Ding"
+          ],
+          "author_details": [
+            {
+              "name": "Youqi Wang",
+              "affiliations": [
+                "Shenzhen University",
+                "Tencent (China)"
+              ]
+            },
+            {
+              "name": "Shen Chen",
+              "affiliations": [
+                "Tencent (China)"
+              ]
+            },
+            {
+              "name": "Haowei Wang",
+              "affiliations": [
+                "Tencent (China)"
+              ]
+            },
+            {
+              "name": "R. C. Peng",
+              "affiliations": [
+                "Shenzhen University"
+              ]
+            },
+            {
+              "name": "Taiping Yao",
+              "affiliations": [
+                "Tencent (China)"
+              ]
+            },
+            {
+              "name": "Shunquan Tan",
+              "affiliations": [
+                "Shenzhen University"
+              ]
+            },
+            {
+              "name": "Changsheng Chen",
+              "affiliations": [
+                "Shenzhen University"
+              ]
+            },
+            {
+              "name": "Bin Li",
+              "affiliations": [
+                "Shenzhen University"
+              ]
+            },
+            {
+              "name": "Shouhong Ding",
+              "affiliations": [
+                "Tencent (China)"
+              ]
+            }
+          ],
+          "keywords": [
+            "image forgery detection",
+            "tamper localization",
+            "multimodal large language models",
+            "forensic tools",
+            "tool learning",
+            "frequency domain analysis",
+            "reinforcement learning",
+            "supervised fine-tuning"
+          ],
+          "journal": "ACM International Conference on Multimedia (ACM MM)",
+          "published": "2026-11-09",
+          "abstract": "Existing Multimodal Large Language Models (MLLMs) for image forgery detection and localization predominantly operate under a text-centric Chain-of-Thought (CoT) paradigm. However, forcing these models to textually characterize imperceptible low-level tampering traces inevitably leads to hallucinations, as linguistic modalities are insufficient to capture such fine-grained pixel-level inconsistencies. To overcome this, we propose ForgeryVCR, a framework that incorporates a forensic toolbox to materialize imperceptible traces into explicit visual intermediates via Visual-Centric Reasoning. To enable efficient tool utilization, we introduce a Strategic Tool Learning post-training paradigm, encompassing gain-driven trajectory construction for Supervised Fine-Tuning (SFT) and subsequent Reinforcement Learning (RL) optimization guided by a tool utility reward. This paradigm empowers the MLLM to act as a proactive decision-maker, learning to spontaneously invoke multi-view reasoning paths including local zoom-in for fine-grained inspection and the analysis of invisible inconsistencies in compression history, noise residuals, and frequency domains. Extensive experiments reveal that ForgeryVCR achieves state-of-the-art (SOTA) performance in both detection and localization tasks, demonstrating superior generalization with minimal tool redundancy. The code is available at https://github.com/youqiwong/ForgeryVCR.",
+          "url": "https://doi.org/10.1145/3767308.3836185",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1145/3767308.3836185",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 4,
+          "score": 1.609,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: ForgeryVCR: Visual-Centric Reasoning via Efficient Forensic Tools in MLLMs for Image Forgery Detection and Localization",
+            "method": "Existing Multimodal Large Language Models (MLLMs) for image forgery detection and localization predominantly operate under a text-centric Chain-of-Thought (CoT) paradigm. However, forcing these models to textually characterize imperceptible",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "multi-agent-reinforcement-learning",
+      "name": "Multi-Agent Reinforcement Learning",
+      "papers": [
+        {
+          "title": "FlexMARL: Graph-Driven Rollout-Training Co-Design for LLM-Based Multi-Agent Reinforcement Learning",
+          "authors": [
+            "Zhida Jiang",
+            "Zhaolong Xing",
+            "Jiawei Lu",
+            "Yipei Niu",
+            "Qingyuan Sang",
+            "Liangxu Zhang",
+            "Wenquan Dai",
+            "Junhua Shu",
+            "Jiaxing Wang",
+            "Qiangyu Pei",
+            "Qiong Chen",
+            "Xinyu Liu",
+            "Fangming Liu",
+            "Han Ai",
+            "Zhen Chen",
+            "Ke Zhang"
+          ],
+          "author_details": [
+            {
+              "name": "Zhida Jiang",
+              "affiliations": [
+                "Jingdong (China)"
+              ]
+            },
+            {
+              "name": "Zhaolong Xing",
+              "affiliations": [
+                "Jingdong (China)"
+              ]
+            },
+            {
+              "name": "Jiawei Lu",
+              "affiliations": [
+                "Jingdong (China)"
+              ]
+            },
+            {
+              "name": "Yipei Niu",
+              "affiliations": [
+                "Huawei Technologies (China)"
+              ]
+            },
+            {
+              "name": "Qingyuan Sang",
+              "affiliations": [
+                "Jingdong (China)"
+              ]
+            },
+            {
+              "name": "Liangxu Zhang",
+              "affiliations": [
+                "Jingdong (China)"
+              ]
+            },
+            {
+              "name": "Wenquan Dai",
+              "affiliations": [
+                "Huawei Technologies (China)"
+              ]
+            },
+            {
+              "name": "Junhua Shu",
+              "affiliations": [
+                "Jingdong (China)"
+              ]
+            },
+            {
+              "name": "Jiaxing Wang",
+              "affiliations": [
+                "Jingdong (China)"
+              ]
+            },
+            {
+              "name": "Qiangyu Pei",
+              "affiliations": [
+                "Huawei Technologies (China)"
+              ]
+            },
+            {
+              "name": "Qiong Chen",
+              "affiliations": [
+                "Huawei Technologies (China)"
+              ]
+            },
+            {
+              "name": "Xinyu Liu",
+              "affiliations": [
+                "Huawei Technologies (China)"
+              ]
+            },
+            {
+              "name": "Fangming Liu",
+              "affiliations": [
+                "Huazhong University of Science and Technology"
+              ]
+            },
+            {
+              "name": "Han Ai",
+              "affiliations": [
+                "Jingdong (China)"
+              ]
+            },
+            {
+              "name": "Zhen Chen",
+              "affiliations": [
+                "Jingdong (China)"
+              ]
+            },
+            {
+              "name": "Ke Zhang",
+              "affiliations": [
+                "Jingdong (China)"
+              ]
+            }
+          ],
+          "keywords": [
+            "multi-agent reinforcement learning",
+            "load balancing",
+            "on-demand resource allocation",
+            "agent communication",
+            "training infrastructure"
+          ],
+          "journal": null,
+          "published": "2026-11-14",
+          "abstract": "Despite algorithm-level innovations for multi-agent reinforcement learning (MARL), the underlying infrastructure for large-scale MARL remains underexplored. Existing training frameworks primarily optimize for single-agent scenarios and fail to capture the graph-structured nature of MARL. This fundamental mismatch leads to three MARL-specific challenges: topology-induced rollout skew, critical path synchronization barriers, and dynamic training demand. To bridge this gap, we propose FlexMARL, a graph-driven rollout-training co-designed framework for large-scale LLM-based MARL. FlexMARL introduces the multi-agent execution graph (MEG) and materializes the intermediate representation as the MEG Store, which provides decentralized multi-table storage and serves as the data hub for system components. Built around the MEG Store, the Rollout Engine develops dependency parallel sampling with hierarchical load balancing, which reduces inference latency and balances intra-agent/inter-agent loads. The Joint Orchestrator exploits an agent-level asynchronous pipeline to mitigate the critical path synchronization barriers while maintaining consistency. The Training Engine achieves on-demand resource allocation by collectively managing training processes for individual agents. The training states of different agents are swapped via location-agnostic communication APIs. Empirical results on a production cluster demonstrate that FlexMARL achieves up to 7.3x speedup and improves hardware utilization by up to 5.6x compared to existing frameworks.",
+          "url": "https://doi.org/10.1145/3828523.3857118",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1145/3828523.3857118",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 4,
+          "score": 2.609,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: FlexMARL: Graph-Driven Rollout-Training Co-Design for LLM-Based Multi-Agent Reinforcement Learning",
+            "method": "Despite algorithm-level innovations for multi-agent reinforcement learning (MARL), the underlying infrastructure for large-scale MARL remains underexplored. Existing training frameworks primarily optimize for single-agent scenarios and fail",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Same Mean, Opposite Outcomes: Parameter Sharing among Heterogeneous Traders in Multi-Agent Reinforcement Learning",
+          "authors": [
+            "Jan Lisicki"
+          ],
+          "author_details": [
+            {
+              "name": "Jan Lisicki",
+              "affiliations": [
+                "University of Warsaw"
+              ]
+            }
+          ],
+          "keywords": [
+            "parameter sharing",
+            "heterogeneous traders",
+            "multi-agent reinforcement learning",
+            "heterogeneous agents",
+            "financial trading"
+          ],
+          "journal": "ACM International Conference on AI in Finance (ICAIF)",
+          "published": "2026-11-14",
+          "abstract": "A growing share of trading decisions is made by algorithmic agents, and reinforcement learning (RL) is an increasingly common way to build them. When many such agents are trained together, a common design choice is parameter sharing: a single policy for all of them. We study what this choice does when agents differ in a trait the policies do not explicitly observe: the quality of their private information. In a synthetic market, agents receive noisy private signals about asset value. We vary how strongly the population splits into well- and poorly-informed traders, keeping average signal quality fixed. For each population mix and across a range of transaction costs, we train shared and individual variants of PPO, with a value-based learner and a fixed signal rule as baselines. At zero transaction cost, sharing lowers profits as the population becomes more heterogeneous. As costs rise, a stronger effect appears: sharing reverses the information premium. The correlation between signal noise and profit moves from − 0.98 to + 0.88, so the best-informed agents earn the least. The shared and individual policies have nearly identical average profits, leaving the effect invisible in the mean. The reversal stems from the shared policy’s single activity threshold: as costs rise, the best-informed are the first to stop trading. Individual policies preserve the premium at every cost, and an agent identifier largely removes the reversal, supporting the role of agent-specific conditioning.",
+          "url": "https://doi.org/10.1145/3858063.3858689",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1145/3858063.3858689",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Same Mean, Opposite Outcomes: Parameter Sharing among Heterogeneous Traders in Multi-Agent Reinforcement Learning",
+            "method": "A growing share of trading decisions is made by algorithmic agents, and reinforcement learning (RL) is an increasingly common way to build them. When many such agents are trained together, a common design choice is parameter sharing: a sing",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Agentic Multi-Agent Reinforcement Learning for Adaptive and Quantum Aware Network Routing",
+          "authors": [
+            "Fernaz Narin Nur",
+            "Selina Sharmin",
+            "Nazmun Nessa Moon",
+            "Md. Hasanuzzaman Dipu",
+            "A. H. M. Saiful Islam",
+            "Shaheena Sultana"
+          ],
+          "author_details": [
+            {
+              "name": "Fernaz Narin Nur",
+              "affiliations": [
+                "Daffodil International University"
+              ]
+            },
+            {
+              "name": "Selina Sharmin",
+              "affiliations": [
+                "Jagannath University"
+              ]
+            },
+            {
+              "name": "Nazmun Nessa Moon",
+              "affiliations": [
+                "Daffodil International University"
+              ]
+            },
+            {
+              "name": "Md. Hasanuzzaman Dipu",
+              "affiliations": [
+                "Daffodil International University"
+              ]
+            },
+            {
+              "name": "A. H. M. Saiful Islam",
+              "affiliations": [
+                "University of Notre Dame"
+              ]
+            },
+            {
+              "name": "Shaheena Sultana",
+              "affiliations": [
+                "University of Notre Dame",
+                "Southeast University"
+              ]
+            }
+          ],
+          "keywords": [],
+          "journal": "The International journal of networked and distributed computing",
+          "published": "2026-11-14",
+          "abstract": "Efficient and adaptive routing remains a critical challenge in dynamic network environments due to changing traffic conditions, network congestion, and link failures. Traditional routing approaches, such as Dijkstra and OSPF, rely on static or semi-adaptive mechanisms, which limit their ability to respond to real-time network variations. To address these limitations, this paper proposes an Agentic Multi-Agent Reinforcement Learning (AMARL) framework for intelligent and decentralized routing. In the proposed model, each network node operates as an autonomous agent capable of observing local network conditions, communicating with neighboring agents, and making cooperative routing decisions. A multi-objective reward function is designed to jointly optimize delay, throughput, packet delivery ratio, and packet loss. The framework enables dynamic adaptation to network changes without requiring global recomputation. Extensive simulations are conducted under varying network sizes, traffic conditions, and link failure scenarios. The results demonstrate that the proposed AMARL model achieves significant performance improvements, including up to 45% higher throughput, 35% lower delay, and over 50% reduction in packet loss compared to traditional methods. Furthermore, the model maintains higher reliability under link failures and exhibits fast convergence with reduced energy consumption over training episodes. These findings indicate that the integration of agentic intelligence and multi-agent cooperation provides a scalable, adaptive, and efficient solution for next-generation network routing. The proposed framework is particularly suitable for dynamic and large-scale network environments where traditional routing methods fail to perform effectively.",
+          "url": "https://doi.org/10.1007/s44227-026-00135-x",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1007/s44227-026-00135-x",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Agentic Multi-Agent Reinforcement Learning for Adaptive and Quantum Aware Network Routing",
+            "method": "Efficient and adaptive routing remains a critical challenge in dynamic network environments due to changing traffic conditions, network congestion, and link failures. Traditional routing approaches, such as Dijkstra and OSPF, rely on static",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Imitation Bootstrapped Multi-Agent Reinforcement Learning",
+          "authors": [
+            "Tony H. Zhang",
+            "Connor Mattson",
+            "Daniel S. Brown"
+          ],
+          "author_details": [
+            {
+              "name": "Tony H. Zhang",
+              "affiliations": []
+            },
+            {
+              "name": "Connor Mattson",
+              "affiliations": []
+            },
+            {
+              "name": "Daniel S. Brown",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "cs.AI",
+            "cs.MA"
+          ],
+          "journal": null,
+          "published": "2026-11-13",
+          "abstract": "Demonstrations are an effective way to accelerate single-agent reinforcement learning (RL), but extending this idea to multi-agent reinforcement learning (MARL) is non-trivial as it is difficult and often impossible for a single person to teleoperate multiple agents simultaneously. Round-Robin Behavior Cloning (R2BC) addresses this by letting a single demonstrator control one agent at a time while the others execute their current policies. However, the resulting imitation policies are limited by the quality of the demonstrations. We propose Imitation Bootstrapped Multi-Agent Reinforcement Learning (IBMARL), a framework that extends Imitation Bootstrapped Reinforcement Learning (IBRL) to cooperative teams and uses R2BC to train the imitation policies. At each time step, every agent receives one action proposal from its imitation policy and one from its RL policy, and an ensemble of centralized critics selects among the per-agent combinations of the two. A gated imitation penalty, a soft Q-filtered behavior cloning loss, regularizes each RL policy toward its imitation policy only where the critics value the imitation action more, so that after training each agent executes its RL policy alone, without the centralized critics. On four cooperative multi-agent RL benchmarks, IBMARL surpasses its imitation policies $2.6$-$4.2\\times$ faster than demonstration-based baselines on two tasks, is the only method to surpass it on the other two, and exceeds the demonstrator itself on two of the four. With real human demonstrations IBMARL still surpasses imitation learning alone, and does so more than twice as fast as the best baseline.",
+          "url": "https://arxiv.org/abs/2611.18543v1",
+          "arxiv_id": "2611.18543v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Imitation Bootstrapped Multi-Agent Reinforcement Learning",
+            "method": "Demonstrations are an effective way to accelerate single-agent reinforcement learning (RL), but extending this idea to multi-agent reinforcement learning (MARL) is non-trivial as it is difficult and often impossible for a single person to t",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "When Cooperation Must Change: Semantic Strategy Unlearning in Multi-Agent Reinforcement Learning",
+          "authors": [
+            "Wenhan Wu",
+            "Linghan Chen",
+            "Yudong Gao",
+            "Fan Yang",
+            "Honglong Chen",
+            "Kai Yin",
+            "Jiawei Jiang",
+            "Chuang Hu"
+          ],
+          "author_details": [
+            {
+              "name": "Wenhan Wu",
+              "affiliations": []
+            },
+            {
+              "name": "Linghan Chen",
+              "affiliations": []
+            },
+            {
+              "name": "Yudong Gao",
+              "affiliations": []
+            },
+            {
+              "name": "Fan Yang",
+              "affiliations": []
+            },
+            {
+              "name": "Honglong Chen",
+              "affiliations": []
+            },
+            {
+              "name": "Kai Yin",
+              "affiliations": []
+            },
+            {
+              "name": "Jiawei Jiang",
+              "affiliations": []
+            },
+            {
+              "name": "Chuang Hu",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "cs.AI"
+          ],
+          "journal": null,
+          "published": "2026-11-13",
+          "abstract": "Cooperative multi-agent reinforcement learning (MARL) supports coordinated decision-making in distributed Web services, multi-robot control, and collaborative games through learned coordination conventions. When deployment requirements change, a previously useful convention may become obsolete or unsafe. For example, revised cache-sharing permissions in Web content delivery may require caches to abandon a learned division of storage and serving roles while maintaining efficient delivery. Teams must therefore remove the specified convention while preserving useful cooperation. This is challenging because the same relational pattern can be reproduced by different agents across different histories. Runtime shielding leaves the underlying coordination preference intact and can impair task progress, while existing reinforcement unlearning and trajectory-deletion methods do not directly target role-invariant conventions. This paper formalizes this problem as semantic coordination-strategy unlearning and proposes CARVE.CARVE uses causal coordination attribution to identify influential interactions and retain-aware subspace updates to limit interference with unrelated behaviors. Counterfactual re-coordination helps agents learn productive alternatives, while adversarial auditing tests whether the target convention can still be recovered. Accepted updates are merged into decentralized actors for direct deployment. Evaluation across five cooperative MARL benchmarks shows that CARVE reduces mean nominal convention-completion and worst-case elicitation rates by 91.4\\% and 83.3\\%, respectively.The median utility loss is 5.9\\%, and measured inference latency matches that of the original policies.",
+          "url": "https://arxiv.org/abs/2611.17917v1",
+          "arxiv_id": "2611.17917v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: When Cooperation Must Change: Semantic Strategy Unlearning in Multi-Agent Reinforcement Learning",
+            "method": "Cooperative multi-agent reinforcement learning (MARL) supports coordinated decision-making in distributed Web services, multi-robot control, and collaborative games through learned coordination conventions. When deployment requirements chan",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "JaxMARL-BC: Multi-Agent Reinforcement Learning for Macroeconomic Modelling, in Seconds",
+          "authors": [
+            "Daniele Montagnani",
+            "Andrea Coletta",
+            "Antonietta Mira",
+            "Aldo Glielmo"
+          ],
+          "author_details": [
+            {
+              "name": "Daniele Montagnani",
+              "affiliations": [
+                "University of Pavia"
+              ]
+            },
+            {
+              "name": "Andrea Coletta",
+              "affiliations": [
+                "Bank of Italy"
+              ]
+            },
+            {
+              "name": "Antonietta Mira",
+              "affiliations": [
+                "University of Insubria",
+                "Università della Svizzera italiana"
+              ]
+            },
+            {
+              "name": "Aldo Glielmo",
+              "affiliations": [
+                "Bank of Italy"
+              ]
+            }
+          ],
+          "keywords": [
+            "multi-agent reinforcement learning",
+            "macroeconomic modeling",
+            "DSGE model",
+            "JAX",
+            "training efficiency",
+            "heterogeneous households",
+            "model calibration",
+            "open-source simulator"
+          ],
+          "journal": "ACM International Conference on AI in Finance (ICAIF)",
+          "published": "2026-11-13",
+          "abstract": "Multi-agent reinforcement learning (MARL) offers a principled way of populating simulated economies with many heterogeneous decision makers. Its adoption, pioneered in finance, has nonetheless been slow in macroeconomics because of two main limitations: the lack of a shared frame of reference connecting MARL systems to dynamic stochastic general equilibrium (DSGE) models the profession already trusts, and the very long training times. The first limitation was recently addressed by the Multi-Agent Reinforcement Learning Business Cycle (MARL-BC), which places deep RL households in a real business cycle economy and reduces to classic DSGE models in specific limits. Here we address the second limitation. We present JaxMARL-BC, a JAX-accelerated simulator that trains MARL-BC economies in seconds (between 75 × and 724 × faster than the reference implementation), and scales to 200, 000 independent learning households. We verify its correctness against the known DSGE limits, characterise its scaling through a simple cost law, and demonstrate its value by a proof-of-concept calibration of an extended model with heterogeneous returns on capital, in a two-hour experiment that would previously have taken over a month. We release JaxMARL-BC as open source.",
+          "url": "https://doi.org/10.1145/3858063.3858703",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1145/3858063.3858703",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: JaxMARL-BC: Multi-Agent Reinforcement Learning for Macroeconomic Modelling, in Seconds",
+            "method": "Multi-agent reinforcement learning (MARL) offers a principled way of populating simulated economies with many heterogeneous decision makers. Its adoption, pioneered in finance, has nonetheless been slow in macroeconomics because of two main",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Topology-Aware Federated Multi-Agent Reinforcement Learning for Dual-Level Voltage Regulation in PV-Rich Distribution Grids",
+          "authors": [
+            "Vadivel S",
+            "Prakash M",
+            "- -"
+          ],
+          "author_details": [
+            {
+              "name": "Vadivel S",
+              "affiliations": []
+            },
+            {
+              "name": "Prakash M",
+              "affiliations": []
+            },
+            {
+              "name": "- -",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "graph neural networks",
+            "three-phase unbalance",
+            "privacy-preserving federated learning",
+            "IEEE 33-bus system"
+          ],
+          "journal": "International Journal of Electrical and Electronics Engineering",
+          "published": "2026-11-13",
+          "abstract": "Photovoltaic (PV) generation with high penetration in the distribution networks causes voltage rise, voltage deviation and three-phase imbalance between connected Medium-Voltage (MV) and Low-Voltage (LV) feeders. In this paper, a topology-conscious federated multi-agent reinforcement learning is introduced to subordinated dual-level voltage regulation in PV-rich distribution grids. The given approach represents the network as a graph and implements the state encoding with the help of a Graph Neural Network (GNN) to ensure that every agent is able to represent local electrical state and local topology. Both LV control nodes are considered independent reinforcement learning agents, and the federated aggregation provides the means of updating shared parameters of the model without sharing the raw local measurements. The structure is aimed at minimizing MV voltage violations and LV phase unbalance collaboratively when there are different conditions of PV penetration and communication. The technique is tested on a stochastic load and PV test system on the IEEE 33-bus distribution test system. The findings show that voltage regulation and phase-balancing performance are enhanced when using the centralized RL strategy instead of baseline centralized RL and traditional MARL strategies. The research identifies the promise of topology-conscious learning and federated coordination in the provision of scalable voltage control in privacy-sensitive smart grid systems.",
+          "url": "https://doi.org/10.14445/23488379/ijeee-v13i10p105",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.14445/23488379/ijeee-v13i10p105",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Topology-Aware Federated Multi-Agent Reinforcement Learning for Dual-Level Voltage Regulation in PV-Rich Distribution Grids",
+            "method": "Photovoltaic (PV) generation with high penetration in the distribution networks causes voltage rise, voltage deviation and three-phase imbalance between connected Medium-Voltage (MV) and Low-Voltage (LV) feeders. In this paper, a topology-c",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "HALight: Heterogeneous Multi-Agent Reinforcement Learning for Traffic Signal Control under Lane-Level Missing Observations",
+          "authors": [
+            "Chenkai Hu",
+            "Yingqian Zhang",
+            "Ming Xie",
+            "Yi Fang",
+            "Chengxiang Jin",
+            "Chao Li"
+          ],
+          "author_details": [
+            {
+              "name": "Chenkai Hu",
+              "affiliations": []
+            },
+            {
+              "name": "Yingqian Zhang",
+              "affiliations": []
+            },
+            {
+              "name": "Ming Xie",
+              "affiliations": []
+            },
+            {
+              "name": "Yi Fang",
+              "affiliations": []
+            },
+            {
+              "name": "Chengxiang Jin",
+              "affiliations": []
+            },
+            {
+              "name": "Chao Li",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "cs.LG"
+          ],
+          "journal": null,
+          "published": "2026-11-12",
+          "abstract": "Multi-agent reinforcement learning has shown great promise for traffic signal control. However, most existing methods rely on two key assumptions: (i) agents are assumed to be homogeneous with unified observation/action spaces; (ii) full and reliable lane-level traffic observations are available to all agents. In practice, urban road networks exhibit substantial structural heterogeneity (e.g., lane configurations and phase designs), while sensor failures and incomplete detector coverage often result in missing incoming lane measurements. Such issues can severely impair coordination and destabilize learning. To address these challenges, we propose HALight, a communication-enhanced heterogeneous multi-agent reinforcement learning framework for traffic signal control under lane-level missing observations. HALight supports intersection-specific observation and action modeling to accommodate heterogeneous intersections, and incorporates a lightweight one-hop neighborhood communication module to enrich spatial context when lane-level observations are partially unavailable. Moreover, HALight adopts a sequential policy update scheme to improve coordination among heterogeneous agents. Experimental results on two real-world road networks demonstrate that HALight outperforms representative homogeneous and heterogeneous baselines in terms of traffic efficiency and convergence behavior. The code and datasets used in this work are available at https://github.com/Huchenkaii/HALight.",
+          "url": "https://arxiv.org/abs/2611.16574v1",
+          "arxiv_id": "2611.16574v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: HALight: Heterogeneous Multi-Agent Reinforcement Learning for Traffic Signal Control under Lane-Level Missing Observations",
+            "method": "Multi-agent reinforcement learning has shown great promise for traffic signal control. However, most existing methods rely on two key assumptions: (i) agents are assumed to be homogeneous with unified observation/action spaces; (ii) full an",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "multi-agent-ope",
+      "name": "Multi-Agent Off-Policy Evaluation",
+      "papers": []
+    },
+    {
+      "id": "causal-llm",
+      "name": "Causal Inference in Large Language Models",
+      "papers": [
+        {
+          "title": "Evaluating Pretrained Language Semantics for Structured EHR Prediction Tasks",
+          "authors": [
+            "Ashvin Gupta",
+            "Brendan Delaney",
+            "Alessandra Russo"
+          ],
+          "author_details": [
+            {
+              "name": "Ashvin Gupta",
+              "affiliations": []
+            },
+            {
+              "name": "Brendan Delaney",
+              "affiliations": []
+            },
+            {
+              "name": "Alessandra Russo",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "cs.CL",
+            "cs.LG"
+          ],
+          "journal": null,
+          "published": "2026-11-12",
+          "abstract": "Structured Electronic Health Records (EHR) models typically treat each clinical concept as a dataset-specific token, discarding the natural-language semantics associated with the event. As a result, relationships between concepts must largely be learned from EHR co-occurrence, without directly exploiting any prior semantic knowledge. We investigate how pretrained causal language models can be adapted for longitudinal EHR prediction by developing tEHR. Here, we represent events with their natural language description and use this text stream to apply EHR-adaptive continued pretraining, followed by task-specific discriminative fine-tuning using LoRA, utilising the LLM as a longitudinal patient-encoder. We evaluate this approach across four prediction tasks on the MIMIC-IV dataset and pancreatic cancer prediction on the CPRD dataset at 1 to 12 month horizons, with tEHR using the Mistral-7B-v0.3 backbone achieving the strongest overall performance. Ablations show that performance declines when clinical descriptions are removed or misaligned, when numerical values are omitted, and when either stage of adaptation is removed, while explicit elapsed-time descriptions provide little additional benefit. Analysis of the learned patient representations further reveals clinically coherent structure associated with distinct patterns of disease risk and clinical history.",
+          "url": "https://arxiv.org/abs/2611.17053v1",
+          "arxiv_id": "2611.17053v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 0.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Evaluating Pretrained Language Semantics for Structured EHR Prediction Tasks",
+            "method": "Structured Electronic Health Records (EHR) models typically treat each clinical concept as a dataset-specific token, discarding the natural-language semantics associated with the event. As a result, relationships between concepts must large",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "causal-text",
+      "name": "Causal Inference in Text Analysis",
+      "papers": []
+    }
+  ]
+}
