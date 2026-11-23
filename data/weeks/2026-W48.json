@@ -1,0 +1,1925 @@
+{
+  "week": "2026-W48",
+  "generated_at": "2026-11-23T08:35:52.608610Z",
+  "topics": [
+    {
+      "id": "causal-inference",
+      "name": "Causal Inference",
+      "papers": [
+        {
+          "title": "A quantitative approach to evidence triangulation: development of a framework to address rigour and relevance",
+          "authors": [
+            "Chin Yang Shapland",
+            "Joshua A. Bell",
+            "Maria Carolina Borges",
+            "Ana Gonçalves Soares",
+            "George Davey Smith",
+            "Hemani",
+            "D.A. Lawlor",
+            "Luke Aidan McGuinness",
+            "Kate M. Tilling",
+            "Julian P. T. Higgins"
+          ],
+          "author_details": [
+            {
+              "name": "Chin Yang Shapland",
+              "affiliations": [
+                "University of Bristol",
+                "MRC Integrative Epidemiology Unit"
+              ]
+            },
+            {
+              "name": "Joshua A. Bell",
+              "affiliations": [
+                "Novo Nordisk (United Kingdom)"
+              ]
+            },
+            {
+              "name": "Maria Carolina Borges",
+              "affiliations": [
+                "University of Bristol",
+                "MRC Integrative Epidemiology Unit"
+              ]
+            },
+            {
+              "name": "Ana Gonçalves Soares",
+              "affiliations": [
+                "University of Bristol",
+                "MRC Integrative Epidemiology Unit"
+              ]
+            },
+            {
+              "name": "George Davey Smith",
+              "affiliations": [
+                "University of Bristol",
+                "MRC Integrative Epidemiology Unit"
+              ]
+            },
+            {
+              "name": "Hemani",
+              "affiliations": [
+                "National Institute for Health and Care Research",
+                "University of Bristol",
+                "NIHR Bristol Biomedical Research Centre",
+                "MRC Integrative Epidemiology Unit",
+                "University Hospitals Bristol and Weston NHS Foundation Trust"
+              ]
+            },
+            {
+              "name": "D.A. Lawlor",
+              "affiliations": [
+                "University of Bristol",
+                "MRC Integrative Epidemiology Unit"
+              ]
+            },
+            {
+              "name": "Luke Aidan McGuinness",
+              "affiliations": []
+            },
+            {
+              "name": "Kate M. Tilling",
+              "affiliations": [
+                "National Institute for Health and Care Research",
+                "University of Bristol",
+                "NIHR Bristol Biomedical Research Centre",
+                "MRC Integrative Epidemiology Unit",
+                "University Hospitals Bristol and Weston NHS Foundation Trust"
+              ]
+            },
+            {
+              "name": "Julian P. T. Higgins",
+              "affiliations": [
+                "University of Bristol"
+              ]
+            }
+          ],
+          "keywords": [
+            "causal inference",
+            "bias correction",
+            "meta-analysis",
+            "beta-carotene",
+            "coronary artery disease",
+            "cardiovascular disease",
+            "Mendelian randomization",
+            "multivariable regression",
+            "randomized controlled trials",
+            "study design comparison"
+          ],
+          "journal": "European Journal of Epidemiology",
+          "published": "2026-11-16",
+          "abstract": "Triangulation is an approach to strengthen causal inference by integrating evidence from multiple sources. Most studies using triangulation have qualitatively examined whether different studies agree upon the presence of a causal effect, rather than estimated the effect by quantitatively integrating results. Here, we develop a framework for quantitative triangulation. We first address how to relate study-specific research questions to an overall target causal question (relevance) and then assess the directions and magnitudes of bias in each study (rigour), before combining the results using meta-analysis adjusted for the biases. We illustrate our framework by triangulating evidence from randomized controlled trials (RCTs), Mendelian randomization (MR) and conventional multivariable regression (MVR) to estimate the effect of beta-carotene on coronary heart disease (CHD) and cardiovascular disease (CVD). Three RCTs and one MR study showed little evidence of a causal relationship between beta-carotene and CHD (risk ratio (RR) = 1.00 with 95% CI = 0.98 to 1.01 and RR = 1.02 with 95% CI = 0.98 to 1.07, respectively). Seven MVR studies indicated that high intake of beta-carotene reduces CHD risk (RR = 0.83 with 95% CI = 0.76 to 0.91). After applying our framework, the three study designs agreed that there is no strong evidence against the null hypothesis that beta-carotene intake does not affect risk of CHD (RR = 0.99 with 95% CI = 0.82 to 1.21). Findings were similar for CVD. Our framework shows how to address rigour and relevance quantitatively when triangulating evidence from different study designs. We highlight the importance of explicitly defining the target and study-specific research questions.",
+          "url": "https://doi.org/10.1007/s10654-026-01484-1",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1007/s10654-026-01484-1",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 10,
+          "score": 2.398,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: A quantitative approach to evidence triangulation: development of a framework to address rigour and relevance",
+            "method": "Triangulation is an approach to strengthen causal inference by integrating evidence from multiple sources. Most studies using triangulation have qualitatively examined whether different studies agree upon the presence of a causal effect, ra",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "EXPRESS: Causal Inference With Endogenous Price Response",
+          "authors": [
+            "Przemysław Jeziorski",
+            "Dingzhe Leng",
+            "Stephan Seiler"
+          ],
+          "author_details": [
+            {
+              "name": "Przemysław Jeziorski",
+              "affiliations": [
+                "University of California, Berkeley"
+              ]
+            },
+            {
+              "name": "Dingzhe Leng",
+              "affiliations": [
+                "University of California, Berkeley"
+              ]
+            },
+            {
+              "name": "Stephan Seiler",
+              "affiliations": [
+                "Centre for Economic Policy Research",
+                "Imperial College London"
+              ]
+            }
+          ],
+          "keywords": [
+            "price adjustment",
+            "treatment effect bias",
+            "price instruments",
+            "supermarket scanner data",
+            "demand estimation"
+          ],
+          "journal": "Journal of Marketing Research",
+          "published": "2026-11-20",
+          "abstract": "The authors study the estimation of causal treatment effects on demand when treatment is randomly assigned but prices adjust in response to treatment. They show that regressions of demand on treatment or on treatment and price lead to biased estimates of the direct treatment effect. The sign of the bias in both cases depends on the sign of the correlation of price with treatment, and the two biases point in the same direction. In most cases including an endogenous price control reduces bias but does not remove it. The authors also show how to test whether bias from an endogenous price response arises and how to recover an unbiased direct treatment effect using a price instrument. They apply the approach to the estimation of feature advertising effects across several product categories using supermarket scanner data and show that the bias when not instrumenting price can be substantial.",
+          "url": "https://doi.org/10.1177/00222437261511867",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1177/00222437261511867",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 3,
+          "score": 2.386,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: EXPRESS: Causal Inference With Endogenous Price Response",
+            "method": "The authors study the estimation of causal treatment effects on demand when treatment is randomly assigned but prices adjust in response to treatment. They show that regressions of demand on treatment or on treatment and price lead to biase",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Causal Inference with Differences-in-Differences: Credible Answers to Hard Questions",
+          "authors": [
+            "Clément de Chaisemartin",
+            "Xavier D’Haultfœuille"
+          ],
+          "author_details": [
+            {
+              "name": "Clément de Chaisemartin",
+              "affiliations": []
+            },
+            {
+              "name": "Xavier D’Haultfœuille",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "causal inference",
+            "difference-in-differences",
+            "causal effects",
+            "policy evaluation",
+            "econometrics"
+          ],
+          "journal": "Princeton University Press eBooks",
+          "published": "2026-12-08",
+          "abstract": "",
+          "url": "https://doi.org/10.1515/9780691264196",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1515/9780691264196",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 1,
+          "score": 1.693,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Causal Inference with Differences-in-Differences: Credible Answers to Hard Questions",
+            "method": "The source did not provide an abstract.",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Causal Inference Methods Guide: Measuring treatment effects from observational data",
+          "authors": [
+            "Michael J. Allen"
+          ],
+          "author_details": [
+            {
+              "name": "Michael J. Allen",
+              "affiliations": [
+                "University of Exeter"
+              ]
+            }
+          ],
+          "keywords": [],
+          "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+          "published": "2026-11-21",
+          "abstract": "Causal Inference Methods Guide: Measuring treatment effects from observational data This guide explains how to estimate the effect of a treatment from routinely collected (observational) data, written for analysts and clinicians who want to use these methods in their own work. It is not tied to one clinical area. In this guide, \"treatment\" can mean any intervention, drug, procedure or care pathway, and \"outcome\" any result of interest. The guide describes three methods that work in different ways and answer the same question: among patients who received a treatment, how much did it change their chance of a good outcome? Target trial emulation with matching. Each treated patient is compared with a similar untreated patient. This is transparent and easy to explain to clinicians. The guide covers both exact and non-exact matching, including propensity-score, Mahalanobis, full and risk-set matching. The S-learner. A single prediction model is asked what would have happened to each patient with and without treatment. It can adjust for many confounders and for treatment timing. The doubly robust causal forest. This uses double/debiased machine learning, which estimates individual treatment effects and stays reliable if either the treatment model or the outcome model is correct. For each method, the guide sets out how it works, the analysis steps, how to interpret the result, sensitivity analyses the authors have used, and further analyses that could be run. Shared sections cover: core concepts: the target trial framework, estimands (ATE, ATT, CATE), the assumptions every method needs, and choosing confounders tools for assessing unmeasured and measured confounding: E-values, sensemakr robustness values, and leaving out one measured confounder at a time a recommended workflow for choosing and combining the methods a plain-language glossary of more than 100 terms The guide was developed in the SAMueL-3 project, alongside analyses of thrombolysis and thrombectomy in stroke using national audit data (SSNAP). Keywords: causal inference; target trial emulation; observational data; treatment effects; matching; propensity score; S-learner; meta-learners; causal forest; double machine learning; doubly robust estimation; sensitivity analysis; E-value; unmeasured confounding",
+          "url": "https://doi.org/10.5281/zenodo.24426809",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.5281/zenodo.24426809",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Causal Inference Methods Guide: Measuring treatment effects from observational data",
+            "method": "Causal Inference Methods Guide: Measuring treatment effects from observational data This guide explains how to estimate the effect of a treatment from routinely collected (observational) data, written for analysts and clinicians who want to",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Using causal inference to evaluate the direct and balloon effects of housing policy",
+          "authors": [
+            "Junho Jeong",
+            "Jeeyoung Yang",
+            "Changro Lee"
+          ],
+          "author_details": [
+            {
+              "name": "Junho Jeong",
+              "affiliations": [
+                "Kangwon National University"
+              ]
+            },
+            {
+              "name": "Jeeyoung Yang",
+              "affiliations": []
+            },
+            {
+              "name": "Changro Lee",
+              "affiliations": [
+                "Kangwon National University"
+              ]
+            }
+          ],
+          "keywords": [
+            "housing policy",
+            "balloon effect",
+            "apartment prices",
+            "housing price regulation",
+            "policy evaluation",
+            "unintended consequences",
+            "synthetic control method",
+            "event study design"
+          ],
+          "journal": "International Journal of Strategic Property Management",
+          "published": "2026-11-20",
+          "abstract": "Policy impact assessment is a key priority for researchers and policymakers. Housing policies have significant economic and political implications, and their evaluation necessitates rigorous causal inference. This study investigates the effects of the housing policy introduced by the South Korean government on June 17, 2020. Using apartment transaction data from Seoul (January 2015 to December 2024), we analyze both the direct and indirect impacts of the policy through the synthetic control method and an event study design. Our findings show that the June 2020 policy achieved its primary objective of reducing apartment prices in the regulated zone, with the effect lasting approximately two years. However, adjacent non-regulated areas experienced a balloon effect of rising house prices, that manifested in two forms: a persistent effect characterized by sustained price increases, and a temporary effect, where prices initially rose but returned to pre-policy levels within two years. By evaluating both the intended and unintended consequences of the policy, this study provides a comprehensive assessment of its effectiveness, and offers insights for researchers and policymakers.",
+          "url": "https://doi.org/10.3846/ijspm.2026.29106",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.3846/ijspm.2026.29106",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Using causal inference to evaluate the direct and balloon effects of housing policy",
+            "method": "Policy impact assessment is a key priority for researchers and policymakers. Housing policies have significant economic and political implications, and their evaluation necessitates rigorous causal inference. This study investigates the eff",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Robust Causal Inference for EHR-based Studies of Point Exposures with Missingness in Eligibility Criteria",
+          "authors": [
+            "Luke Benz",
+            "Rajarshi Mukherjee",
+            "Rui Wang",
+            "David E Arterburn",
+            "Heidi J. Fischer",
+            "Catherine Lee",
+            "Susan M. Shortreed",
+            "Sebastien Haneuse",
+            "Alexander W. Levis"
+          ],
+          "author_details": [
+            {
+              "name": "Luke Benz",
+              "affiliations": [
+                "Harvard University"
+              ]
+            },
+            {
+              "name": "Rajarshi Mukherjee",
+              "affiliations": [
+                "Harvard University"
+              ]
+            },
+            {
+              "name": "Rui Wang",
+              "affiliations": [
+                "Harvard University",
+                "Harvard Pilgrim Health Care"
+              ]
+            },
+            {
+              "name": "David E Arterburn",
+              "affiliations": [
+                "Kaiser Permanente Washington Health Research Institute"
+              ]
+            },
+            {
+              "name": "Heidi J. Fischer",
+              "affiliations": []
+            },
+            {
+              "name": "Catherine Lee",
+              "affiliations": [
+                "University of California, San Francisco"
+              ]
+            },
+            {
+              "name": "Susan M. Shortreed",
+              "affiliations": [
+                "Kaiser Permanente Washington Health Research Institute",
+                "University of Washington"
+              ]
+            },
+            {
+              "name": "Sebastien Haneuse",
+              "affiliations": [
+                "Harvard University"
+              ]
+            },
+            {
+              "name": "Alexander W. Levis",
+              "affiliations": [
+                "University of Pennsylvania"
+              ]
+            }
+          ],
+          "keywords": [
+            "causal inference",
+            "missing at random",
+            "electronic health records",
+            "average treatment effect on the treated",
+            "selection bias",
+            "bariatric surgery",
+            "Roux-en-Y gastric bypass",
+            "sleeve gastrectomy",
+            "type 2 diabetes",
+            "obesity",
+            "weight loss",
+            "diabetes remission",
+            "asymptotic inference"
+          ],
+          "journal": "Journal of the American Statistical Association",
+          "published": "2026-11-20",
+          "abstract": "Missingness in variables that define study eligibility criteria is a seldom addressed challenge in electronic health record (EHR)-based settings. Patients with incomplete eligibility information are typically excluded from analysis without consideration of the (implicit) assumptions being made, leaving study conclusions subject to potential selection bias. In an effort to ascertain eligibility for more patients, researchers may look back further in time prior to study baseline, inappropriately including individuals who, unbeknownst to the researcher, would fail to meet eligibility at baseline. To the best of our knowledge, however, little work has been done to mitigate these concerns. We propose a robust and efficient estimator of the causal average treatment effect on the treated, defined in the study-eligible population, where eligibility-defining covariates are missing at random. The approach facilitates flexible machine-learning strategies for component nuisance functions while maintaining valid asymptotic inference. This method is applied to EHR data from Kaiser Permanente on 14,809 patients undergoing bariatric surgery, comparing two surgical interventions for long-term weight and glycemic outcomes among severely obese patients with type II diabetes mellitus. Our results confirm a weight-loss advantage for Roux-en-Y gastric bypass over sleeve gastrectomy, but are less suggestive of a diabetes remission advantage than complete-case analyses indicate.",
+          "url": "https://doi.org/10.1080/01621459.2026.2760596",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1080/01621459.2026.2760596",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Robust Causal Inference for EHR-based Studies of Point Exposures with Missingness in Eligibility Criteria",
+            "method": "Missingness in variables that define study eligibility criteria is a seldom addressed challenge in electronic health record (EHR)-based settings. Patients with incomplete eligibility information are typically excluded from analysis without ",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Robust Causal Inference for EHR-based Studies of Point Exposures with Missingness in Eligibility Criteria",
+          "authors": [
+            "Luke Benz",
+            "Rajarshi Mukherjee",
+            "Rui Wang",
+            "David Arterburn",
+            "Heidi Fischer",
+            "Catherine Lee",
+            "Susan M. Shortreed",
+            "Sebastien Haneuse",
+            "Alexander W. Levis"
+          ],
+          "author_details": [
+            {
+              "name": "Luke Benz",
+              "affiliations": []
+            },
+            {
+              "name": "Rajarshi Mukherjee",
+              "affiliations": []
+            },
+            {
+              "name": "Rui Wang",
+              "affiliations": []
+            },
+            {
+              "name": "David Arterburn",
+              "affiliations": []
+            },
+            {
+              "name": "Heidi Fischer",
+              "affiliations": []
+            },
+            {
+              "name": "Catherine Lee",
+              "affiliations": []
+            },
+            {
+              "name": "Susan M. Shortreed",
+              "affiliations": []
+            },
+            {
+              "name": "Sebastien Haneuse",
+              "affiliations": []
+            },
+            {
+              "name": "Alexander W. Levis",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "missing at random",
+            "electronic health records",
+            "selection bias",
+            "bariatric surgery",
+            "Roux-en-Y gastric bypass",
+            "sleeve gastrectomy",
+            "type 2 diabetes",
+            "obesity",
+            "weight loss",
+            "diabetes remission",
+            "asymptotic inference"
+          ],
+          "journal": "Figshare",
+          "published": "2026-11-20",
+          "abstract": "Missingness in variables that define study eligibility criteria is a seldom addressed challenge in electronic health record (EHR)-based settings. Patients with incomplete eligibility information are typically excluded from analysis without consideration of the (implicit) assumptions being made, leaving study conclusions subject to potential selection bias. In an effort to ascertain eligibility for more patients, researchers may look back further in time prior to study baseline, inappropriately including individuals who, unbeknownst to the researcher, would fail to meet eligibility at baseline. To the best of our knowledge, however, little work has been done to mitigate these concerns. We propose a robust and efficient estimator of the causal average treatment effect on the treated, defined in the study-eligible population, where eligibility-defining covariates are missing at random. The approach facilitates flexible machine-learning strategies for component nuisance functions while maintaining valid asymptotic inference. This method is applied to EHR data from Kaiser Permanente on 14,809 patients undergoing bariatric surgery, comparing two surgical interventions for long-term weight and glycemic outcomes among severely obese patients with type II diabetes mellitus. Our results confirm a weight-loss advantage for Roux-en-Y gastric bypass over sleeve gastrectomy, but are less suggestive of a diabetes remission advantage than complete-case analyses indicate.",
+          "url": "https://doi.org/10.6084/m9.figshare.35076886",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.6084/m9.figshare.35076886",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Robust Causal Inference for EHR-based Studies of Point Exposures with Missingness in Eligibility Criteria",
+            "method": "Missingness in variables that define study eligibility criteria is a seldom addressed challenge in electronic health record (EHR)-based settings. Patients with incomplete eligibility information are typically excluded from analysis without ",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Large Language Models, Computational Scale, Functional Validity, Causal Inference, Representation Learning, Epistemic Boundaries, Artificial General Intelligence",
+          "authors": [
+            "Xiaoshi Li"
+          ],
+          "author_details": [
+            {
+              "name": "Xiaoshi Li",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "large language models",
+            "causal inference",
+            "representation learning",
+            "limits of knowledge",
+            "artificial general intelligence"
+          ],
+          "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+          "published": "2026-11-20",
+          "abstract": "",
+          "url": "https://doi.org/10.5281/zenodo.24387825",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.5281/zenodo.24387825",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Large Language Models, Computational Scale, Functional Validity, Causal Inference, Representation Learning, Epistemic Boundaries, Artificial General Intelligence",
+            "method": "The source did not provide an abstract.",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ope",
+      "name": "Off-Policy Evaluation",
+      "papers": [
+        {
+          "title": "Variance-Optimal Counterfactual Policy Design for Sample-Efficient Online A/B Testing",
+          "authors": [
+            "Shashank Gupta",
+            "Subhadeep Maji"
+          ],
+          "author_details": [
+            {
+              "name": "Shashank Gupta",
+              "affiliations": []
+            },
+            {
+              "name": "Subhadeep Maji",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "cs.LG",
+            "cs.IR"
+          ],
+          "journal": null,
+          "published": "2026-11-18",
+          "abstract": "Online A/B testing is the standard approach for evaluating changes to user-facing systems, such as a new recommendation or ranking policy, before deployment. While the difference-in-means estimator of a standard A/B test is unbiased, it often suffers from high variance. When the treatment and production policies choose the same actions with similar probabilities, the resulting observations can add noise while providing little information about the difference between the policies. Consequently, A/B tests can require large amounts of traffic and long durations to detect small treatment effects. Existing variance-reduction methods mainly improve the estimator after the data-collection scheme has been fixed, and recent overlap-aware designs only optimize a single traffic split between the two policies; thereby, they cannot direct traffic to the actions on which the policies disagree. In this paper, we jointly optimize how actions are sampled and how the resulting observations are used to estimate the treatment effect. Our contributions are two-fold. First, building on pairwise off-policy evaluation, we derive the variance-optimal action-level logging policy for estimating the average treatment effect between two policies, which has a closed-form solution for any fixed control variate. Second, we use historical logs to jointly optimize the logging policy and a control variate to further reduce variance. Our experimental results in simulated policy A/B tests show that our designs estimate the average treatment effect more accurately than existing variance reduction methods on every evaluated setting, while generally improving statistical power and reducing how often the worse policy is selected. As a result, our designs enable practitioners to reach reliable deployment decisions with considerably less online traffic.",
+          "url": "https://arxiv.org/abs/2611.24757v3",
+          "arxiv_id": "2611.24757v3",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 0.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Variance-Optimal Counterfactual Policy Design for Sample-Efficient Online A/B Testing",
+            "method": "Online A/B testing is the standard approach for evaluating changes to user-facing systems, such as a new recommendation or ranking policy, before deployment. While the difference-in-means estimator of a standard A/B test is unbiased, it oft",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Variance-Optimal Counterfactual Policy Design for Sample-Efficient Online A/B Testing",
+          "authors": [
+            "Shashank Gupta",
+            "Subhadeep Maji"
+          ],
+          "author_details": [
+            {
+              "name": "Shashank Gupta",
+              "affiliations": []
+            },
+            {
+              "name": "Subhadeep Maji",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "online A/B testing",
+            "variance reduction",
+            "counterfactual policy analysis",
+            "average treatment effect estimation",
+            "control variates",
+            "sample efficiency",
+            "traffic distribution",
+            "statistical power"
+          ],
+          "journal": "arXiv (Cornell University)",
+          "published": "2026-11-18",
+          "abstract": "Online A/B testing is the standard approach for evaluating changes to user-facing systems, such as a new recommendation or ranking policy, before deployment. While the difference-in-means estimator of a standard A/B test is unbiased, it often suffers from high variance. When the treatment and production policies choose the same actions with similar probabilities, the resulting observations can add noise while providing little information about the difference between the policies. Consequently, A/B tests can require large amounts of traffic and long durations to detect small treatment effects. Existing variance-reduction methods mainly improve the estimator after the data-collection scheme has been fixed, and recent overlap-aware designs only optimize a single traffic split between the two policies; thereby, they cannot direct traffic to the actions on which the policies disagree. In this paper, we jointly optimize how actions are sampled and how the resulting observations are used to estimate the treatment effect. Our contributions are two-fold. First, building on pairwise off-policy evaluation, we derive the variance-optimal action-level logging policy for estimating the average treatment effect between two policies, which has a closed-form solution for any fixed control variate. Second, we use historical logs to jointly optimize the logging policy and a control variate to further reduce variance. Our experimental results in simulated policy A/B tests show that our designs estimate the average treatment effect more accurately than existing variance reduction methods on every evaluated setting, while generally improving statistical power and reducing how often the worse policy is selected. As a result, our designs enable practitioners to reach reliable deployment decisions with considerably less online traffic.",
+          "url": "https://arxiv.org/abs/2611.24757",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.48550/arxiv.2611.24757",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 0.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Variance-Optimal Counterfactual Policy Design for Sample-Efficient Online A/B Testing",
+            "method": "Online A/B testing is the standard approach for evaluating changes to user-facing systems, such as a new recommendation or ranking policy, before deployment. While the difference-in-means estimator of a standard A/B test is unbiased, it oft",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Stabilizing Off-Policy Reinforcement Learning via Stationary Distribution Estimation and Robust Bootstrapping",
+          "authors": [
+            "Fengdi Che"
+          ],
+          "author_details": [
+            {
+              "name": "Fengdi Che",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "off-policy evaluation",
+            "off-policy learning",
+            "distribution shift",
+            "partial coverage",
+            "policy gradient theorem",
+            "importance sampling",
+            "density ratio estimation",
+            "target network",
+            "temporal difference learning",
+            "function approximation",
+            "value estimation"
+          ],
+          "journal": "ERA: Education and Research Archive (University of Alberta)",
+          "published": "2026-11-17",
+          "abstract": "Off-policy evaluation is central to data-efficient reinforcement learning and risk-aware deployment. Still, the evaluation is undermined by distribution shift and partial coverage: temporal-difference (TD) updates can become non-contractive and diverge under the combination of off-policy data, function approximation, and bootstrapping. This thesis develops principled, computationally tractable methods to (i) correct the stationary-distribution mismatch in gradient and value estimation and (ii) stabilize off-policy bootstrapping under function approximation. First, the thesis shows that common on-policy policy-gradient implementations combine discounted returns with an undiscounted stationary distribution, producing a discount-factor mismatch that can stall learning. It extends the policy gradient theorem by restoring unbiased gradients via a reweighting correction from the undiscounted to the discounted stationary distribution, and it estimates this correction via regression on discount-factor powers from a Monte Carlo perspective. Second, the thesis generalizes this Monte Carlo viewpoint to the off-policy evaluation (OPE) setting. It introduces Average-DICE, a density-ratio estimator that averages discounted importance-sampling-ratio products across occurrences of each state, yielding a consistent and unbiased correction from the behaviour-stationary distribution to the target discounted-stationary distribution. Coupled with least-squares regression, Average-DICE provides a simple optimization objective with convergence guarantees under linear function approximation and empirically fast convergence to accurate policy-value estimates on discrete and continuous control benchmarks. Third, the thesis analyzes when explicit state distribution correction may be unnecessary for stability. In an over-parameterized linear regime, it proves that combining a target network with TD yields a weaker convergence condition that is naturally satisfied for expected updates and for batch trajectory data; extensions with normalized per-step importance sampling correct action choices while controlling variance. The resulting algorithms avoid classic divergence modes and achieve fast, stable value prediction. Finally, the thesis discusses limitations and future directions on stabilizing off-policy value estimation under distribution shift, severe partial coverage and extrapolation.",
+          "url": "https://doi.org/10.7939/86011",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.7939/86011",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 0.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Stabilizing Off-Policy Reinforcement Learning via Stationary Distribution Estimation and Robust Bootstrapping",
+            "method": "Off-policy evaluation is central to data-efficient reinforcement learning and risk-aware deployment. Still, the evaluation is undermined by distribution shift and partial coverage: temporal-difference (TD) updates can become non-contractive",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "A Practitioner-Oriented Review of Reinforcement Learning for the Joint Optimization of Ads and Organic Content in Large-Scale Recommender Systems",
+          "authors": [
+            "Armando Ordorica",
+            "Yuri Lawryshyn"
+          ],
+          "author_details": [
+            {
+              "name": "Armando Ordorica",
+              "affiliations": [
+                "University of Toronto"
+              ]
+            },
+            {
+              "name": "Yuri Lawryshyn",
+              "affiliations": [
+                "University of Toronto"
+              ]
+            }
+          ],
+          "keywords": [
+            "reinforcement learning",
+            "recommender systems",
+            "advertisement placement",
+            "organic matter content",
+            "Markov decision process",
+            "contextual bandits",
+            "counterfactual policy analysis",
+            "offline reinforcement learning",
+            "reward function design",
+            "exploration safety",
+            "scalability",
+            "hybrid architecture"
+          ],
+          "journal": "ACM Transactions on Recommender Systems",
+          "published": "2026-11-17",
+          "abstract": "Balancing advertisements with organic content is a challenge for large-scale recommendation platforms. Ads are central to platform revenue, but jointly serving them with organic content creates trade-offs between monetization and user experience. Many production systems frame these decisions as supervised learning problems that optimize immediate ad clickthrough, estimating immediate outcomes under a historical logging policy while treating decisions as independent. Formulating joint ad and organic ranking as long-horizon optimization over action sequences, under policy-induced state evolution, remains an open research problem. Reinforcement Learning (RL) offers a principled framework for modeling recommendation as sequential decision-making under uncertainty, but at scale it must represent high-dimensional state and action spaces, specify robust reward functions, explore safely, and manage substantial computational cost. This practitioner-oriented survey synthesizes prior RL work on the joint optimization of ads and organic content, distilling design choices, trade-offs, and evaluation practices through a unifying taxonomy that organizes each system by how it formulates the Markov Decision Process (MDP) in terms of state, action, and reward, and learns its policy. We find that industrial systems favor hybrid architectures and offline or constrained RL, such as contextual bandits and counterfactual policy evaluation, that learn from logged data while balancing scalability, safety, and interpretability.",
+          "url": "https://doi.org/10.1145/3859366",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1145/3859366",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 0.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: A Practitioner-Oriented Review of Reinforcement Learning for the Joint Optimization of Ads and Organic Content in Large-Scale Recommender Systems",
+            "method": "Balancing advertisements with organic content is a challenge for large-scale recommendation platforms. Ads are central to platform revenue, but jointly serving them with organic content creates trade-offs between monetization and user exper",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "reinforcement-learning",
+      "name": "Reinforcement Learning",
+      "papers": [
+        {
+          "title": "Enhancing Performance and User Engagement in Everyday Stress Monitoring: A Context-Aware Active Reinforcement Learning Approach",
+          "authors": [
+            "Seyed Amir Hossein Aqajari",
+            "Ziyu Wang",
+            "Ali Tazarv",
+            "Sina Labbaf",
+            "Salar Jafarlou",
+            "Brenda Nguyen",
+            "Nikil D. Dutt",
+            "Marco Levorato",
+            "Amir M. Rahmani"
+          ],
+          "author_details": [
+            {
+              "name": "Seyed Amir Hossein Aqajari",
+              "affiliations": [
+                "University of California, Irvine"
+              ]
+            },
+            {
+              "name": "Ziyu Wang",
+              "affiliations": [
+                "University of California, Irvine"
+              ]
+            },
+            {
+              "name": "Ali Tazarv",
+              "affiliations": [
+                "University of California, Irvine"
+              ]
+            },
+            {
+              "name": "Sina Labbaf",
+              "affiliations": [
+                "University of California, Irvine"
+              ]
+            },
+            {
+              "name": "Salar Jafarlou",
+              "affiliations": [
+                "University of California, Irvine"
+              ]
+            },
+            {
+              "name": "Brenda Nguyen",
+              "affiliations": [
+                "University of California, Irvine"
+              ]
+            },
+            {
+              "name": "Nikil D. Dutt",
+              "affiliations": [
+                "University of California, Irvine"
+              ]
+            },
+            {
+              "name": "Marco Levorato",
+              "affiliations": [
+                "University of California, Irvine"
+              ]
+            },
+            {
+              "name": "Amir M. Rahmani",
+              "affiliations": [
+                "University of California, Irvine"
+              ]
+            }
+          ],
+          "keywords": [
+            "stress monitoring",
+            "ecological momentary assessment",
+            "photoplethysmography",
+            "smartwatches",
+            "user engagement",
+            "wearable sensing"
+          ],
+          "journal": "ACM Transactions on Computing for Healthcare",
+          "published": "2026-11-16",
+          "abstract": "Accurate stress monitoring in everyday settings requires informative labels without excessive user burden. Ecological Momentary Assessments (EMAs) provide self-reported labels, but poorly timed or frequent prompts can reduce their utility. This article presents a context-aware active reinforcement learning algorithm for stress detection using photoplethysmography (PPG) from smartwatches and contextual data from smartphones. The algorithm uses the user’s current context and response history to decide when to trigger an EMA. We first evaluate context-aware label selection in an offline study and then deploy the approach for real-time EMA triggering in a separate online cohort. Under the reported evaluation, Random Forest F1 increased from 0.21 for the offline cohort to 0.32 for the online cohort; adding contextual features increased it to 0.36. Personalization increased AUC by up to 0.10 across Random Forest, XGBoost, and SVM classifiers. These results support context-aware EMA scheduling and personalized modeling for real-world stress monitoring, while differences between the study cohorts limit causal attribution of the observed performance gains.",
+          "url": "https://doi.org/10.1145/3837063",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1145/3837063",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 28,
+          "score": 4.367,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Enhancing Performance and User Engagement in Everyday Stress Monitoring: A Context-Aware Active Reinforcement Learning Approach",
+            "method": "Accurate stress monitoring in everyday settings requires informative labels without excessive user burden. Ecological Momentary Assessments (EMAs) provide self-reported labels, but poorly timed or frequent prompts can reduce their utility. ",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Ergodicity in reinforcement learning",
+          "authors": [
+            "Dominik Baumann",
+            "Erfaun Noorani",
+            "Arsenii Mustafin",
+            "Xinyi Sheng",
+            "Bert Verbruggen",
+            "Arne Vanhoyweghen",
+            "Vincent Ginis",
+            "Thomas B. Schön"
+          ],
+          "author_details": [
+            {
+              "name": "Dominik Baumann",
+              "affiliations": [
+                "Aalto University"
+              ]
+            },
+            {
+              "name": "Erfaun Noorani",
+              "affiliations": [
+                "MIT Lincoln Laboratory"
+              ]
+            },
+            {
+              "name": "Arsenii Mustafin",
+              "affiliations": [
+                "Aalto University"
+              ]
+            },
+            {
+              "name": "Xinyi Sheng",
+              "affiliations": [
+                "Aalto University"
+              ]
+            },
+            {
+              "name": "Bert Verbruggen",
+              "affiliations": [
+                "Vrije Universiteit Brussel"
+              ]
+            },
+            {
+              "name": "Arne Vanhoyweghen",
+              "affiliations": [
+                "Vrije Universiteit Brussel"
+              ]
+            },
+            {
+              "name": "Vincent Ginis",
+              "affiliations": [
+                "Vrije Universiteit Brussel",
+                "Harvard University"
+              ]
+            },
+            {
+              "name": "Thomas B. Schön",
+              "affiliations": [
+                "Uppsala University"
+              ]
+            }
+          ],
+          "keywords": [
+            "ergodicity",
+            "reinforcement learning",
+            "ergodic Markov chains",
+            "long-term performance",
+            "ergodicity breaking"
+          ],
+          "journal": "Philosophical Transactions of the Royal Society A Mathematical Physical and Engineering Sciences",
+          "published": "2026-11-19",
+          "abstract": "In reinforcement learning, we typically aim to optimize the expected value of the sum of rewards an agent collects over a trajectory. However, if the process generating these rewards is non-ergodic, the expected value, i.e. the average over infinitely many trajectories with a given policy, is uninformative for the average over a single, but infinitely long trajectory. Thus, if we care about how the individual agent performs during deployment, the expected value is not a good optimization objective. In this paper, we discuss the impact of non-ergodic reward processes on reinforcement learning agents through an instructive example, relate the notion of ergodic reward processes to more widely used notions of ergodic Markov chains, and present existing solutions that optimize long-term performance of individual trajectories under non-ergodic reward dynamics. This article is part of the theme issue ‘Ergodicity and ergodicity breaking in the sciences’.",
+          "url": "https://doi.org/10.1098/rsta.2025.0156",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1098/rsta.2025.0156",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 3,
+          "score": 2.386,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Ergodicity in reinforcement learning",
+            "method": "In reinforcement learning, we typically aim to optimize the expected value of the sum of rewards an agent collects over a trajectory. However, if the process generating these rewards is non-ergodic, the expected value, i.e. the average over",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Context-Picker: Dynamic Context Selection Using Multi-stage Reinforcement Learning",
+          "authors": [
+            "Siyuan Zhu",
+            "Chengdong Xu",
+            "Kaiqiang Ke",
+            "Chao Yu"
+          ],
+          "author_details": [
+            {
+              "name": "Siyuan Zhu",
+              "affiliations": []
+            },
+            {
+              "name": "Chengdong Xu",
+              "affiliations": []
+            },
+            {
+              "name": "Kaiqiang Ke",
+              "affiliations": []
+            },
+            {
+              "name": "Chao Yu",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "context selection",
+            "long-context question answering",
+            "multi-hop question answering",
+            "reinforcement learning",
+            "evidence selection",
+            "factoid questions",
+            "reward sparsity",
+            "reward shaping",
+            "retrieval-augmented generation"
+          ],
+          "journal": "Communications in computer and information science",
+          "published": "2026-11-23",
+          "abstract": "",
+          "url": "https://doi.org/10.1007/978-981-92-8230-2_32",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1007/978-981-92-8230-2_32",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 2,
+          "score": 2.099,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Context-Picker: Dynamic Context Selection Using Multi-stage Reinforcement Learning",
+            "method": "The source did not provide an abstract.",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Physics-informed offline reinforcement learning reduces worst-case fuel risk in maritime routing",
+          "authors": [
+            "Aniruddha Bora",
+            "Julie Steele Chalfant",
+            "Chryssostomos Chryssostomidis"
+          ],
+          "author_details": [
+            {
+              "name": "Aniruddha Bora",
+              "affiliations": [
+                "Texas State University"
+              ]
+            },
+            {
+              "name": "Julie Steele Chalfant",
+              "affiliations": [
+                "MIT Sea Grant",
+                "Massachusetts Institute of Technology"
+              ]
+            },
+            {
+              "name": "Chryssostomos Chryssostomidis",
+              "affiliations": [
+                "MIT Sea Grant",
+                "Massachusetts Institute of Technology"
+              ]
+            }
+          ],
+          "keywords": [
+            "physics-informed reinforcement learning",
+            "offline reinforcement learning",
+            "fuel consumption",
+            "CO2 emissions",
+            "maritime safety",
+            "worst-case risk",
+            "ocean reanalysis",
+            "AIS data",
+            "wave protection",
+            "forecast uncertainty"
+          ],
+          "journal": "Scientific Reports",
+          "published": "2026-11-18",
+          "abstract": "International shipping produces approximately 3% of global greenhouse gas emissions, yet voyage routing remains dominated by heuristic methods that adapt poorly to varying ocean conditions. Here we present Pier (Physics-Informed, Energy-efficient, Risk-aware routing), an offline reinforcement learning framework that learns fuel-efficient, safety-aware routing policies from physics-calibrated environments grounded in historical vessel-tracking and ocean-reanalysis data, requiring no online simulator. Validated on one full year (2023) of Automatic Identification System data across seven Gulf of Mexico routes, Pier reduces mean fuel consumption and, more strongly, its variance and worst-case tail. Across five routes, mean per-voyage CO 2 is 10.2% lower than great-circle routing (bootstrap 95% CI [2.9%, 16.7%]; Monte Carlo [9.3%, 11.0%]). Per-voyage CO 2 variance is 3.7 \\(\\times\\) lower (Levene’s test \\(p = 0.0020\\) ), and voyages exceeding 2 \\(\\times\\) the median CO 2 fall from 3.0% to 0.3% (2 of 577), with the worst single voyage reduced by 65%. Pier is forecast-independent: in an exploratory experiment, classical path optimization’s wave protection degrades as forecast noise grows ( \\(\\sim\\) 2.2 \\(\\times\\) at \\(\\sigma = 0.25\\) ), while Pier maintains constant performance from local observations alone. Pier demonstrates that physics-informed offline reinforcement learning enables stable, risk-aware decision-making in safety-critical transportation domains where online simulation is unavailable.",
+          "url": "https://doi.org/10.1038/s41598-026-79923-y",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1038/s41598-026-79923-y",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 1,
+          "score": 1.693,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Physics-informed offline reinforcement learning reduces worst-case fuel risk in maritime routing",
+            "method": "International shipping produces approximately 3% of global greenhouse gas emissions, yet voyage routing remains dominated by heuristic methods that adapt poorly to varying ocean conditions. Here we present Pier (Physics-Informed, Energy-eff",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Control-Barrier-Function Shielded Conservative Distributional Reinforcement Learning for Anti-Misoperation AGC of Thermal Power Units",
+          "authors": [
+            "Mujie Zhang",
+            "Yajun Wu",
+            "Dongsheng Li",
+            "Yankai Zhu",
+            "Zhengyan Zhao"
+          ],
+          "author_details": [
+            {
+              "name": "Mujie Zhang",
+              "affiliations": [
+                "State Grid Corporation of China (China)"
+              ]
+            },
+            {
+              "name": "Yajun Wu",
+              "affiliations": [
+                "State Grid Corporation of China (China)"
+              ]
+            },
+            {
+              "name": "Dongsheng Li",
+              "affiliations": [
+                "State Grid Corporation of China (China)"
+              ]
+            },
+            {
+              "name": "Yankai Zhu",
+              "affiliations": [
+                "North China Electric Power University",
+                "State Key Laboratory of Alternate Electrical Power System with Renewable Energy Sources"
+              ]
+            },
+            {
+              "name": "Zhengyan Zhao",
+              "affiliations": [
+                "North China Electric Power University",
+                "State Key Laboratory of Alternate Electrical Power System with Renewable Energy Sources"
+              ]
+            }
+          ],
+          "keywords": [
+            "automatic generation control",
+            "control barrier functions",
+            "distributional reinforcement learning",
+            "conditional value at risk",
+            "thermal power units",
+            "ramp rate limits",
+            "steam pressure control",
+            "frequency regulation",
+            "safety-critical control",
+            "low load operation"
+          ],
+          "journal": "Energy Engineering",
+          "published": "2027-01-01",
+          "abstract": "High shares of variable renewable generation increasingly require thermal units to provide deeper, faster, and more frequent automatic generation control (AGC) while operating close to low-load, steam-pressure, ramp-rate, and actuator limits. Under these conditions, an area-level regulation request that is valid for grid balancing can become unsafe at the plant interface because of nonlinear boiler–turbine dynamics, delayed measurements, sensor bias, and compound disturbances. This study therefore formulates AGC from the plant side: an area-level dispatcher allocates regulation among thermal generation, hydro generation, battery storage, and flexible load, while the proposed controller modifies only the command assigned to a 600 MW reheat thermal unit before it enters the plant distributed control system. A control-barrier-function (CBF) shielded conservative distributional reinforcement learning method is developed to prevent excessive ramping, steam-pressure excursions, valve over-actuation, low-load instability, and errors caused by delayed or biased measurements. Every transition used for training, validation, and testing is generated numerically by the declared behavior policy and benchmark generator; no measured AGC record or plant-historian data enter the reported results. Asynchronous signals are causally aligned on a 4 s decision grid, and a dedicated distributional safety-cost critic estimates the 0.95 conditional value-at-risk (CVaR) of discounted constraint cost. The nonlinear simulator is additionally cross-checked against the published plant-derived Bell–Åström model at seven operating points. Normalized power-transient NRMSE is 0.021–0.079 with correlation r ≥ 0.995 , while pressure-transient NRMSE is 0.084–0.254 with r = 0.733 –0.970. Ten independent training seeds and 3500 held-out numerical episodes show that the controller reduces cumulative absolute ACE from 218 to 165 MW min and improves the frequency nadir from − 0.073 to − 0.041 Hz relative to PI AGC. No hard violation occurs in 525,000 feasible test decisions, giving a one-sided 95% binomial upper bound of 0.00057% on the per-decision violation probability. The safety statement remains conditional on the declared plant model, uncertainty set, robust control-invariant subset, and bounded prediction errors. End-to-end CPU execution requires 6.8 ms on average and 9.6 ms at the 95th percentile.",
+          "url": "https://doi.org/10.32604/ee.2026.087017",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.32604/ee.2026.087017",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Control-Barrier-Function Shielded Conservative Distributional Reinforcement Learning for Anti-Misoperation AGC of Thermal Power Units",
+            "method": "High shares of variable renewable generation increasingly require thermal units to provide deeper, faster, and more frequent automatic generation control (AGC) while operating close to low-load, steam-pressure, ramp-rate, and actuator limit",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Dynamic Network Congestion Control: A Reinforcement Learning-based Perspective Review",
+          "authors": [
+            "Ehsan Abedini",
+            "Mohsen Nickray",
+            "Amir Jalaly Bidgoly"
+          ],
+          "author_details": [
+            {
+              "name": "Ehsan Abedini",
+              "affiliations": [
+                "University of Qom"
+              ]
+            },
+            {
+              "name": "Mohsen Nickray",
+              "affiliations": [
+                "University of Qom"
+              ]
+            },
+            {
+              "name": "Amir Jalaly Bidgoly",
+              "affiliations": [
+                "University of Qom"
+              ]
+            }
+          ],
+          "keywords": [
+            "congestion control",
+            "reinforcement learning",
+            "dynamic networks",
+            "transport layer",
+            "TCP",
+            "Q-learning",
+            "deep reinforcement learning",
+            "partially observable Markov decision processes",
+            "network simulation platform",
+            "throughput",
+            "fairness",
+            "delay"
+          ],
+          "journal": "International Journal of Engineering",
+          "published": "2027-01-01",
+          "abstract": "Congestion control is a fundamental challenge in modern computer networks, particularly in the transport layer of the TCP/IP protocol stack. While traditional algorithms such as TCP Reno and CUBIC have provided foundational approaches, their adaptability to dynamic and complex network environments remains limited. Reinforcement learning (RL) offers a promising solution due to its adaptive, data-driven nature and ability to optimize performance through interaction with the environment. This study presents a comprehensive survey of RL-based congestion control algorithms, categorizing and comparing existing research across four key dimensions: 1. the RL algorithms used (e.g., Q-learning, Deep RL, POMDP); 2. the parameters defined as state, action, and reward; 3. the simulation platforms employed (e.g., NS-3, Pantheon, Mininet); and 4. performance outcomes. The analysis highlights dominant trends in algorithm selection, parameter usage, and implementation environments. Our findings confirm that RL-based approaches often outperform traditional methods in terms of throughput, delay, fairness, and adaptability. Finally, we outline the current research gaps and propose directions for future work in this evolving field.",
+          "url": "https://doi.org/10.5829/ije.2027.40.03c.17",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.5829/ije.2027.40.03c.17",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Dynamic Network Congestion Control: A Reinforcement Learning-based Perspective Review",
+            "method": "Congestion control is a fundamental challenge in modern computer networks, particularly in the transport layer of the TCP/IP protocol stack. While traditional algorithms such as TCP Reno and CUBIC have provided foundational approaches, thei",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning",
+          "authors": [
+            "Mahmoud Gamal",
+            "Mennat Allah Mohamed Ahmed",
+            "Eman Mohamed Ahmed Hamdallah",
+            "Nermeen Mahmoud Kashef"
+          ],
+          "author_details": [
+            {
+              "name": "Mahmoud Gamal",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            },
+            {
+              "name": "Mennat Allah Mohamed Ahmed",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            },
+            {
+              "name": "Eman Mohamed Ahmed Hamdallah",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            },
+            {
+              "name": "Nermeen Mahmoud Kashef",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            }
+          ],
+          "keywords": [
+            "dense WLANs",
+            "channel selection",
+            "IEEE 802.11",
+            "multi-agent reinforcement learning",
+            "graph neural networks",
+            "interference modeling",
+            "access point coordination",
+            "throughput fairness",
+            "collision reduction",
+            "centralized training decentralized execution",
+            "proximal policy optimization"
+          ],
+          "journal": "International journal of intelligent engineering and systems",
+          "published": "2026-12-31",
+          "abstract": "Wireless local area networks (WLANs) must be optimized for reliable and efficient communication in the presence of contention and interference from dense wireless deployments.We propose a novel cooperative graphbased multi-agent reinforcement learning framework for intelligent channel selection in IEEE 802.11 networks.The framework combines cooperative multi-agent reinforcement learning with graph neural networks (GNNs) to form a model that captures interference-aware interactions between access points (APs) for adaptive optimization in dynamic WLAN environments.The authors explicitly model all transmission parameters for each AP as independent agent systems that choose their transmissions based on local observations that use graph representations of interference.GNNs provide a model of dynamic interference between nearby APs, allowing implicit coordination through local observations of neighbours rather than through explicit messaging.Proximal Policy Optimization (PPO) is utilized as the learning rule to provide stable and scalable learning in multi-agent scenarios.The overall framework is implemented under a centralized training/decentralized execution (CTDE) paradigm, where global network information is available only during training, while each access point executes its policy independently using local observations during deployment.Our evaluation using a realistic WLAN emulator showed that our framework produced an increase in throughput stability and a decrease in interference and collision rates relative to the randompolicy and MAPPO-without-GNN baselines implemented in this study.A matched-setting comparison against QMIX, a representative value-decomposition MARL baseline, is also reported, showing comparable throughput with a consistent latency advantage for the proposed framework.Our empirical results demonstrate a 55.5% throughput improvement of the full GNN-MAPPO model over the MAPPO variant without graph-based processing under the same training and execution settings.This improvement is accompanied by a 33.0%increase in average latency, while fairness improves by 21.7% and the collision rate is reduced by 52.4%.These results demonstrate that cooperative, graph-based reinforcement learning provides an effective mechanism for optimizing WLANs operating under complex, interference-driven conditions, while highlighting an explicit throughput-latency trade-off.",
+          "url": "https://doi.org/10.22266/ijies2026.1231.63",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.22266/ijies2026.1231.63",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning",
+            "method": "Wireless local area networks (WLANs) must be optimized for reliable and efficient communication in the presence of contention and interference from dense wireless deployments.We propose a novel cooperative graphbased multi-agent reinforceme",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "A Hybrid Federated Reinforcement Learning and Game-theoretic Framework for Energy-aware Clustering and Fault Diagnosis in IoT-enabled Wireless Sensor Networks",
+          "authors": [
+            "Lateef Abd Zaid Qudr"
+          ],
+          "author_details": [
+            {
+              "name": "Lateef Abd Zaid Qudr",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "federated learning",
+            "reinforcement learning",
+            "game theory",
+            "wireless sensor networks",
+            "Internet of Things",
+            "energy-aware clustering",
+            "cluster head selection",
+            "fault diagnosis",
+            "fault detection",
+            "distributed clustering",
+            "privacy preservation",
+            "energy consumption"
+          ],
+          "journal": "International journal of intelligent engineering and systems",
+          "published": "2026-12-31",
+          "abstract": "Wireless Sensor Networks (WSNs) are essential for IoT applications, yet conventional clustering protocols suffer from suboptimal cluster-head selection, ignoring node cooperation, privacy, and fault diagnosis.This study proposes a hybrid framework integrating Federated Learning (FL), Reinforcement Learning (RL), and Game Theory (GT) for cluster-head selection and fault diagnosis.The results show that FL, RL and GT are suitable for an effective, scalable and communication-efficient clustering solution for IoT-enabled WSNs.The energy saving results show that the energy saving can reach 9.1% with it compared with the best baseline (FL-DQN-DP-LEACH), 19.0% in Half Node Death.A 97.2% accuracy in fault detection and a 94.8% accuracy in classification with an Area Under the Receiver Operating Characteristic Curve (AUC of the ROC curve) of 0.97.Ablation results show that the performance would be reduced by removing FL, RL and GT with an overall energy consumption of the network increased by 20.3%, 16.3%, and 11.3% respectively from the complete proposed architecture.Statistically significance differences in performance are reported through deployment-level p aired comparisons and exact p-values are reported according to the adjusted significance thresholds.The study ensures full reproducibility through public source code and seed documentation.The results show that the integration of FL, RL and GT is a good decentralized clustering solution for WSNs enabled by IoT devices in terms of being effective, scalable and raw-data-local.",
+          "url": "https://doi.org/10.22266/ijies2026.1231.74",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.22266/ijies2026.1231.74",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: A Hybrid Federated Reinforcement Learning and Game-theoretic Framework for Energy-aware Clustering and Fault Diagnosis in IoT-enabled Wireless Sensor Networks",
+            "method": "Wireless Sensor Networks (WSNs) are essential for IoT applications, yet conventional clustering protocols suffer from suboptimal cluster-head selection, ignoring node cooperation, privacy, and fault diagnosis.This study proposes a hybrid fr",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "multi-agent-reinforcement-learning",
+      "name": "Multi-Agent Reinforcement Learning",
+      "papers": [
+        {
+          "title": "Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning",
+          "authors": [
+            "Mahmoud Gamal",
+            "Mennat Allah Mohamed Ahmed",
+            "Eman Mohamed Ahmed Hamdallah",
+            "Nermeen Mahmoud Kashef"
+          ],
+          "author_details": [
+            {
+              "name": "Mahmoud Gamal",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            },
+            {
+              "name": "Mennat Allah Mohamed Ahmed",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            },
+            {
+              "name": "Eman Mohamed Ahmed Hamdallah",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            },
+            {
+              "name": "Nermeen Mahmoud Kashef",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            }
+          ],
+          "keywords": [
+            "dense WLANs",
+            "channel selection",
+            "IEEE 802.11",
+            "multi-agent reinforcement learning",
+            "graph neural networks",
+            "interference modeling",
+            "access point coordination",
+            "throughput fairness",
+            "collision reduction",
+            "centralized training decentralized execution",
+            "proximal policy optimization"
+          ],
+          "journal": "International journal of intelligent engineering and systems",
+          "published": "2026-12-31",
+          "abstract": "Wireless local area networks (WLANs) must be optimized for reliable and efficient communication in the presence of contention and interference from dense wireless deployments.We propose a novel cooperative graphbased multi-agent reinforcement learning framework for intelligent channel selection in IEEE 802.11 networks.The framework combines cooperative multi-agent reinforcement learning with graph neural networks (GNNs) to form a model that captures interference-aware interactions between access points (APs) for adaptive optimization in dynamic WLAN environments.The authors explicitly model all transmission parameters for each AP as independent agent systems that choose their transmissions based on local observations that use graph representations of interference.GNNs provide a model of dynamic interference between nearby APs, allowing implicit coordination through local observations of neighbours rather than through explicit messaging.Proximal Policy Optimization (PPO) is utilized as the learning rule to provide stable and scalable learning in multi-agent scenarios.The overall framework is implemented under a centralized training/decentralized execution (CTDE) paradigm, where global network information is available only during training, while each access point executes its policy independently using local observations during deployment.Our evaluation using a realistic WLAN emulator showed that our framework produced an increase in throughput stability and a decrease in interference and collision rates relative to the randompolicy and MAPPO-without-GNN baselines implemented in this study.A matched-setting comparison against QMIX, a representative value-decomposition MARL baseline, is also reported, showing comparable throughput with a consistent latency advantage for the proposed framework.Our empirical results demonstrate a 55.5% throughput improvement of the full GNN-MAPPO model over the MAPPO variant without graph-based processing under the same training and execution settings.This improvement is accompanied by a 33.0%increase in average latency, while fairness improves by 21.7% and the collision rate is reduced by 52.4%.These results demonstrate that cooperative, graph-based reinforcement learning provides an effective mechanism for optimizing WLANs operating under complex, interference-driven conditions, while highlighting an explicit throughput-latency trade-off.",
+          "url": "https://doi.org/10.22266/ijies2026.1231.63",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.22266/ijies2026.1231.63",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning",
+            "method": "Wireless local area networks (WLANs) must be optimized for reliable and efficient communication in the presence of contention and interference from dense wireless deployments.We propose a novel cooperative graphbased multi-agent reinforceme",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Foundation Model-Aided Multi-Agent Reinforcement Learning for Wireless Random Access Network Optimization",
+          "authors": [
+            "Myeung Suk Oh",
+            "Zhiyao Zhang",
+            "Alvaro Velasquez",
+            "Nathaniel D. Bastian",
+            "Jia Liu"
+          ],
+          "author_details": [
+            {
+              "name": "Myeung Suk Oh",
+              "affiliations": [
+                "Georgia Southern University"
+              ]
+            },
+            {
+              "name": "Zhiyao Zhang",
+              "affiliations": [
+                "The Ohio State University"
+              ]
+            },
+            {
+              "name": "Alvaro Velasquez",
+              "affiliations": [
+                "University of Colorado Boulder"
+              ]
+            },
+            {
+              "name": "Nathaniel D. Bastian",
+              "affiliations": [
+                "Johns Hopkins University"
+              ]
+            },
+            {
+              "name": "Jia Liu",
+              "affiliations": [
+                "The Ohio State University"
+              ]
+            }
+          ],
+          "keywords": [
+            "medium access control scheduling",
+            "multi-agent reinforcement learning",
+            "foundation models",
+            "actor-critic",
+            "convergence analysis",
+            "training efficiency"
+          ],
+          "journal": "ACM International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (MobiHoc)",
+          "published": "2026-11-22",
+          "abstract": "Random access (RA) is one of the most foundational medium access control (MAC) layer scheduling schemes for handling unpredictable data traffic from multiple terminals. While multi-agent reinforcement learning (MARL) has been explored to optimize RA-based wireless networks, its reliance on experience-driven, distributed policy learning incurs significant training overhead for each optimization task, limiting its feasibility in real-world applications. In this work, we propose to leverage a foundation model (FM) to improve MARL efficiency across diverse RA network optimization tasks. Specifically, we design an FM-aided actor-critic algorithm within a consensus-based decentralized MARL architecture and provide its convergence analysis under local reward exchanges and nonlinear value function approximations to show that our algorithm achieves the same convergence order as the conventional MARL with critic model exchanges and linear approximations. Our numerical results show that our FM-based approach significantly enhances MARL speed for RA network optimization.",
+          "url": "https://doi.org/10.1145/3842721.3849640",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1145/3842721.3849640",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Foundation Model-Aided Multi-Agent Reinforcement Learning for Wireless Random Access Network Optimization",
+            "method": "Random access (RA) is one of the most foundational medium access control (MAC) layer scheduling schemes for handling unpredictable data traffic from multiple terminals. While multi-agent reinforcement learning (MARL) has been explored to op",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "SLICR: Strategy Logic-Guided Multi-Agent Reinforcement Learning",
+          "authors": [
+            "Arshia Rafieioskouie",
+            "Matthew Lucas",
+            "Tzu-Han Hsu",
+            "Borzoo Bonakdarpour"
+          ],
+          "author_details": [
+            {
+              "name": "Arshia Rafieioskouie",
+              "affiliations": []
+            },
+            {
+              "name": "Matthew Lucas",
+              "affiliations": []
+            },
+            {
+              "name": "Tzu-Han Hsu",
+              "affiliations": []
+            },
+            {
+              "name": "Borzoo Bonakdarpour",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "cs.AI",
+            "cs.LO"
+          ],
+          "journal": null,
+          "published": "2026-11-20",
+          "abstract": "Specification-guided reinforcement learning (RL) translates formal specifications of desired behavior of agents into shaped rewards. This paper introduces SLICR, a significant paradigm shift that advances the state of the art to specification-guided RL in adversarial settings under partial observability. We employ Strategy Logic (SL), which allows explicit quantification over agents' strategies and uses the linear temporal logic (LTL) to specify the agents' objectives and constraints. This enables reasoning not only about how agents should act to satisfy a specification, but also about how they should respond to the strategies and behaviors of other agents. We evaluate SLICR on three popular benchmarks: Predator-Prey, Google Research Football, and our home-grown extension of SMAC-HARD, demonstrating its effectiveness, scalability, and ability to adapt to diverse adversarial strategies.",
+          "url": "https://arxiv.org/abs/2611.27865v1",
+          "arxiv_id": "2611.27865v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: SLICR: Strategy Logic-Guided Multi-Agent Reinforcement Learning",
+            "method": "Specification-guided reinforcement learning (RL) translates formal specifications of desired behavior of agents into shaped rewards. This paper introduces SLICR, a significant paradigm shift that advances the state of the art to specificati",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Learning Inside Types: Epistemic Typestates for Safe Multi-Agent Reinforcement Learning",
+          "authors": [
+            "Lorenzo Bacchiani",
+            "Mario Bravetti",
+            "Giovanni Pau",
+            "Roberto Girau"
+          ],
+          "author_details": [
+            {
+              "name": "Lorenzo Bacchiani",
+              "affiliations": []
+            },
+            {
+              "name": "Mario Bravetti",
+              "affiliations": []
+            },
+            {
+              "name": "Giovanni Pau",
+              "affiliations": []
+            },
+            {
+              "name": "Roberto Girau",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "cs.AI"
+          ],
+          "journal": null,
+          "published": "2026-11-20",
+          "abstract": "Type disciplines make programs safe by construction: components checked against each other's types compose into programs that cannot go wrong in the ways the types exclude. Types suit reinforcement learning: a type constrains what an agent may choose, not how it chooses, so the guarantee holds for every policy a learner produces. We introduce epistemic typestates, a type discipline for safe multi-agent reinforcement learning. An agent's type is a protocol whose states record its beliefs, the worlds it cannot rule out from its own observations and actions, and permits only actions that are safe in every world of the belief, whatever the others do within their public types. Agents learn inside their types, which are built and checked one agent at a time and run without communication. We prove type soundness and team safety, give a synthesis that is sound and complete, build types from guards when worlds are infinite, and show that shields are a special case. All proofs are mechanised in Rocq. On nine benchmarks, no typed learner causes a safety violation, and task performance does not differ significantly from that of two recent multi-agent shielding methods. Where a contract-based method fails at five and ten agents, types for ten agents are built in under a second. In the two continuous benchmarks, Lagrangian learners cause thousands of violations in every training run.",
+          "url": "https://arxiv.org/abs/2611.27631v1",
+          "arxiv_id": "2611.27631v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Learning Inside Types: Epistemic Typestates for Safe Multi-Agent Reinforcement Learning",
+            "method": "Type disciplines make programs safe by construction: components checked against each other's types compose into programs that cannot go wrong in the ways the types exclude. Types suit reinforcement learning: a type constrains what an agent ",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Testing for Coordination Failures in Cooperative Multi-Agent Reinforcement Learning",
+          "authors": [
+            "Dennis Gross",
+            "Jørn Eirik Betten",
+            "Helge Spieker"
+          ],
+          "author_details": [
+            {
+              "name": "Dennis Gross",
+              "affiliations": []
+            },
+            {
+              "name": "Jørn Eirik Betten",
+              "affiliations": []
+            },
+            {
+              "name": "Helge Spieker",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "cs.MA",
+            "cs.AI",
+            "cs.SE"
+          ],
+          "journal": null,
+          "published": "2026-11-20",
+          "abstract": "Deep parallel cooperative multi-agent reinforcement learning (CMARL)} trains multiple agents that all act at every time step to optimize a common objective. Like single-agent RL, CMARL can produce unsafe behaviors that violate implicit safety requirements not captured by the reward, and these behaviors are hard to explain. However, testing CMARL policies for safety has received less attention than the safety testing of single-agent RL policies. In this paper, we propose DisQ, a test case selection method that identifies failure-revealing states in value-based CMARL by exploiting a signal specific to trained Q-learning agents. The signal is the Q-value gap, an explainable metric that flags a state when the agents' estimates of the achievable return diverge by more than a calibrated threshold. DisQ selects such states for execution and skips those without a gap. Our experiments in four CMARL benchmark environments show that, in most of the evaluated configurations, DisQ improves failure detection over single-agent RL testing methods applied to CMARL, namely random testing and search-based testing with genetic algorithms. Our main contributions are the Q-value gap, an indicator of potential miscoordination computable from a single state without executing the system, and DisQ, a test case selection method that adapts existing single-agent testing methods to CMARL.",
+          "url": "https://arxiv.org/abs/2611.27368v1",
+          "arxiv_id": "2611.27368v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Testing for Coordination Failures in Cooperative Multi-Agent Reinforcement Learning",
+            "method": "Deep parallel cooperative multi-agent reinforcement learning (CMARL)} trains multiple agents that all act at every time step to optimize a common objective. Like single-agent RL, CMARL can produce unsafe behaviors that violate implicit safe",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Topology-Aware Multi-Agent Reinforcement Learning for Cooperative Multi-UAV Coverage Path Planning",
+          "authors": [
+            "Li Wang",
+            "Wenjie Gan",
+            "Junhao Liang",
+            "Wanyuan Wang",
+            "Yanyan Liu"
+          ],
+          "author_details": [
+            {
+              "name": "Li Wang",
+              "affiliations": [
+                "University of Science and Technology of China"
+              ]
+            },
+            {
+              "name": "Wenjie Gan",
+              "affiliations": [
+                "Southeast University"
+              ]
+            },
+            {
+              "name": "Junhao Liang",
+              "affiliations": [
+                "Southeast University"
+              ]
+            },
+            {
+              "name": "Wanyuan Wang",
+              "affiliations": [
+                "Southeast University"
+              ]
+            },
+            {
+              "name": "Yanyan Liu",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "multi-agent reinforcement learning",
+            "Graphormer",
+            "collision avoidance",
+            "multi-UAV coordination",
+            "exploration planning"
+          ],
+          "journal": "Research Square",
+          "published": "2026-11-20",
+          "abstract": "Cooperative area coverage by multiple unmanned aerial vehicles (UAVs) requires efficient exploration while avoiding collisions and maintaining communication within each group. Existing coverage methods are mainly rule-based or learning-based. Rule-based methods depend heavily on handcrafted heuristics and have limited adaptability to complex environments, whereas learning-based methods often couple exploration planning with motion control in a single policy, increasing the difficulty of policy learning. As the UAV fleet size increases, group-based organization becomes increasingly important for scalable coordination. However, most existing methods still treat UAVs as a flat swarm and lack explicit mechanisms to distinguish intra-group interactions from inter-group coordination.To address these limitations, we develop a topology-aware hierarchical coverage framework tailored to fixed-group multi-UAV exploration. First, a planning--execution hierarchy decouples frontier-based target assignment from low-level motion control, thereby reducing the policy-learning burden. Second, the execution layer employs a group-aware hierarchical topology encoder. Its sequential Graphormer modules construct UAV-centric action representations by first encoding intra-group communication dependencies and then inter-group exploration relationships, enabling complementary exploration across groups while preserving intra-group communication. We evaluate the proposed method and the baselines on 200 unseen randomly generated maps, comprising 50 Easy, 100 Medium, and 50 Hard maps. On the Hard maps, our method achieves a final coverage rate (FCR) of 91.33%, exceeding the strongest reinforcement-learning-based baseline by 14.98 percentage points, while limiting the collision rate (CR) and communication violation rate (CVR) to 1.81% and 9.32%, respectively, with the lowest CVR among all compared methods.",
+          "url": "https://doi.org/10.21203/rs.3.rs-11009922/v1",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.21203/rs.3.rs-11009922/v1",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Topology-Aware Multi-Agent Reinforcement Learning for Cooperative Multi-UAV Coverage Path Planning",
+            "method": "Cooperative area coverage by multiple unmanned aerial vehicles (UAVs) requires efficient exploration while avoiding collisions and maintaining communication within each group. Existing coverage methods are mainly rule-based or learning-base",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Real-Time Conflict Avoidance in Railway Networks Using Multi-Agent Reinforcement Learning",
+          "authors": [
+            "Sri Chandana Hudukula Ram Kumar",
+            "Vijaya Bhaskar Adusumalli",
+            "Robert Richter"
+          ],
+          "author_details": [
+            {
+              "name": "Sri Chandana Hudukula Ram Kumar",
+              "affiliations": []
+            },
+            {
+              "name": "Vijaya Bhaskar Adusumalli",
+              "affiliations": []
+            },
+            {
+              "name": "Robert Richter",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "railway traffic management",
+            "conflict avoidance",
+            "multi-agent reinforcement learning",
+            "QMIX",
+            "graph embedding",
+            "train dispatching"
+          ],
+          "journal": "Lecture notes in mobility",
+          "published": "2026-11-20",
+          "abstract": "Real-time train rescheduling to avoid and resolve conflicts is a complex task for railway dispatchers. This work proposes a Multi-Agent Reinforcement Learning (MARL) approach for real-time conflict avoidance and resolution, based on the status of trains in a railway network. We present a use case in detail that deals with resolving sequencing conflicts by prioritizing high-priority trains. These conflict situations are communicated to train operators along with actionable suggestions for conflict avoidance. In our proposed approach, each train is modelled as an autonomous agent trained to make coordinated decisions within a shared environment. A simulation environment generates data by simulating train journeys. We introduce a novel observation space and global state design, combining graph embeddings to capture static infrastructure and handcrafted features for dynamic train and trip data. Validation on test scenario demonstrates the generalisation capabilities of the Optimistically Weighted QMIX (OW-QMIX) algorithm, highlighting its potential as a scalable, adaptive solution for real-time, autonomous railway traffic management.",
+          "url": "https://doi.org/10.1007/978-3-032-36095-3_146",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1007/978-3-032-36095-3_146",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Real-Time Conflict Avoidance in Railway Networks Using Multi-Agent Reinforcement Learning",
+            "method": "Real-time train rescheduling to avoid and resolve conflicts is a complex task for railway dispatchers. This work proposes a Multi-Agent Reinforcement Learning (MARL) approach for real-time conflict avoidance and resolution, based on the sta",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Green power consumption scheduling via CatBoost–LightGBM forecasting and hierarchical multi-agent reinforcement learning",
+          "authors": [
+            "Jianyun Li",
+            "Mingtao Shi",
+            "Rui Su",
+            "Guobin He",
+            "Kai Liu",
+            "Keyu Wu"
+          ],
+          "author_details": [
+            {
+              "name": "Jianyun Li",
+              "affiliations": [
+                "Yunnan Power Grid Co., Ltd. (China)"
+              ]
+            },
+            {
+              "name": "Mingtao Shi",
+              "affiliations": [
+                "Yunnan Power Grid Co., Ltd. (China)"
+              ]
+            },
+            {
+              "name": "Rui Su",
+              "affiliations": [
+                "Yunnan Power Grid Co., Ltd. (China)"
+              ]
+            },
+            {
+              "name": "Guobin He",
+              "affiliations": [
+                "Yunnan Power Grid Co., Ltd. (China)"
+              ]
+            },
+            {
+              "name": "Kai Liu",
+              "affiliations": [
+                "Yunnan Power Grid Co., Ltd. (China)"
+              ]
+            },
+            {
+              "name": "Keyu Wu",
+              "affiliations": [
+                "Kunming University of Science and Technology"
+              ]
+            }
+          ],
+          "keywords": [
+            "deep Q-network",
+            "deep deterministic policy gradient",
+            "multi-objective particle swarm optimization",
+            "renewable energy utilization",
+            "CO2 emissions",
+            "energy storage flexibility",
+            "forecast uncertainty"
+          ],
+          "journal": "Scientific Reports",
+          "published": "2026-11-20",
+          "abstract": "The increasing penetration of wind and photovoltaic generation creates uncertainty and coordination challenges for power-system operation. This paper develops an integrated green-power scheduling framework that combines a CatBoost–LightGBM forecasting ensemble with hierarchical multi-agent reinforcement learning. Feature-specific routing, weighted fusion, and residual correction are used to represent heterogeneous meteorological and temporal information. A regional deep Q-network (DQN) agent coordinates distributed virtual power plant (VPP) agents based on the deep deterministic policy gradient (DDPG) algorithm. A constrained multi-objective formulation links renewable-energy utilization, operating cost, carbon emissions, and power balance. Forecast intervals are retained as uncertainty descriptors, although calibrated scenario-based reinforcement learning remains to be validated. Adaptive penalties and multi-objective particle swarm optimization (MOPSO) are used to explore feasible scheduling trade-offs. The framework is evaluated using operational data from an industrial-park VPP in Yunnan, China. The results indicate that forecast quality, coordinated control, storage flexibility, and weather conditions influence scheduling performance. Computational cost, static objective weighting, limited extreme-weather coverage, and scalability to larger VPP populations remain important deployment considerations.",
+          "url": "https://doi.org/10.1038/s41598-026-79741-2",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1038/s41598-026-79741-2",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Green power consumption scheduling via CatBoost–LightGBM forecasting and hierarchical multi-agent reinforcement learning",
+            "method": "The increasing penetration of wind and photovoltaic generation creates uncertainty and coordination challenges for power-system operation. This paper develops an integrated green-power scheduling framework that combines a CatBoost–LightGBM ",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "multi-agent-ope",
+      "name": "Multi-Agent Off-Policy Evaluation",
+      "papers": []
+    },
+    {
+      "id": "causal-llm",
+      "name": "Causal Inference in Large Language Models",
+      "papers": [
+        {
+          "title": "Can an LLM Repair a Language Model in Weight Space Without Gradient Training?",
+          "authors": [
+            "Bharath Kumar Bolla",
+            "Raghavender Surya Upadhayula",
+            "Vishnu Surya Reddy Nandi",
+            "Ramesh Nandipalli"
+          ],
+          "author_details": [
+            {
+              "name": "Bharath Kumar Bolla",
+              "affiliations": []
+            },
+            {
+              "name": "Raghavender Surya Upadhayula",
+              "affiliations": []
+            },
+            {
+              "name": "Vishnu Surya Reddy Nandi",
+              "affiliations": []
+            },
+            {
+              "name": "Ramesh Nandipalli",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "cs.AI"
+          ],
+          "journal": null,
+          "published": "2026-11-19",
+          "abstract": "Although an external language model can select and test repairs to another model's weights, behavior can also be recovered through fixed numerical edits. We assessed the value of interactive selection in a controlled study of Transformer repair. After inspecting predictions, activation summaries, and weight statistics, the editor selects projection recipes to apply to the target without gradient updates. We analyzed 20 recorded sessions involving five masked and causal language models, comparing the selected edits with fixed projections, scripted and matched-budget black-box search, and low-rank adaptation. Under the core two-layer fault, live selection matches black-box search on SmolLM2 and Qwen2.5. For Pythia, live selection achieves 65.62% completion accuracy, compared with 0% for black-box search and 66.15% for a fixed projection. Under a separate compound fault affecting attention and feed-forward weights, both scripted and LLM-guided selection increase the descriptive five-checkpoint mean from 24.89% to 71.25% using the same operator family. On unmodified checkpoints, scripted projection yields small gains or losses on a separate set of framed questions. The experiments identify cases in which feedback changes an edit decision, operator coverage accounts for recovery, or supervised adaptation performs better. Combined with measurements of parameter restoration and preservation, these comparisons establish the scope of controller-guided repair for the tested faults and completion tasks.",
+          "url": "https://arxiv.org/abs/2611.25613v2",
+          "arxiv_id": "2611.25613v2",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 0.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Can an LLM Repair a Language Model in Weight Space Without Gradient Training?",
+            "method": "Although an external language model can select and test repairs to another model's weights, behavior can also be recovered through fixed numerical edits. We assessed the value of interactive selection in a controlled study of Transformer re",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "The Kernel Reality Check: Benchmarking and Distilling Efficient Attention at Scale",
+          "authors": [
+            "Fırat Öncel",
+            "Cem Subakan",
+            "Mirco Ravanelli",
+            "Çağatay Yıldız"
+          ],
+          "author_details": [
+            {
+              "name": "Fırat Öncel",
+              "affiliations": []
+            },
+            {
+              "name": "Cem Subakan",
+              "affiliations": []
+            },
+            {
+              "name": "Mirco Ravanelli",
+              "affiliations": []
+            },
+            {
+              "name": "Çağatay Yıldız",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "cs.LG"
+          ],
+          "journal": null,
+          "published": "2026-11-17",
+          "abstract": "Kernelized attention methods, which aim to replace the $O(N^2)$ complexity of softmax attention with $O(N)$ alternatives, have been the focus of intense research in the last five years. Despite growing interest, systematic evaluations and fair comparisons across approaches and scales are still missing. We analyze kernelized attention in two halves and highlight prominent limitations on each. On efficiency, FlashAttention achieves lower memory consumption and faster wall-clock time than SOTA kernelized methods during training and in vision transformers across most sequence lengths (with inference-time memory in causal language models the only clear exception), contradicting the core assumption for pure kernelized attention used as a drop-in replacement for softmax. We also discover that reported efficiency gains often fail to reproduce against modern baselines. On quality, current kernelized methods leave gaps of 2-10 points relative to softmax under a unified distillation protocol, and model scala alone does not close these gaps. We show this gap is not intrinsic to kernelization: LARA++, a principled extension of LARA that approximates softmax via importance sampling with adaptive proposal distributions, recovers up to 99% of softmax accuracy. We establish that the gap is closable; however, the computational overhead remains substantial, leaving the efficiency wall intact. Code is available at https://github.com/firatoncel/KernelRealityCheckNeurIPS2026",
+          "url": "https://arxiv.org/abs/2611.22947v1",
+          "arxiv_id": "2611.22947v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 0.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: The Kernel Reality Check: Benchmarking and Distilling Efficient Attention at Scale",
+            "method": "Kernelized attention methods, which aim to replace the $O(N^2)$ complexity of softmax attention with $O(N)$ alternatives, have been the focus of intense research in the last five years. Despite growing interest, systematic evaluations and f",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "SilverSpoon-KD: A General-Purpose Toolkit for Knowledge Distillation",
+          "authors": [
+            "Xaver R. Davey",
+            "David Broman"
+          ],
+          "author_details": [
+            {
+              "name": "Xaver R. Davey",
+              "affiliations": []
+            },
+            {
+              "name": "David Broman",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "cs.LG"
+          ],
+          "journal": null,
+          "published": "2026-11-17",
+          "abstract": "Knowledge distillation transfers deep learning representations from a teacher model to a student model, typically reducing model size or inference cost. However, knowledge distillation tooling has not kept pace with the breadth of research methods: existing toolkits typically support only a limited subset of techniques and use cases. We present SilverSpoon-KD, an open-source PyTorch toolkit that unifies different distillation paradigms and architectural relationships across workloads and applications behind a single API. Moreover, SilverSpoon-KD offers the first general-purpose blockwise knowledge distillation implementation with unique scalability features. We validate its versatility across vision, masked language model, and causal language models on tasks spanning homogeneous, heterogeneous, and quantization distillation across paradigms. We also evaluate SilverSpoon-KD by comparing its performance, including throughput and GPU memory usage, with existing toolkits. Despite extensive support for convenience, metric calculation, and tracking, we have found SilverSpoon-KD's performance to be on par with or better than existing toolkits.",
+          "url": "https://arxiv.org/abs/2611.22842v1",
+          "arxiv_id": "2611.22842v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 0.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: SilverSpoon-KD: A General-Purpose Toolkit for Knowledge Distillation",
+            "method": "Knowledge distillation transfers deep learning representations from a teacher model to a student model, typically reducing model size or inference cost. However, knowledge distillation tooling has not kept pace with the breadth of research ",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "causal-text",
+      "name": "Causal Inference in Text Analysis",
+      "papers": []
+    }
+  ]
+}
