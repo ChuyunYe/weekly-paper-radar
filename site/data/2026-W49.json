@@ -1,0 +1,1921 @@
+{
+  "week": "2026-W49",
+  "generated_at": "2026-11-30T09:28:07.310222Z",
+  "topics": [
+    {
+      "id": "causal-inference",
+      "name": "Causal Inference",
+      "papers": [
+        {
+          "title": "Causal Inference with Differences-in-Differences: Credible Answers to Hard Questions",
+          "authors": [
+            "Clément de Chaisemartin",
+            "Xavier D’Haultfœuille"
+          ],
+          "author_details": [
+            {
+              "name": "Clément de Chaisemartin",
+              "affiliations": []
+            },
+            {
+              "name": "Xavier D’Haultfœuille",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "causal inference",
+            "difference-in-differences",
+            "causal effects",
+            "policy evaluation",
+            "econometrics"
+          ],
+          "journal": "Princeton University Press eBooks",
+          "published": "2026-12-08",
+          "abstract": "",
+          "url": "https://doi.org/10.1515/9780691264196",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1515/9780691264196",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 1,
+          "score": 1.693,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Causal Inference with Differences-in-Differences: Credible Answers to Hard Questions",
+            "method": "The source did not provide an abstract.",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Class Flipping for Uplift Modeling and Heterogeneous Treatment Effect Estimation on Imbalanced RCT Data",
+          "authors": [
+            "Krzysztof Rudaś",
+            "Szymon Jaroszewicz"
+          ],
+          "author_details": [
+            {
+              "name": "Krzysztof Rudaś",
+              "affiliations": [
+                "Warsaw University of Technology",
+                "Institute of Computer Science",
+                "Polish Academy of Sciences"
+              ]
+            },
+            {
+              "name": "Szymon Jaroszewicz",
+              "affiliations": [
+                "Warsaw University of Technology",
+                "Institute of Computer Science",
+                "Polish Academy of Sciences"
+              ]
+            }
+          ],
+          "keywords": [
+            "uplift modeling",
+            "heterogeneous treatment effect estimation",
+            "class imbalance",
+            "randomized controlled trials",
+            "calibration",
+            "online advertising",
+            "imbalanced classification"
+          ],
+          "journal": "Machine Learning",
+          "published": "2026-11-25",
+          "abstract": "Uplift modeling and Heterogeneous Treatment Effect (HTE) estimation aim to predict the causal effect of an action, such as a medical treatment or a marketing campaign on a specific individual. In this paper, we focus on data from Randomized Controlled Experiments which guarantee a causal interpretation of the outcomes. Class imbalance is an important problem in uplift modeling/HTE because it occurs in many domains where it is applied, such as online advertising. Unfortunately classical undersampling or oversampling based approaches are difficult to apply in this context because they distort the predicted effect. Calibration methods have been proposed in the past, however, they do not guarantee correct predictions. In this work, we propose an approach alternative to undersampling, based on flipping the class value of selected records. We show that the proposed approach does not distort the predicted effect and does not require calibration. The method is especially useful for models based on class variable transformation (modified outcome models). We address those models separately, designing a transformation scheme which guarantees correct predictions and simultaneously resolves the problem of spurious correlations with treatment variable which degrade performance of those models. Experiments fully confirm our theoretical results. Additionally, we demonstrate that our method is a viable alternative also for other types of uplift models and for standard imbalanced classification problems.",
+          "url": "https://doi.org/10.1007/s10994-026-07201-z",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1007/s10994-026-07201-z",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 2,
+          "score": 1.099,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Class Flipping for Uplift Modeling and Heterogeneous Treatment Effect Estimation on Imbalanced RCT Data",
+            "method": "Uplift modeling and Heterogeneous Treatment Effect (HTE) estimation aim to predict the causal effect of an action, such as a medical treatment or a marketing campaign on a specific individual. In this paper, we focus on data from Randomized",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Machine Learning for Causal Inference and Preference Heterogeneity in Health Economics",
+          "authors": [
+            "Meimei Chen"
+          ],
+          "author_details": [
+            {
+              "name": "Meimei Chen",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "double machine learning",
+            "right censoring",
+            "breast cancer survival",
+            "preference heterogeneity",
+            "multinomial logistic regression",
+            "explainable boosting machine",
+            "latent class models",
+            "medical student career choice",
+            "mode choice",
+            "asymptotic normality"
+          ],
+          "journal": "Macquarie University",
+          "published": "2026-11-27",
+          "abstract": "Estimates of treatment effects and preferences inform decisions about healthcare and public services. Their interpretation depends on how models represent the relationships between outcomes, choices and observed characteristics. This thesis develops three approaches that combine interpretable econometric parameters with flexible machine learning for survival and discrete choice data. Applications to breast-cancer survival, medical students’ career choices and travel mode choice illustrate the approaches. The first paper extends double machine learning to treatment effects on survival probabilities under right censoring. An orthogonal score combines flexible estimates of treatment assignment, events and censoring, while cross-fitting supports inference at fixed time horizons. Simulations examine the bias and variability of estimated survival treatment effects, and a breast-cancer application estimates differences in survival probabilities between treatment groups. The second paper combines class-specific multinomial logit utilities with an explainable boosting machine for class membership. Additive membership functions describe nonlinear associations between respondent characteristics and preference classes, while an occupancy penalty and validation procedure guide class selection. The Italian medical-student application selects four classes with distinct job preferences. Calibrated simulations assess recovery of the generating classes and utility coefficients, showing gains over conventional latent class estimation under nonlinear membership relationships. The third paper develops a double machine learning multinomial logit estimator for explicit preference parameters in a partially linear utility model. We construct a projected orthogonal score and establish asymptotic normality and consistent clustered variance estimation, allowing additional observed utility relationships to be learned flexibly. Simulations show improvements in coefficient recovery and confidence interval coverage relative to a multinomial logit benchmark. The ModeCanada application demonstrates that flexible nuisance utility can change estimates and inference for preference heterogeneity while retaining the same attributes of interest. Together, the three papers show how flexible learning can support causal and preference analysis while preserving parameters that have a clear econometric interpretation. The methods assign machine learning distinct roles in adjustment, class membership and nuisance utility, extending the relationships that can be represented in each setting.",
+          "url": "https://doi.org/10.25949/35134390",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.25949/35134390",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Machine Learning for Causal Inference and Preference Heterogeneity in Health Economics",
+            "method": "Estimates of treatment effects and preferences inform decisions about healthcare and public services. Their interpretation depends on how models represent the relationships between outcomes, choices and observed characteristics. This thesis",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Sequential Cross Mapping for Dynamical Causal Inference and Critical Early Warning",
+          "authors": [
+            "Jinling Yan",
+            "Shao-Wu Zhang",
+            "Luonan Chen"
+          ],
+          "author_details": [
+            {
+              "name": "Jinling Yan",
+              "affiliations": []
+            },
+            {
+              "name": "Shao-Wu Zhang",
+              "affiliations": []
+            },
+            {
+              "name": "Luonan Chen",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "cs.LG"
+          ],
+          "journal": null,
+          "published": "2026-11-26",
+          "abstract": "Detecting critical transitions in complex biological systems is essential for understanding cell-fate decisions and anticipating disease deterioration. However, conventional early-warning methods primarily rely on molecular fluctuations and statistical correlations, and indirect causal dependencies and nonlinear interactions further complicate the reconstruction of underlying causal networks. To address these challenges, We propose sequential cross mapping (SCM), a framework that integrates delay-coordinate reconstruction, sequential locally weighted linear mapping, and partial correlation to infer direct causal interactions while eliminating indirect associations. Based on the reconstructed causal networks, we develop CDE to quantify dynamical fluctuations of causal networks, thereby identifying potential early-warning signals and dynamic causal biomarkers. Applications to simulated dynamical systems and real biological datasets demonstrate that this method effectively reconstruct direct causal networks and detect critical states. Furthermore, CDE enables the identification of candidate dynamic causal biomarkers associated with key biological processes, including cell differentiation, proliferation, and PI3K-Akt signaling. Overall, our approach provides a promising strategy for characterizing the dynamic evolution of molecular causal networks and identifying critical transitions in complex biological systems.",
+          "url": "https://arxiv.org/abs/2611.35498v1",
+          "arxiv_id": "2611.35498v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Sequential Cross Mapping for Dynamical Causal Inference and Critical Early Warning",
+            "method": "Detecting critical transitions in complex biological systems is essential for understanding cell-fate decisions and anticipating disease deterioration. However, conventional early-warning methods primarily rely on molecular fluctuations and",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Towards realist causal inference for contemporary social epidemiology: examining the impact of social protection on tuberculosis treatment outcomes",
+          "authors": [
+            "D J Carter"
+          ],
+          "author_details": [
+            {
+              "name": "D J Carter",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "cash transfers",
+            "tuberculosis treatment outcomes",
+            "Bolsa Família",
+            "social protection",
+            "critical realism",
+            "ecosocial theory",
+            "structural determinants of health",
+            "social determinants of health",
+            "program theory",
+            "targeted maximum likelihood estimation",
+            "treatment effect heterogeneity"
+          ],
+          "journal": "London School of Hygiene & Tropical Medicine",
+          "published": "2026-11-26",
+          "abstract": "Contemporary social epidemiology draws on both rigorous methods for causal inference and theoretically rich approaches to the social and structural determinants of health. Using multiple methodologies is a common practice in epidemiology, but it is usually pragmatic rather than scientifically intentional. In this PhD, I argue that the intentional integration of theory and methods – with explicit attention to philosophy of science – can enrich social epidemiological practice, producing understanding that no single approach could reach. I demonstrate this through a case study of the effects of cash transfers on tuberculosis (TB) outcomes in Brazil. The relationship between cash transfers and TB is now well established. However, questions of how, why, for whom, and in what contexts cash transfers work remain poorly characterised, and the theoretical work to support causal estimation in this space has lagged behind the growing empirical literature. Throughout this thesis, I draw on modern approaches to causal inference with theoretical insights from Nancy Krieger’s ecosocial theory and the philosophical approach of critical realism. Chapter 2 presents a theoretically naïve causal estimate of the average effect of receipt of Brazil’s Bolsa Família cash transfer programme on TB treatment outcomes in recipients in 2010, using propensity score matching in linked administrative health and social data. This average treatment effect is 10.6% (95% CI: 4.4%, 16.8%). Chapter 3 develops an ecosocial conceptual framework for the social and structural determinants of TB through narrative synthesis of the literature, further articulating how social protection might relate to outcomes across the cascade of care. Chapter 4 sets out a realist review protocol that translates this framework into testable programme theory, hypothesising material, psychosocial, embodied, and sociopolitical pathways of impact for social protection. Chapter 5 returns to the data from Chapter 2 and uses targeted maximum likelihood estimation – informed throughout by the theoretical work in Chapters 3 & 4 – to examine heterogeneity in the initial estimate and to estimate the impact of potential policy changes on TB outcomes. I find that programme coverage expansion has a greater impact than increases in transfer amounts, and find highly attenuated effects in racially minoritised populations. Chapter 6 takes these three threads further, proposing an integrated realist framework for contemporary social epidemiology by reconceptualising causal methods and assumptions and arguing for explicit realism as the basis of future epidemiological practice. This thesis offers both a worked case study and a sustained theoretical argument for moving the field towards realist causal inference.",
+          "url": "https://doi.org/10.17037/pubs.04684065",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.17037/pubs.04684065",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Towards realist causal inference for contemporary social epidemiology: examining the impact of social protection on tuberculosis treatment outcomes",
+            "method": "Contemporary social epidemiology draws on both rigorous methods for causal inference and theoretically rich approaches to the social and structural determinants of health. Using multiple methodologies is a common practice in epidemiology, b",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Design-based causal inference for ROC curves",
+          "authors": [
+            "Bufan Li",
+            "Haoyang Yu"
+          ],
+          "author_details": [
+            {
+              "name": "Bufan Li",
+              "affiliations": []
+            },
+            {
+              "name": "Haoyang Yu",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "stat.ME"
+          ],
+          "journal": null,
+          "published": "2026-11-25",
+          "abstract": "In randomized experiments, causal inference traditionally focuses on the average treatment effect, yet comparing the treatment and control potential outcome distributions is often of interest. Under complete randomization, we adopt a design-based framework without imposing an outcome model to study the receiver operating characteristic (ROC) curve, which measures the proportion of treated outcomes exceeding each upper quantile of the control distribution. We propose an estimator that depends only on pooled outcome ranks, establish its asymptotic normality, and construct conservative variance estimators and confidence intervals. We also develop covariate adjustment directly for the ROC estimator, preserving the target estimand while achieving an asymptotic variance no larger than that of the unadjusted estimator. We further construct simultaneous confidence bands over an interior range of quantile levels and extend pointwise inference to the extreme upper tail of the control distribution, with both extensions accommodating covariate adjustment. Simulation studies and an application to a large-scale online learning experiment illustrate the proposed methods.",
+          "url": "https://arxiv.org/abs/2611.34057v1",
+          "arxiv_id": "2611.34057v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Design-based causal inference for ROC curves",
+            "method": "In randomized experiments, causal inference traditionally focuses on the average treatment effect, yet comparing the treatment and control potential outcome distributions is often of interest. Under complete randomization, we adopt a design",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Design-based causal inference for ROC curves",
+          "authors": [
+            "Bufan Li",
+            "Haoyang Yu"
+          ],
+          "author_details": [
+            {
+              "name": "Bufan Li",
+              "affiliations": [
+                "Tsinghua University"
+              ]
+            },
+            {
+              "name": "Haoyang Yu",
+              "affiliations": [
+                "Tsinghua University"
+              ]
+            }
+          ],
+          "keywords": [
+            "receiver operating characteristic",
+            "asymptotic normality",
+            "variance estimation",
+            "confidence intervals",
+            "covariate adjustment",
+            "simultaneous confidence bands"
+          ],
+          "journal": "arXiv",
+          "published": "2026-11-25",
+          "abstract": "In randomized experiments, causal inference traditionally focuses on the average treatment effect, yet comparing the treatment and control potential outcome distributions is often of interest. Under complete randomization, we adopt a design-based framework without imposing an outcome model to study the receiver operating characteristic (ROC) curve, which measures the proportion of treated outcomes exceeding each upper quantile of the control distribution. We propose an estimator that depends only on pooled outcome ranks, establish its asymptotic normality, and construct conservative variance estimators and confidence intervals. We also develop covariate adjustment directly for the ROC estimator, preserving the target estimand while achieving an asymptotic variance no larger than that of the unadjusted estimator. We further construct simultaneous confidence bands over an interior range of quantile levels and extend pointwise inference to the extreme upper tail of the control distribution, with both extensions accommodating covariate adjustment. Simulation studies and an application to a large-scale online learning experiment illustrate the proposed methods.",
+          "url": "https://arxiv.org/abs/2611.34057",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.48550/arxiv.2611.34057",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Design-based causal inference for ROC curves",
+            "method": "In randomized experiments, causal inference traditionally focuses on the average treatment effect, yet comparing the treatment and control potential outcome distributions is often of interest. Under complete randomization, we adopt a design",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Causal Inference - Moving from Association to Causation",
+          "authors": [
+            "Keith McNulty"
+          ],
+          "author_details": [
+            {
+              "name": "Keith McNulty",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "causal inference",
+            "HR analytics",
+            "potential outcomes",
+            "structural causal models",
+            "confounding",
+            "selection bias",
+            "directed acyclic graphs",
+            "causal discovery",
+            "causal effect estimation",
+            "observational data",
+            "organizational decision-making"
+          ],
+          "journal": "Chapman & Hall/CRC eBooks",
+          "published": "2026-11-25",
+          "abstract": "Establishing causality is the \"holy grail\" of people analytics, moving beyond identifying associations and correlations to understand whether a specific intervention actually caused a change in outcomes. This chapter introduces the theoretical and practical frameworks necessary to transition from explanatory modeling to causal inference. It emphasizes that while regression can identify associations, additional structural assumptions and design considerations are required to claim evidence of a causal effect. The chapter begins by introducing the Rubin Causal Model and the concept of \"potential outcomes,\" which provides the mathematical basis for defining a causal effect. It then explains how structural causal models can be used to identify and mitigate confounding variables and selection bias, which often plague observational data. Using a practical example around a recruiting selection process, the chapter covers hands-on techniques for causal discovery and estimation, including Directed Acyclic Graphs (DAGs) and the backdoor criterion. By the end of the chapter, readers will understand the rigorous requirements for causal claims and how to design analytical studies that provide more certain guidance for organizational decision-making.",
+          "url": "https://doi.org/10.1201/9781003663102-15",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1201/9781003663102-15",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Causal Inference - Moving from Association to Causation",
+            "method": "Establishing causality is the \"holy grail\" of people analytics, moving beyond identifying associations and correlations to understand whether a specific intervention actually caused a change in outcomes. This chapter introduces the theoreti",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ope",
+      "name": "Off-Policy Evaluation",
+      "papers": [
+        {
+          "title": "StructOPE: Off-Policy Evaluation under Structural Shift — A Pre-Registered Protocol for Auditing Estimator Rankings under Team-Composition and Communication Faults in Multi-Agent Environments",
+          "authors": [
+            "Samir Baladi"
+          ],
+          "author_details": [
+            {
+              "name": "Samir Baladi",
+              "affiliations": [
+                "Ronin Institute for Independent Scholarship 2.0"
+              ]
+            }
+          ],
+          "keywords": [
+            "off-policy evaluation",
+            "structural change",
+            "multi-agent systems",
+            "team composition",
+            "communication structure",
+            "fault injection",
+            "falsification",
+            "maximum mean discrepancy",
+            "pre-registered protocol"
+          ],
+          "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+          "published": "2026-11-24",
+          "abstract": "StructOPE is a pre-registered, falsification-first research protocol for auditing Off-Policy Evaluation (OPE) estimator rankings under structural shift — changes in team composition (T0–T4) and communication structure (C0–C4) between data collection and evaluation in multi-agent environments. The protocol fixes the comparison object (state-conditioned action distributions p(a|s)), the distance metric (Maximum Mean Discrepancy with a Gaussian RBF kernel and median-heuristic bandwidth), an explicit rule for insufficient support (zero-support threshold n_min = 30, with sensitivity analysis at 20 and 50), a documented utility, a six-scenario Pilot design, a fault-injection specification, and a strict separation between exploratory pilot work and a frozen confirmatory stage. Executed experiments: Pilot-1 (324 runs), Pilot-2 (540 runs), Confirmatory (432 runs). Verification: 66 automated tests passed; V1–V7 separation checks passed; fault-injection determinism confirmed. The protocol treats a fixed set of OPE estimators (B1a, B1b, B2, B3a, B3b, B4) as objects whose rankings are audited. No new OPE estimator is proposed. The question is ranking preservation, not performance gain. Status: Pre-registered protocol, executed. Final verdict under review. Repository: https://github.com/gitdeeper16/structope OSF Preregistration: 10.17605/OSF.IO/EZJKF Figshare DOI: 10.6084/m9.figshare.35117266 Pypi Package: https://pypi.org/project/structope/ License: CC-BY-4.0 (documentation) + MIT (code)",
+          "url": "https://doi.org/10.5281/zenodo.24473998",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.5281/zenodo.24473997",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 1,
+          "score": 1.693,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: StructOPE: Off-Policy Evaluation under Structural Shift — A Pre-Registered Protocol for Auditing Estimator Rankings under Team-Composition and Communication Faults in Multi-Agent Environments",
+            "method": "StructOPE is a pre-registered, falsification-first research protocol for auditing Off-Policy Evaluation (OPE) estimator rankings under structural shift — changes in team composition (T0–T4) and communication structure (C0–C4) between data c",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "StructOPE: Off-Policy Evaluation under Structural Shift",
+          "authors": [
+            "Samir Baladi"
+          ],
+          "author_details": [
+            {
+              "name": "Samir Baladi",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "off-policy evaluation",
+            "structural change",
+            "multi-agent systems",
+            "falsification protocol",
+            "preregistration",
+            "maximum mean discrepancy",
+            "team composition",
+            "communication structure",
+            "fault injection"
+          ],
+          "journal": "Figshare",
+          "published": "2026-11-25",
+          "abstract": "StructOPE is a pre-experimental, falsification-first research protocol for auditing Off-Policy Evaluation (OPE) estimator rankings under structural shift — changes in team composition and communication structure in multi-agent environments. The project fixes the comparison object (state-conditioned action distributions), the distance metric (Maximum Mean Discrepancy with a Gaussian RBF kernel), explicit rules for insufficient support (n_min = 30), and a strict separation between exploratory pilot work and a frozen confirmatory stage. Executed experiments: Pilot-1 (324 runs), Pilot-2 (540 runs), Confirmatory (432 runs). Verification: 66 automated tests passed; V1–V7 separation checks passed; fault-injection determinism confirmed. The repository contains the full paper (PDF), 12 figures, source scripts, and all metadata. No new OPE estimator is proposed — the project audits existing estimators (B1a, B1b, B2, B3a, B3b, B4). Status: Pre-registered protocol, executed. Final verdict under review. DOI (pre-registration): 10.5281/zenodo.24473998 License: CC-BY-4.0 (documentation) + MIT (code)",
+          "url": "https://doi.org/10.6084/m9.figshare.35117266",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.6084/m9.figshare.35117266",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: StructOPE: Off-Policy Evaluation under Structural Shift",
+            "method": "StructOPE is a pre-experimental, falsification-first research protocol for auditing Off-Policy Evaluation (OPE) estimator rankings under structural shift — changes in team composition and communication structure in multi-agent environments.",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "StructOPE: Off-Policy Evaluation under Structural Shift — A Pre-Registered Protocol for Auditing Estimator Rankings under Team-Composition and Communication Faults in Multi-Agent Environments",
+          "authors": [
+            "Samir Baladi"
+          ],
+          "author_details": [
+            {
+              "name": "Samir Baladi",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "off-policy evaluation",
+            "structural change",
+            "multi-agent systems",
+            "team composition",
+            "communication structure",
+            "fault injection",
+            "falsification",
+            "maximum mean discrepancy",
+            "pre-registered protocol"
+          ],
+          "journal": "Open Science Framework",
+          "published": "2026-11-25",
+          "abstract": "StructOPE is a pre-registered, falsification-first research protocol for auditing Off-Policy Evaluation (OPE) estimator rankings under structural shift — changes in team composition (T0–T4) and communication structure (C0–C4) between data collection and evaluation in multi-agent environments. The protocol fixes the comparison object (state-conditioned action distributions p(a|s)), the distance metric (Maximum Mean Discrepancy with a Gaussian RBF kernel and median-heuristic bandwidth), an explicit rule for insufficient support (zero-support threshold n_min = 30, with sensitivity analysis at 20 and 50), a documented utility, a six-scenario Pilot design, a fault-injection specification, and a strict separation between exploratory pilot work and a frozen confirmatory stage. Executed experiments: Pilot-1 (324 runs), Pilot-2 (540 runs), Confirmatory (432 runs). Verification: 66 automated tests passed; V1–V7 separation checks passed; fault-injection determinism confirmed. The protocol treats a fixed set of OPE estimators (B1a, B1b, B2, B3a, B3b, B4) as objects whose rankings are audited. No new OPE estimator is proposed. The question is ranking preservation, not performance gain. Status: Pre-registered protocol, executed. Final verdict under review. Repository: https://github.com/gitdeeper16/structope Pre-registration DOI: 10.5281/zenodo.24473998 Figshare DOI: 10.6084/m9.figshare.35117266",
+          "url": "https://doi.org/10.17605/osf.io/ezjkf",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.17605/osf.io/ezjkf",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: StructOPE: Off-Policy Evaluation under Structural Shift — A Pre-Registered Protocol for Auditing Estimator Rankings under Team-Composition and Communication Faults in Multi-Agent Environments",
+            "method": "StructOPE is a pre-registered, falsification-first research protocol for auditing Off-Policy Evaluation (OPE) estimator rankings under structural shift — changes in team composition (T0–T4) and communication structure (C0–C4) between data c",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Essays on Health Economics, Behaviors, and Policy",
+          "authors": [
+            "Arin Shahbazian"
+          ],
+          "author_details": [
+            {
+              "name": "Arin Shahbazian",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "obesity",
+            "weight loss",
+            "weight maintenance",
+            "financial incentives",
+            "intrinsic motivation",
+            "treatment self-regulation",
+            "weight regain",
+            "incentive design",
+            "cost-effectiveness",
+            "online health interventions",
+            "health policy",
+            "principal stratification",
+            "structural nested mean models",
+            "serial mediation",
+            "user engagement",
+            "health care costs"
+          ],
+          "journal": "VTechWorks (Virginia Tech)",
+          "published": "2026-11-24",
+          "abstract": "Obesity remains one of the most persistent public health challenges, and behavioral weight control programs increasingly rely on financial incentives to motivate weight loss and maintenance. Yet fundamental questions remain about how these incentives work, for whom, and how they should be designed and sequenced to maximize long-term success. This dissertation addresses these questions using data from an 18-month randomized controlled trial of an online behavioral weight control program (N=418), combining causal inference, mediation analysis, and counterfactual policy evaluation across three interconnected studies. The first chapter examines the temporal dynamics of weight loss and maintenance through a survival analysis framework. Using Cox models, causal survival forests, and principal stratification, I find that financial incentives increase the rate of achieving a clinically meaningful weight loss (5%) by approximately 37% at any given time, with larger benefits for participants with higher baseline BMI. Participants who become fast weight losers only under treatment conditions go on to sustain longer maintenance benefits, establishing that the speed of early weight loss carries consequences for long-term outcomes. The second chapter investigates the psychological mechanisms underlying these treatment effects. Using the Treatment Self-Regulation Questionnaire and sequential mediation analysis, I trace how financial incentives limit the early decline in intrinsic motivation, which in turn raises the probability of weight loss success, and how weight loss success subsequently strengthens later intrinsic motivation, raising the probability of successful maintenance. Critically, the analysis finds no evidence that financial incentives crowd out intrinsic motivation or lead to greater weight regain once incentives are removed, indicating that incentives operate through cascading motivational channels rather than undermining internal drive. The third chapter turns to policy design, applying sequential G-estimation of structural nested mean models to evaluate counterfactual incentive regimes that the trial did not directly randomize. Regimes combining behavioral and outcome incentives outperform outcome-only designs by roughly 7 to 8 percentage points, while extending behavioral incentives continuously offers only a marginal, statistically indistinguishable improvement over the trial's alternating schedule. A cost-effectiveness analysis shows that the trial's alternating protocol and continuous outcome-only incentives are statistically indistinguishable in cost-effectiveness and together represent the most efficient designs, while extending behavioral incentives continuously is the least cost-effective of the active regimes, buying no statistically confirmed gain in success over the alternating protocol despite costing measurably more. An exploratory extension further suggests that predicted success depends less on early engagement alone than on whether that engagement continues into the program's second incentive phase. This points to sustained engagement as a promising target for future intervention design. Together, these three chapters offer a comprehensive account of how, why, and under what design financial incentives promote durable weight control. The findings show that incentive effectiveness depends on who is targeted, that psychological mechanisms sustain rather than undermine behavior change, and that well-timed, moderately structured incentive schedules can achieve near-optimal outcomes at substantially lower cost than more intensive designs. This dissertation contributes methodologically to the causal inference literature on treatment effect heterogeneity, mediation, and dynamic treatment regimes, and substantively to the design of scalable, cost-effective weight management programs that complement pharmacological treatment.",
+          "url": "https://hdl.handle.net/10919/144021",
+          "arxiv_id": null,
+          "doi": null,
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 0.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Essays on Health Economics, Behaviors, and Policy",
+            "method": "Obesity remains one of the most persistent public health challenges, and behavioral weight control programs increasingly rely on financial incentives to motivate weight loss and maintenance. Yet fundamental questions remain about how these ",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Evaluable Language-Model Treatment Policies for Sepsis Resuscitation via Offline Value-Guided Selection",
+          "authors": [
+            "Yue Pei",
+            "Shining Bo",
+            "Yingying Zhang",
+            "Qinggang Ge",
+            "Zhiling Zhao",
+            "Jian Cheng",
+            "Haogang Zhu"
+          ],
+          "author_details": [
+            {
+              "name": "Yue Pei",
+              "affiliations": []
+            },
+            {
+              "name": "Shining Bo",
+              "affiliations": []
+            },
+            {
+              "name": "Yingying Zhang",
+              "affiliations": []
+            },
+            {
+              "name": "Qinggang Ge",
+              "affiliations": []
+            },
+            {
+              "name": "Zhiling Zhao",
+              "affiliations": []
+            },
+            {
+              "name": "Jian Cheng",
+              "affiliations": []
+            },
+            {
+              "name": "Haogang Zhu",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "cs.LG"
+          ],
+          "journal": null,
+          "published": "2026-11-23",
+          "abstract": "Offline treatment learning must balance imitation, which stays close to logged evidence but ignores outcomes, against value maximisation, which uses outcomes but drifts toward treatments the records cannot verify. Numerical reinforcement learning strikes this balance during training. For large language models (LLMs), directly using sparse retrospective outcomes for fine-tuning raises challenges of delayed credit assignment and limited evidence for alternative treatments. We present R-LLMC, which strikes the balance at inference for sepsis resuscitation. A behaviour-supervised LLM, decoded into an exact distribution over 25 vasopressor-fluid actions, proposes clinician-anchored candidates; an offline critic selects among them by estimated long-term value. The policy has a closed form for off-policy evaluation, and its rationale is written after selection, so explanation cannot steer treatment. In experiments on held-out MIMIC-III patients, R-LLMC exceeded the clinician reference in doubly robust value by +0.214 (95\\% CI 0.091-0.300), with fitted Q evaluation agreeing.",
+          "url": "https://arxiv.org/abs/2611.30951v1",
+          "arxiv_id": "2611.30951v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 0.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Evaluable Language-Model Treatment Policies for Sepsis Resuscitation via Offline Value-Guided Selection",
+            "method": "Offline treatment learning must balance imitation, which stays close to logged evidence but ignores outcomes, against value maximisation, which uses outcomes but drifts toward treatments the records cannot verify. Numerical reinforcement le",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Evaluable Language-Model Treatment Policies for Sepsis Resuscitation via Offline Value-Guided Selection",
+          "authors": [
+            "Yue Pei",
+            "BO Shining",
+            "Yingying Zhang",
+            "葛庆岗",
+            "Zhiling Zhao",
+            "Jian Cheng",
+            "Haogang Zhu"
+          ],
+          "author_details": [
+            {
+              "name": "Yue Pei",
+              "affiliations": [
+                "Beihang University"
+              ]
+            },
+            {
+              "name": "BO Shining",
+              "affiliations": [
+                "Peking University Third Hospital"
+              ]
+            },
+            {
+              "name": "Yingying Zhang",
+              "affiliations": [
+                "Beihang University"
+              ]
+            },
+            {
+              "name": "葛庆岗",
+              "affiliations": [
+                "Peking University Third Hospital"
+              ]
+            },
+            {
+              "name": "Zhiling Zhao",
+              "affiliations": [
+                "Peking University Third Hospital"
+              ]
+            },
+            {
+              "name": "Jian Cheng",
+              "affiliations": [
+                "Beihang University"
+              ]
+            },
+            {
+              "name": "Haogang Zhu",
+              "affiliations": [
+                "Beihang University"
+              ]
+            }
+          ],
+          "keywords": [
+            "sepsis resuscitation",
+            "large language models",
+            "off-policy evaluation",
+            "MIMIC-III"
+          ],
+          "journal": "arXiv",
+          "published": "2026-11-23",
+          "abstract": "Offline treatment learning must balance imitation, which stays close to logged evidence but ignores outcomes, against value maximisation, which uses outcomes but drifts toward treatments the records cannot verify. Numerical reinforcement learning strikes this balance during training. For large language models (LLMs), directly using sparse retrospective outcomes for fine-tuning raises challenges of delayed credit assignment and limited evidence for alternative treatments. We present R-LLMC, which strikes the balance at inference for sepsis resuscitation. A behaviour-supervised LLM, decoded into an exact distribution over 25 vasopressor-fluid actions, proposes clinician-anchored candidates; an offline critic selects among them by estimated long-term value. The policy has a closed form for off-policy evaluation, and its rationale is written after selection, so explanation cannot steer treatment. In experiments on held-out MIMIC-III patients, R-LLMC exceeded the clinician reference in doubly robust value by +0.214 (95\\% CI 0.091-0.300), with fitted Q evaluation agreeing.",
+          "url": "https://arxiv.org/abs/2611.30951",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.48550/arxiv.2611.30951",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 0.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Evaluable Language-Model Treatment Policies for Sepsis Resuscitation via Offline Value-Guided Selection",
+            "method": "Offline treatment learning must balance imitation, which stays close to logged evidence but ignores outcomes, against value maximisation, which uses outcomes but drifts toward treatments the records cannot verify. Numerical reinforcement le",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "reinforcement-learning",
+      "name": "Reinforcement Learning",
+      "papers": [
+        {
+          "title": "Accelerating inverse materials design using generative diffusion models with reinforcement learning",
+          "authors": [
+            "Junwu Chen",
+            "Jeff Guo",
+            "Edvin Fako",
+            "Philippe Schwaller"
+          ],
+          "author_details": [
+            {
+              "name": "Junwu Chen",
+              "affiliations": [
+                "NCCR Catalysis",
+                "École Polytechnique Fédérale de Lausanne"
+              ]
+            },
+            {
+              "name": "Jeff Guo",
+              "affiliations": [
+                "NCCR Catalysis",
+                "École Polytechnique Fédérale de Lausanne"
+              ]
+            },
+            {
+              "name": "Edvin Fako",
+              "affiliations": [
+                "NCCR Catalysis",
+                "École Polytechnique Fédérale de Lausanne"
+              ]
+            },
+            {
+              "name": "Philippe Schwaller",
+              "affiliations": [
+                "NCCR Catalysis",
+                "École Polytechnique Fédérale de Lausanne"
+              ]
+            }
+          ],
+          "keywords": [
+            "inverse materials design",
+            "generative diffusion models",
+            "crystal structure generation",
+            "reinforcement learning",
+            "policy gradient",
+            "experience replay",
+            "high-k dielectrics",
+            "materials discovery"
+          ],
+          "journal": "Nature Machine Intelligence",
+          "published": "2026-11-26",
+          "abstract": "Diffusion models promise to accelerate materials design by directly generating novel structures with desired properties, but existing approaches such as conditional generation typically require expensive and substantial labelled data (>10,000) and lack adaptability. Here we present MatInvent, a general and efficient reinforcement learning workflow that optimizes diffusion models for goal-directed crystal generation. By formulating equivariant denoising as a multistep decision-making problem, MatInvent leverages policy gradient with reward-weighted Kullback–Leibler regularization, including experience replay and diversity filters to enhance optimization efficiency and sample diversity. For single-objective designs, MatInvent rapidly converges to target values within 60 iterations (~1,000 property evaluations) across electronic, magnetic, mechanical, thermal and physicochemical properties. Furthermore, MatInvent achieves robust optimization in design tasks with multiple conflicting properties, successfully proposing low-supply-chain-risk magnets and high- κ dielectrics. Compared with state-of-the-art methods, MatInvent exhibits comparable or superior generation performance under specified property constraints while markedly reducing the demand for property computation. Compatible with diverse diffusion model architectures and property constraints, MatInvent could offer broad applicability in materials discovery.",
+          "url": "https://doi.org/10.1038/s42256-026-01334-5",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1038/s42256-026-01334-5",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 28,
+          "score": 4.367,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Accelerating inverse materials design using generative diffusion models with reinforcement learning",
+            "method": "Diffusion models promise to accelerate materials design by directly generating novel structures with desired properties, but existing approaches such as conditional generation typically require expensive and substantial labelled data (>10,0",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Topology aware quantum circuit cutting via reinforcement learning",
+          "authors": [
+            "Abhishek Sadhu",
+            "Aritra Sarkar",
+            "Akash Kundu"
+          ],
+          "author_details": [
+            {
+              "name": "Abhishek Sadhu",
+              "affiliations": [
+                "International Institute of Information Technology, Hyderabad"
+              ]
+            },
+            {
+              "name": "Aritra Sarkar",
+              "affiliations": [
+                "QWorld Association"
+              ]
+            },
+            {
+              "name": "Akash Kundu",
+              "affiliations": [
+                "University of Helsinki"
+              ]
+            }
+          ],
+          "keywords": [
+            "circuit partitioning",
+            "quantum architecture search",
+            "reinforcement learning",
+            "quantum chemistry simulation",
+            "entanglement structure",
+            "variational quantum eigensolver"
+          ],
+          "journal": "Discover Quantum Science",
+          "published": "2026-11-26",
+          "abstract": "Simulating molecular systems on quantum processors has the potential to surpass classical methods in computational resource efficiency. The limited qubit connectivity, small processor size, and short coherence times of near-term quantum hardware constrain the applicability of quantum algorithms like quantum phase estimation and variational quantum eigensolver. Quantum circuit cutting has the potential to address these constraints by partitioning large circuits into smaller subcircuits, enabling execution on resource-limited devices. However, standard graph-theoretic partitioning often fails to account for the entanglement structure of the quantum state, leading to partitions that minimize wire cuts at the cost of increasing the simulation error. To address these limitations, in this article, we propose CutQAS, a framework that integrates quantum circuit cutting with quantum architecture search (QAS) to enhance quantum chemistry simulations. Our framework primarily contains two steps. First, an RL agent explores all possible topologies to identify an optimal circuit structure. Subsequently, a second RL agent refines the selected topology by determining optimal circuit cuts, ensuring efficient execution on constrained hardware. We demonstrate that CutQAS implicitly optimizes the Schmidt spectrum truncation, identifying partitions that yield higher accuracy by mapping a 4- and 6-qubit quantum chemistry problem onto a 3-qubit processor. This approach presents an improved solution for quantum chemistry applications, offering a systematic pathway to overcoming hardware constraints in near-term quantum computing.",
+          "url": "https://doi.org/10.1007/s44464-026-00054-4",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1007/s44464-026-00054-4",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 3,
+          "score": 2.386,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Topology aware quantum circuit cutting via reinforcement learning",
+            "method": "Simulating molecular systems on quantum processors has the potential to surpass classical methods in computational resource efficiency. The limited qubit connectivity, small processor size, and short coherence times of near-term quantum har",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Subgoal Graph-Augmented Planning for LLM-Guided Reinforcement Learning",
+          "authors": [
+            "Shanwei Fan",
+            "Bin Zhang",
+            "Zhiwei Xu",
+            "Yingxuan Teng",
+            "Siqi Dai",
+            "Lin Cheng",
+            "Guoliang Fan"
+          ],
+          "author_details": [
+            {
+              "name": "Shanwei Fan",
+              "affiliations": [
+                "Chinese Academy of Sciences",
+                "Institute of Automation",
+                "University of Chinese Academy of Sciences"
+              ]
+            },
+            {
+              "name": "Bin Zhang",
+              "affiliations": [
+                "Chinese Academy of Sciences",
+                "Institute of Automation",
+                "University of Chinese Academy of Sciences"
+              ]
+            },
+            {
+              "name": "Zhiwei Xu",
+              "affiliations": [
+                "Shandong University"
+              ]
+            },
+            {
+              "name": "Yingxuan Teng",
+              "affiliations": [
+                "Chinese Academy of Sciences",
+                "Institute of Automation",
+                "University of Chinese Academy of Sciences"
+              ]
+            },
+            {
+              "name": "Siqi Dai",
+              "affiliations": [
+                "Chinese Academy of Sciences",
+                "Institute of Automation",
+                "University of Chinese Academy of Sciences"
+              ]
+            },
+            {
+              "name": "Lin Cheng",
+              "affiliations": [
+                "Chinese Academy of Sciences",
+                "Institute of Automation",
+                "University of Chinese Academy of Sciences"
+              ]
+            },
+            {
+              "name": "Guoliang Fan",
+              "affiliations": [
+                "Chinese Academy of Sciences",
+                "Institute of Automation",
+                "University of Chinese Academy of Sciences"
+              ]
+            }
+          ],
+          "keywords": [
+            "Minecraft",
+            "Overcooked",
+            "crafters"
+          ],
+          "journal": "Lecture notes in computer science",
+          "published": "2026-11-27",
+          "abstract": "",
+          "url": "https://doi.org/10.1007/978-981-92-8131-2_4",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1007/978-981-92-8131-2_4",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 2,
+          "score": 2.099,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Subgoal Graph-Augmented Planning for LLM-Guided Reinforcement Learning",
+            "method": "The source did not provide an abstract.",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Context-Picker: Dynamic Context Selection Using Multi-stage Reinforcement Learning",
+          "authors": [
+            "Siyuan Zhu",
+            "Chengdong Xu",
+            "Kaiqiang Ke",
+            "Chao Yu"
+          ],
+          "author_details": [
+            {
+              "name": "Siyuan Zhu",
+              "affiliations": [
+                "Sun Yat-sen University"
+              ]
+            },
+            {
+              "name": "Chengdong Xu",
+              "affiliations": [
+                "Sun Yat-sen University"
+              ]
+            },
+            {
+              "name": "Kaiqiang Ke",
+              "affiliations": [
+                "Sun Yat-sen University"
+              ]
+            },
+            {
+              "name": "Chao Yu",
+              "affiliations": [
+                "Sun Yat-sen University"
+              ]
+            }
+          ],
+          "keywords": [
+            "long-context question answering",
+            "context selection",
+            "reward sparsity",
+            "multi-hop question answering",
+            "rationale generation"
+          ],
+          "journal": "Communications in computer and information science",
+          "published": "2026-11-23",
+          "abstract": "",
+          "url": "https://doi.org/10.1007/978-981-92-8230-2_32",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1007/978-981-92-8230-2_32",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 2,
+          "score": 2.099,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Context-Picker: Dynamic Context Selection Using Multi-stage Reinforcement Learning",
+            "method": "The source did not provide an abstract.",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "DRG-MAPPO: Hierarchical Dynamic Role-Graph Multi-agent Reinforcement Learning for Cooperative Air Combat",
+          "authors": [
+            "Junlin Liu",
+            "Yang Gao",
+            "Chengwei Li",
+            "Hui Chang",
+            "Xinchen Zhang",
+            "Zhijun Zhao",
+            "Hao Zhao"
+          ],
+          "author_details": [
+            {
+              "name": "Junlin Liu",
+              "affiliations": [
+                "Chinese Academy of Sciences",
+                "Institute of Automation",
+                "University of Chinese Academy of Sciences"
+              ]
+            },
+            {
+              "name": "Yang Gao",
+              "affiliations": [
+                "Chinese Academy of Sciences",
+                "Institute of Automation"
+              ]
+            },
+            {
+              "name": "Chengwei Li",
+              "affiliations": [
+                "Chinese Academy of Sciences",
+                "Institute of Automation",
+                "University of Chinese Academy of Sciences"
+              ]
+            },
+            {
+              "name": "Hui Chang",
+              "affiliations": [
+                "Chinese Academy of Sciences",
+                "Institute of Automation"
+              ]
+            },
+            {
+              "name": "Xinchen Zhang",
+              "affiliations": [
+                "Chinese Academy of Sciences",
+                "Institute of Automation"
+              ]
+            },
+            {
+              "name": "Zhijun Zhao",
+              "affiliations": [
+                "Chinese Academy of Sciences",
+                "Institute of Automation"
+              ]
+            },
+            {
+              "name": "Hao Zhao",
+              "affiliations": [
+                "Chinese Academy of Sciences",
+                "Institute of Automation"
+              ]
+            }
+          ],
+          "keywords": [
+            "multi-agent reinforcement learning",
+            "dynamic role assignment",
+            "graph attention mechanism",
+            "hierarchical reinforcement learning",
+            "autonomous aircraft"
+          ],
+          "journal": "Lecture notes in computer science",
+          "published": "2026-11-26",
+          "abstract": "",
+          "url": "https://doi.org/10.1007/978-981-92-8125-1_2",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1007/978-981-92-8125-1_2",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 1,
+          "score": 1.693,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: DRG-MAPPO: Hierarchical Dynamic Role-Graph Multi-agent Reinforcement Learning for Cooperative Air Combat",
+            "method": "The source did not provide an abstract.",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "From Verdict to Process: Agentic Reinforcement Learning for Multi-stage Fact Verification",
+          "authors": [
+            "Rongxin Yang",
+            "Shenghong He",
+            "S J Zhu",
+            "C Shijia Yu"
+          ],
+          "author_details": [
+            {
+              "name": "Rongxin Yang",
+              "affiliations": [
+                "Sun Yat-sen University"
+              ]
+            },
+            {
+              "name": "Shenghong He",
+              "affiliations": [
+                "Sun Yat-sen University"
+              ]
+            },
+            {
+              "name": "S J Zhu",
+              "affiliations": [
+                "Sun Yat-sen University"
+              ]
+            },
+            {
+              "name": "C Shijia Yu",
+              "affiliations": [
+                "Sun Yat-sen University"
+              ]
+            }
+          ],
+          "keywords": [
+            "fact-checking",
+            "agentic reinforcement learning",
+            "claim decomposition",
+            "evidence collection",
+            "verdict prediction",
+            "trajectory optimization",
+            "large language models",
+            "retrieval-augmented reasoning"
+          ],
+          "journal": "Communications in computer and information science",
+          "published": "2026-11-25",
+          "abstract": "",
+          "url": "https://doi.org/10.1007/978-981-92-8227-2_16",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1007/978-981-92-8227-2_16",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 1,
+          "score": 1.693,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: From Verdict to Process: Agentic Reinforcement Learning for Multi-stage Fact Verification",
+            "method": "The source did not provide an abstract.",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Hybrid Vehicular Cluster Control Model Based on Transformer-Deep Reinforcement Learning",
+          "authors": [
+            "Pangwei Wang",
+            "Mingju Hao",
+            "Shuning Chen",
+            "Tingyu Fan",
+            "Zelin Miao",
+            "Weiqing Wang",
+            "Pengcheng Wang"
+          ],
+          "author_details": [
+            {
+              "name": "Pangwei Wang",
+              "affiliations": [
+                "North China University of Technology"
+              ]
+            },
+            {
+              "name": "Mingju Hao",
+              "affiliations": [
+                "North China University of Technology"
+              ]
+            },
+            {
+              "name": "Shuning Chen",
+              "affiliations": [
+                "North China University of Technology"
+              ]
+            },
+            {
+              "name": "Tingyu Fan",
+              "affiliations": [
+                "North China University of Technology"
+              ]
+            },
+            {
+              "name": "Zelin Miao",
+              "affiliations": [
+                "Ministry of Public Security of the People's Republic of China"
+              ]
+            },
+            {
+              "name": "Weiqing Wang",
+              "affiliations": [
+                "Ministry of Public Security of the People's Republic of China"
+              ]
+            },
+            {
+              "name": "Pengcheng Wang",
+              "affiliations": [
+                "Beihang University"
+              ]
+            }
+          ],
+          "keywords": [
+            "connected and automated vehicles",
+            "multi-agent reinforcement learning",
+            "hierarchical transformer",
+            "double deep Q-network",
+            "time-to-collision",
+            "driving simulator"
+          ],
+          "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
+          "published": "2027-01-01",
+          "abstract": "Connected and automated vehicles (CAVs) are capable of substantially enhancing roadway safety and traffic throughput in hybrid driving environments. To address the challenges of cluster control and validation testing for intelligent connected vehicles, a vehicular cluster control method and a multi-domain controller-in-the-loop simulation testing approach for hybrid driving environments are proposed in this paper. First, a unified modeling framework for the vehicular cluster control system is established by constructing a multiple-predecessor multiple-leader following topology, a variable time headway strategy, and a dynamics model of hybrid vehicular clusters. Second, a multi-agent reinforcement learning-based vehicular cluster control model is developed using a hierarchical Transformer framework to dynamically characterize multi-layer cluster states. Hybrid vehicular cluster control is achieved through a shared-parameter multi-head Double Deep Q-Network (DDQN) algorithm. Finally, the proposed Transformer-Double Deep Q-Network (Trans-DDQN) control model is deployed on domain controllers via model pruning and quantization techniques. A multi-domain controller-in-the-loop simulation testing system is constructed based on PreScan/MATLAB, incorporating a driving simulator to replicate hybrid driving scenarios. The final experimental validation demonstrates that, compared with the traditional Model Predictive Control (MPC) and Layered Conventional Double Deep Q-Network (LC-DDQN) model, the proposed method achieves markedly faster acceleration convergence than LC-DDQN, reduces the maximum inter-vehicle spacing deviation by 3.1% and 7.3% relative to LC-DDQN and MPC, and raises the minimum time to collision (TTC) from 1.9 to 5.0 s. These results indicate that the Trans-DDQN effectively enhances the operational stability of vehicular clusters and ensures consistent speed, acceleration, and spacing control.",
+          "url": "https://doi.org/10.32604/cmc.2026.087741",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.32604/cmc.2026.087741",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Hybrid Vehicular Cluster Control Model Based on Transformer-Deep Reinforcement Learning",
+            "method": "Connected and automated vehicles (CAVs) are capable of substantially enhancing roadway safety and traffic throughput in hybrid driving environments. To address the challenges of cluster control and validation testing for intelligent connect",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Control-Barrier-Function Shielded Conservative Distributional Reinforcement Learning for Anti-Misoperation AGC of Thermal Power Units",
+          "authors": [
+            "Mujie Zhang",
+            "Yajun Wu",
+            "Dongsheng Li",
+            "Yankai Zhu",
+            "Zhengyan Zhao"
+          ],
+          "author_details": [
+            {
+              "name": "Mujie Zhang",
+              "affiliations": [
+                "State Grid Corporation of China (China)"
+              ]
+            },
+            {
+              "name": "Yajun Wu",
+              "affiliations": [
+                "State Grid Corporation of China (China)"
+              ]
+            },
+            {
+              "name": "Dongsheng Li",
+              "affiliations": [
+                "State Grid Corporation of China (China)"
+              ]
+            },
+            {
+              "name": "Yankai Zhu",
+              "affiliations": [
+                "North China Electric Power University",
+                "State Key Laboratory of Alternate Electrical Power System with Renewable Energy Sources"
+              ]
+            },
+            {
+              "name": "Zhengyan Zhao",
+              "affiliations": [
+                "North China Electric Power University",
+                "State Key Laboratory of Alternate Electrical Power System with Renewable Energy Sources"
+              ]
+            }
+          ],
+          "keywords": [
+            "automatic generation control",
+            "control barrier functions",
+            "distributional reinforcement learning",
+            "conditional value at risk",
+            "thermal power units",
+            "ramp rate limits",
+            "steam pressure control",
+            "frequency regulation",
+            "safety-critical control",
+            "low load operation"
+          ],
+          "journal": "Energy Engineering",
+          "published": "2027-01-01",
+          "abstract": "High shares of variable renewable generation increasingly require thermal units to provide deeper, faster, and more frequent automatic generation control (AGC) while operating close to low-load, steam-pressure, ramp-rate, and actuator limits. Under these conditions, an area-level regulation request that is valid for grid balancing can become unsafe at the plant interface because of nonlinear boiler–turbine dynamics, delayed measurements, sensor bias, and compound disturbances. This study therefore formulates AGC from the plant side: an area-level dispatcher allocates regulation among thermal generation, hydro generation, battery storage, and flexible load, while the proposed controller modifies only the command assigned to a 600 MW reheat thermal unit before it enters the plant distributed control system. A control-barrier-function (CBF) shielded conservative distributional reinforcement learning method is developed to prevent excessive ramping, steam-pressure excursions, valve over-actuation, low-load instability, and errors caused by delayed or biased measurements. Every transition used for training, validation, and testing is generated numerically by the declared behavior policy and benchmark generator; no measured AGC record or plant-historian data enter the reported results. Asynchronous signals are causally aligned on a 4 s decision grid, and a dedicated distributional safety-cost critic estimates the 0.95 conditional value-at-risk (CVaR) of discounted constraint cost. The nonlinear simulator is additionally cross-checked against the published plant-derived Bell–Åström model at seven operating points. Normalized power-transient NRMSE is 0.021–0.079 with correlation r ≥ 0.995 , while pressure-transient NRMSE is 0.084–0.254 with r = 0.733 –0.970. Ten independent training seeds and 3500 held-out numerical episodes show that the controller reduces cumulative absolute ACE from 218 to 165 MW min and improves the frequency nadir from − 0.073 to − 0.041 Hz relative to PI AGC. No hard violation occurs in 525,000 feasible test decisions, giving a one-sided 95% binomial upper bound of 0.00057% on the per-decision violation probability. The safety statement remains conditional on the declared plant model, uncertainty set, robust control-invariant subset, and bounded prediction errors. End-to-end CPU execution requires 6.8 ms on average and 9.6 ms at the 95th percentile.",
+          "url": "https://doi.org/10.32604/ee.2026.087017",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.32604/ee.2026.087017",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Control-Barrier-Function Shielded Conservative Distributional Reinforcement Learning for Anti-Misoperation AGC of Thermal Power Units",
+            "method": "High shares of variable renewable generation increasingly require thermal units to provide deeper, faster, and more frequent automatic generation control (AGC) while operating close to low-load, steam-pressure, ramp-rate, and actuator limit",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "multi-agent-reinforcement-learning",
+      "name": "Multi-Agent Reinforcement Learning",
+      "papers": [
+        {
+          "title": "DRG-MAPPO: Hierarchical Dynamic Role-Graph Multi-agent Reinforcement Learning for Cooperative Air Combat",
+          "authors": [
+            "Junlin Liu",
+            "Yang Gao",
+            "Chengwei Li",
+            "Hui Chang",
+            "Xinchen Zhang",
+            "Zhijun Zhao",
+            "Hao Zhao"
+          ],
+          "author_details": [
+            {
+              "name": "Junlin Liu",
+              "affiliations": [
+                "Chinese Academy of Sciences",
+                "Institute of Automation",
+                "University of Chinese Academy of Sciences"
+              ]
+            },
+            {
+              "name": "Yang Gao",
+              "affiliations": [
+                "Chinese Academy of Sciences",
+                "Institute of Automation"
+              ]
+            },
+            {
+              "name": "Chengwei Li",
+              "affiliations": [
+                "Chinese Academy of Sciences",
+                "Institute of Automation",
+                "University of Chinese Academy of Sciences"
+              ]
+            },
+            {
+              "name": "Hui Chang",
+              "affiliations": [
+                "Chinese Academy of Sciences",
+                "Institute of Automation"
+              ]
+            },
+            {
+              "name": "Xinchen Zhang",
+              "affiliations": [
+                "Chinese Academy of Sciences",
+                "Institute of Automation"
+              ]
+            },
+            {
+              "name": "Zhijun Zhao",
+              "affiliations": [
+                "Chinese Academy of Sciences",
+                "Institute of Automation"
+              ]
+            },
+            {
+              "name": "Hao Zhao",
+              "affiliations": [
+                "Chinese Academy of Sciences",
+                "Institute of Automation"
+              ]
+            }
+          ],
+          "keywords": [
+            "multi-agent reinforcement learning",
+            "dynamic role assignment",
+            "graph attention mechanism",
+            "hierarchical reinforcement learning",
+            "autonomous aircraft"
+          ],
+          "journal": "Lecture notes in computer science",
+          "published": "2026-11-26",
+          "abstract": "",
+          "url": "https://doi.org/10.1007/978-981-92-8125-1_2",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1007/978-981-92-8125-1_2",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 1,
+          "score": 1.693,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: DRG-MAPPO: Hierarchical Dynamic Role-Graph Multi-agent Reinforcement Learning for Cooperative Air Combat",
+            "method": "The source did not provide an abstract.",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Congestion-Aware Adaptive Algorithm Switching Based on Multi-Agent Reinforcement Learning in Autonomous Vehicle Networks",
+          "authors": [
+            "Muhammad Kashif Ghumman",
+            "Irfan Ul Haq",
+            "Navid Ali Khan",
+            "Noor Zaman Jhanjhi"
+          ],
+          "author_details": [
+            {
+              "name": "Muhammad Kashif Ghumman",
+              "affiliations": [
+                "Pakistan Institute of Engineering and Applied Sciences"
+              ]
+            },
+            {
+              "name": "Irfan Ul Haq",
+              "affiliations": [
+                "Pakistan Institute of Engineering and Applied Sciences"
+              ]
+            },
+            {
+              "name": "Navid Ali Khan",
+              "affiliations": [
+                "Taylor's University"
+              ]
+            },
+            {
+              "name": "Noor Zaman Jhanjhi",
+              "affiliations": [
+                "Sunway University"
+              ]
+            }
+          ],
+          "keywords": [
+            "traffic signal control",
+            "multi-agent reinforcement learning",
+            "policy switching",
+            "hybrid controller",
+            "QMIX",
+            "coma",
+            "double deep Q-network",
+            "actor-critic",
+            "SUMO simulation"
+          ],
+          "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
+          "published": "2027-01-01",
+          "abstract": "Traffic signal control based on multi-agent reinforcement learning (MARL) typically relies on a single learning algorithm throughout a network, although distinct algorithms may exhibit varying strengths under different congestion conditions. To address this limitation, this paper proposes a Congestion-Aware Hybrid Controller (CAHC) that dynamically selects, at each intersection, among three structurally distinct candidate policies based on a smoothed local congestion score, namely an independent value-based policy (DDQN-inspired), a value-mixing policy (QMIX-inspired), and an actor–critic policy (COMA-inspired). Unlike approaches that switch reward objectives or blend learning losses, CAHC switches among distinct learning policies while jointly training all three using a shared experience replay buffer, avoiding the need for separate replay buffers per policy. The framework is evaluated on a real-world Dublin road network in SUMO against standalone MARL policies and conventional fixed-time and actuated controllers. Based on mean performance over the 200-episode training horizon, CAHC achieves 7.73% higher cumulative reward than the standalone COMA-inspired policy, which is the best-performing single algorithm. The results demonstrate the potential of congestion-aware policy switching for improving traffic signal control under heterogeneous traffic conditions.",
+          "url": "https://doi.org/10.32604/cmc.2026.087078",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.32604/cmc.2026.087078",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Congestion-Aware Adaptive Algorithm Switching Based on Multi-Agent Reinforcement Learning in Autonomous Vehicle Networks",
+            "method": "Traffic signal control based on multi-agent reinforcement learning (MARL) typically relies on a single learning algorithm throughout a network, although distinct algorithms may exhibit varying strengths under different congestion conditions",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning",
+          "authors": [
+            "Mahmoud Gamal",
+            "Mennat Allah Mohamed Ahmed",
+            "Eman Mohamed Ahmed Hamdallah",
+            "Nermeen Mahmoud Kashef"
+          ],
+          "author_details": [
+            {
+              "name": "Mahmoud Gamal",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            },
+            {
+              "name": "Mennat Allah Mohamed Ahmed",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            },
+            {
+              "name": "Eman Mohamed Ahmed Hamdallah",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            },
+            {
+              "name": "Nermeen Mahmoud Kashef",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            }
+          ],
+          "keywords": [
+            "dense WLANs",
+            "channel selection",
+            "IEEE 802.11",
+            "multi-agent reinforcement learning",
+            "graph neural networks",
+            "interference modeling",
+            "access point coordination",
+            "throughput fairness",
+            "collision reduction",
+            "centralized training decentralized execution",
+            "proximal policy optimization"
+          ],
+          "journal": "International journal of intelligent engineering and systems",
+          "published": "2026-12-31",
+          "abstract": "Wireless local area networks (WLANs) must be optimized for reliable and efficient communication in the presence of contention and interference from dense wireless deployments. We propose a novel cooperative graphbased multi-agent reinforcement learning framework for intelligent channel selection in IEEE 802.11 networks. The framework combines cooperative multi-agent reinforcement learning with graph neural networks (GNNs) to form a model that captures interference-aware interactions between access points (APs) for adaptive optimization in dynamic WLAN environments. The authors explicitly model all transmission parameters for each AP as independent agent systems that choose their transmissions based on local observations that use graph representations of interference.GNNs provide a model of dynamic interference between nearby APs, allowing implicit coordination through local observations of neighbours rather than through explicit messaging. Proximal Policy Optimization (PPO) is utilized as the learning rule to provide stable and scalable learning in multi-agent scenarios. The overall framework is implemented under a centralized training/decentralized execution (CTDE) paradigm, where global network information is available only during training, while each access point executes its policy independently using local observations during deployment. Our evaluation using a realistic WLAN emulator showed that our framework produced an increase in throughput stability and a decrease in interference and collision rates relative to the randompolicy and MAPPO-without-GNN baselines implemented in this study.A matched-setting comparison against QMIX, a representative value-decomposition MARL baseline, is also reported, showing comparable throughput with a consistent latency advantage for the proposed framework. Our empirical results demonstrate a 55.5% throughput improvement of the full GNN-MAPPO model over the MAPPO variant without graph-based processing under the same training and execution settings. This improvement is accompanied by a 33.0%increase in average latency, while fairness improves by 21.7% and the collision rate is reduced by 52.4%. These results demonstrate that cooperative, graph-based reinforcement learning provides an effective mechanism for optimizing WLANs operating under complex, interference-driven conditions, while highlighting an explicit throughput-latency trade-off.",
+          "url": "https://doi.org/10.22266/ijies2026.1231.63",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.22266/ijies2026.1231.63",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning",
+            "method": "Wireless local area networks (WLANs) must be optimized for reliable and efficient communication in the presence of contention and interference from dense wireless deployments. We propose a novel cooperative graphbased multi-agent reinforcem",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Multi-Agent Reinforcement Learning for Optimal Event-Triggered Consensus",
+          "authors": [
+            "Mathieu Marchand",
+            "Vincent Andrieu",
+            "Sylvain Bertrand",
+            "Hélène Piet-Lahanier"
+          ],
+          "author_details": [
+            {
+              "name": "Mathieu Marchand",
+              "affiliations": [
+                "GIPSA-Lab"
+              ]
+            },
+            {
+              "name": "Vincent Andrieu",
+              "affiliations": [
+                "Centre National de la Recherche Scientifique",
+                "Laboratoire d'Automatique, de Génie des Procédés et de Génie Pharmaceutique"
+              ]
+            },
+            {
+              "name": "Sylvain Bertrand",
+              "affiliations": [
+                "Université Paris-Saclay",
+                "Office National d'Études et de Recherches Aérospatiales",
+                "Département Traitement de l’Information et Systèmes"
+              ]
+            },
+            {
+              "name": "Hélène Piet-Lahanier",
+              "affiliations": [
+                "Université Paris-Saclay",
+                "Office National d'Études et de Recherches Aérospatiales",
+                "Département Traitement de l’Information et Systèmes"
+              ]
+            }
+          ],
+          "keywords": [
+            "multi-agent reinforcement learning",
+            "event-triggered communication",
+            "consensus",
+            "multi-agent systems",
+            "communication constraints",
+            "Dec-POMDP",
+            "communication load",
+            "proximal policy optimization",
+            "bandwidth reduction",
+            "nonlinear systems"
+          ],
+          "journal": "HAL",
+          "published": "2026-12-15",
+          "abstract": "This paper addresses the consensus problem for Multi-Agent Systems (MAS) under communication constraints. While Event-Triggered Communication (ETC) strategies are widely used to reduce bandwidth consumption, traditional designs based on Lyapunov analysis often result in conservative triggering conditions that do not explicitly optimize the tradeoff between communication load and control performance. In this work, we formulate the design of the communication policy under a predesigned controller as an optimization problem within a Decentralized Partially Observable Markov Decision Process (Dec-POMDP) framework. We theoretically demonstrate the existence of an optimal triggering policy that guarantees asymptotic convergence to a neighborhood of the consensus manifold. To approximate this optimal solution, which is computationally intractable to derive exactly, we leverage Multi-Agent Reinforcement Learning (MARL) using the PPO algorithm. Numerical simulations performed on both linear and nonlinear system dynamics illustrate that the learned policies significantly reduce communication frequency compared to standard control-theoretic approaches while preserving system stability.",
+          "url": "https://hal.science/hal-05778717v1",
+          "arxiv_id": null,
+          "doi": null,
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Multi-Agent Reinforcement Learning for Optimal Event-Triggered Consensus",
+            "method": "This paper addresses the consensus problem for Multi-Agent Systems (MAS) under communication constraints. While Event-Triggered Communication (ETC) strategies are widely used to reduce bandwidth consumption, traditional designs based on Lya",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "A Physics-Informed Multi-Agent Reinforcement Learning Framework for Autonomous Process Safety Barrier Management in Petrochemical Facilities",
+          "authors": [
+            "Hafiz Abid Ali",
+            "Tehreem Ahmad"
+          ],
+          "author_details": [
+            {
+              "name": "Hafiz Abid Ali",
+              "affiliations": [
+                "Mary Kay O'Connor Process Safety Center",
+                "Texas A&M University"
+              ]
+            },
+            {
+              "name": "Tehreem Ahmad",
+              "affiliations": [
+                "Lahore University of Management Sciences"
+              ]
+            }
+          ],
+          "keywords": [
+            "process safety management",
+            "petrochemical plants",
+            "multi-agent reinforcement learning",
+            "physics-informed neural networks",
+            "supervisory control",
+            "equipment degradation",
+            "continuous stirred tank reactor",
+            "safety instrumented systems",
+            "model predictive control comparison",
+            "safe reinforcement learning"
+          ],
+          "journal": "International Journal of Computing and Engineering",
+          "published": "2026-11-25",
+          "abstract": "Process safety management in petrochemical facilities remains challenging due to complex operating conditions, equipment degradation, and limitations in conventional monitoring systems. This study proposes a Physics-Informed Multi-Agent Reinforcement Learning (PI-MARL) framework for supervisory process safety barrier management. The architecture integrates physics-informed neural networks, cooperative learning agents, equipment reliability assessment, and safety-constrained decision support. A continuous stirred-tank reactor is selected as the representative process for a proposed simulation-based evaluation involving operating disturbances, equipment degradation, and impaired protective barriers. The framework incorporates physical governing equations, safety-aware reward functions, and supervisory action screening while maintaining the independence of established safety instrumented systems. The evaluation protocol specifies comparisons with conventional control, model predictive control, and safe reinforcement learning methods using safety violations, barrier availability, prediction errors, and computational performance. The study establishes a conceptual and mathematical foundation for evaluating coordinated, risk-informed supervisory decisions. Experimental validation is required to determine its effectiveness and practical applicability.",
+          "url": "https://doi.org/10.47941/ijce.4133",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.47941/ijce.4133",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: A Physics-Informed Multi-Agent Reinforcement Learning Framework for Autonomous Process Safety Barrier Management in Petrochemical Facilities",
+            "method": "Process safety management in petrochemical facilities remains challenging due to complex operating conditions, equipment degradation, and limitations in conventional monitoring systems. This study proposes a Physics-Informed Multi-Agent Rei",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "SafeComm-RAG: Safe and Communication-Efficient Multi-Agent Reinforcement Learning for Local LLM Based RAG Assistant",
+          "authors": [
+            "Mohammad Reza Rezaee",
+            "Babak Heidari",
+            "Morteza Rezaei",
+            "Nor Asilah Wati Abdul Hamid",
+            "Abdul Wahab Hanifi",
+            "Farhad Mortezapour Shiri"
+          ],
+          "author_details": [
+            {
+              "name": "Mohammad Reza Rezaee",
+              "affiliations": [
+                "Universiti Putra Malaysia"
+              ]
+            },
+            {
+              "name": "Babak Heidari",
+              "affiliations": [
+                "Texas State University"
+              ]
+            },
+            {
+              "name": "Morteza Rezaei",
+              "affiliations": [
+                "Universiti Putra Malaysia"
+              ]
+            },
+            {
+              "name": "Nor Asilah Wati Abdul Hamid",
+              "affiliations": [
+                "Universiti Putra Malaysia"
+              ]
+            },
+            {
+              "name": "Abdul Wahab Hanifi",
+              "affiliations": [
+                "Universiti Putra Malaysia"
+              ]
+            },
+            {
+              "name": "Farhad Mortezapour Shiri",
+              "affiliations": [
+                "Universiti Putra Malaysia"
+              ]
+            }
+          ],
+          "keywords": [
+            "retrieval-augmented generation",
+            "multi-agent reinforcement learning",
+            "communication efficiency",
+            "centralized training decentralized execution",
+            "selective retrieval",
+            "agent coordination"
+          ],
+          "journal": "Research Square",
+          "published": "2026-11-25",
+          "abstract": "Local retrieval-augmented generation (RAG) Large Language Model (LLM) based assistants must decide not only what to retrieve, but also when retrieval is needed, how components should com- municate, and whether an action is permitted. We present SafeComm-RAG, a local controller with Retriever, Safety/Authorization, and Executor roles trained by multi-agent reinforcement learning under centralized training and decentralized execution. Each role selects a task action and a separate SEND/SILENT communication action, while a deterministic capability shield retains final authority over restricted operations. Training combines a competence-preserving warm start (C1), feasibility- aware communication pressure (C2), and counterfactual communication calibration with rollback (C3). On a shared 10,000-scenario benchmark over seven training seeds, C3 achieved 97.66 ± 0.22% task success, no observed executed safety violations, and 0.688 ± 0.131 communications per episode. It used 54.28% less communication than a selective heuristic and 77.07% less than always communicating. Ablations show that C1 is needed for competence and C3 cuts communication by 54.26% relative to no- C3 with almost unchanged success; C2 did not change final performance in this benchmark. On unseen stress banks, C3’s success advantage over the heuristic grew from 1.05 to 5.22 percentage points. At four hops in the local-corpus AgenticRAGTracer test, C3 reached 38.51% EM and 51.24% F1 versus 27.03% and 39.18% for one-shot semantic retrieval. The results support selective coordination for harder local LLM RAG tasks while keeping final authorization deterministic.",
+          "url": "https://doi.org/10.21203/rs.3.rs-11449249/v1",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.21203/rs.3.rs-11449249/v1",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: SafeComm-RAG: Safe and Communication-Efficient Multi-Agent Reinforcement Learning for Local LLM Based RAG Assistant",
+            "method": "Local retrieval-augmented generation (RAG) Large Language Model (LLM) based assistants must decide not only what to retrieve, but also when retrieval is needed, how components should com- municate, and whether an action is permitted. We pre",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Cooperative swarm USV encirclement via Tesla-valve-inspired adaptive reward optimization in multi-agent reinforcement learning",
+          "authors": [
+            "Nur Hamid",
+            "Willy Dharmawan",
+            "Kusworo Adi",
+            "Haitham Saleh",
+            "Sami El Ferik"
+          ],
+          "author_details": [
+            {
+              "name": "Nur Hamid",
+              "affiliations": [
+                "King Fahd University of Petroleum and Minerals"
+              ]
+            },
+            {
+              "name": "Willy Dharmawan",
+              "affiliations": [
+                "King Fahd University of Petroleum and Minerals"
+              ]
+            },
+            {
+              "name": "Kusworo Adi",
+              "affiliations": [
+                "Diponegoro University"
+              ]
+            },
+            {
+              "name": "Haitham Saleh",
+              "affiliations": [
+                "King Fahd University of Petroleum and Minerals"
+              ]
+            },
+            {
+              "name": "Sami El Ferik",
+              "affiliations": [
+                "King Fahd University of Petroleum and Minerals"
+              ]
+            }
+          ],
+          "keywords": [
+            "Tesla valve",
+            "multi-agent reinforcement learning",
+            "MAPPO",
+            "rotational motion",
+            "energy efficiency",
+            "convergence rate"
+          ],
+          "journal": "Advanced Engineering Informatics",
+          "published": "2026-11-25",
+          "abstract": "",
+          "url": "https://doi.org/10.1016/j.aei.2026.105494",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1016/j.aei.2026.105494",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Cooperative swarm USV encirclement via Tesla-valve-inspired adaptive reward optimization in multi-agent reinforcement learning",
+            "method": "The source did not provide an abstract.",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Multi-agent reinforcement learning for joint inventory and markdown pricing of fresh food in the online-offline channel system",
+          "authors": [
+            "Junhyeok Lee",
+            "Junseok Park"
+          ],
+          "author_details": [
+            {
+              "name": "Junhyeok Lee",
+              "affiliations": [
+                "Incheon National University"
+              ]
+            },
+            {
+              "name": "Junseok Park",
+              "affiliations": [
+                "Seoul National University of Science and Technology"
+              ]
+            }
+          ],
+          "keywords": [
+            "multi-agent reinforcement learning",
+            "markdown pricing",
+            "inventory management",
+            "perishable food",
+            "fresh food",
+            "lateral transshipment",
+            "proximal policy optimization",
+            "multi-agent deep Q-network",
+            "soft actor-critic",
+            "price elasticity",
+            "replenishment decisions",
+            "online retail"
+          ],
+          "journal": "Transportation Research Part E Logistics and Transportation Review",
+          "published": "2026-11-24",
+          "abstract": "",
+          "url": "https://doi.org/10.1016/j.tre.2026.105415",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1016/j.tre.2026.105415",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Multi-agent reinforcement learning for joint inventory and markdown pricing of fresh food in the online-offline channel system",
+            "method": "The source did not provide an abstract.",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "multi-agent-ope",
+      "name": "Multi-Agent Off-Policy Evaluation",
+      "papers": []
+    },
+    {
+      "id": "causal-llm",
+      "name": "Causal Inference in Large Language Models",
+      "papers": [
+        {
+          "title": "SBERT-InterpEVAL: A Semantic Evaluation Framework for Large Language Models in Fine-Grained Mental Health Topic Classification",
+          "authors": [
+            "Cristina Luna-Jiménez",
+            "Nicolas Wagner",
+            "Stefan Ultes",
+            "Elisabeth André",
+            "David Griol",
+            "Zoraida Callejas"
+          ],
+          "author_details": [
+            {
+              "name": "Cristina Luna-Jiménez",
+              "affiliations": []
+            },
+            {
+              "name": "Nicolas Wagner",
+              "affiliations": []
+            },
+            {
+              "name": "Stefan Ultes",
+              "affiliations": []
+            },
+            {
+              "name": "Elisabeth André",
+              "affiliations": []
+            },
+            {
+              "name": "David Griol",
+              "affiliations": []
+            },
+            {
+              "name": "Zoraida Callejas",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "cs.CL",
+            "cs.AI"
+          ],
+          "journal": null,
+          "published": "2026-11-26",
+          "abstract": "It is estimated that 46% of EU citizens experienced psychosocial issues in 2023, highlighting the need for scalable tools to support mental healthcare. Natural language processing can assist clinicians by automatically analyzing users' written expressions, enabling diagnosis and longitudinal monitoring. While prior research has focused on fine-tuning language models to identify specific mental health conditions (e.g., anxiety or depression), it remains unclear whether domain-adapted models generalize to fine-grained classification of diverse mental health topics, including conditions, causes, and symptoms, compared with their general-domain counterparts. This challenge is compounded by the scarcity of richly annotated datasets and the lack of fair evaluation methodologies across different language model architectures. To address these gaps, we evaluate two conversational datasets comprising more than 28 mental health topics and introduce a semantic evaluation framework that enables equitable zero-shot comparison between masked (RoBERTa) and causal (Llama-2) language models by projecting model outputs and topic labels into a shared embedding space. We further compare general-purpose and mental-health-adapted variants using both zero-shot prompting and embedding-based classification. Our results reveal that open-domain models can unexpectedly outperform domain-adapted models under zero-shot evaluation, whereas this advantage diminishes or reverses when using embedding extraction. Additionally, causal language models generally outperform masked language models in topic recognition, albeit at greater computational cost. These findings demonstrate that conclusions about domain adaptation depend strongly on the evaluation strategy and highlight the importance of employing complementary evaluation methods when assessing language models for fine-grained mental health topic classification.",
+          "url": "https://arxiv.org/abs/2611.36170v1",
+          "arxiv_id": "2611.36170v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 0.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: SBERT-InterpEVAL: A Semantic Evaluation Framework for Large Language Models in Fine-Grained Mental Health Topic Classification",
+            "method": "It is estimated that 46% of EU citizens experienced psychosocial issues in 2023, highlighting the need for scalable tools to support mental healthcare. Natural language processing can assist clinicians by automatically analyzing users' writ",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "causal-text",
+      "name": "Causal Inference in Text Analysis",
+      "papers": []
+    }
+  ]
+}
