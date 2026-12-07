@@ -1,0 +1,1755 @@
+{
+  "week": "2026-W50",
+  "generated_at": "2026-12-07T09:27:50.929715Z",
+  "topics": [
+    {
+      "id": "causal-inference",
+      "name": "Causal Inference",
+      "papers": [
+        {
+          "title": "Difference-in-Differences with a Continuous Treatment",
+          "authors": [
+            "Brantly Callaway",
+            "Andrew Goodman-Bacon",
+            "Pedro H. C. Sant’Anna"
+          ],
+          "author_details": [
+            {
+              "name": "Brantly Callaway",
+              "affiliations": [
+                "University of Georgia"
+              ]
+            },
+            {
+              "name": "Andrew Goodman-Bacon",
+              "affiliations": [
+                "Federal Reserve Bank of Minneapolis"
+              ]
+            },
+            {
+              "name": "Pedro H. C. Sant’Anna",
+              "affiliations": [
+                "Emory University"
+              ]
+            }
+          ],
+          "keywords": [
+            "difference-in-differences",
+            "continuous treatment",
+            "parallel trends assumption",
+            "selection bias",
+            "two-way fixed effects",
+            "causal identification",
+            "treatment effect estimation"
+          ],
+          "journal": "American Economic Review",
+          "published": "2026-12-01",
+          "abstract": "This paper analyzes difference-in-differences designs with a continuous treatment. We show that treatment-on-the-treated parameters are identified under a parallel trends assumption analogous to the binary treatment case. However, comparing these parameters across treatments is challenging because parallel trends does not rule out selection on treated outcomes. We discuss alternative, typically stronger, assumptions that eliminate selection bias. We show that popular two-way fixed effects estimands admit multiple interpretations, depending on the underlying causal building block, all having important limitations as meaningful summaries of treatment effects. Finally, we introduce estimation procedures that avoid these drawbacks and demonstrate them in an empirical application. (JEL C14, C21, C23, D33, I13, I18)",
+          "url": "https://doi.org/10.1257/aer.20240137",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1257/aer.20240137",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 558,
+          "score": 6.326,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Difference-in-Differences with a Continuous Treatment",
+            "method": "This paper analyzes difference-in-differences designs with a continuous treatment. We show that treatment-on-the-treated parameters are identified under a parallel trends assumption analogous to the binary treatment case. However, comparing",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "A causal inference framework for spatial confounding",
+          "authors": [
+            "Brian Gilbert",
+            "Abhirup Datta",
+            "Joan A. Casey",
+            "Elizabeth L. Ogburn"
+          ],
+          "author_details": [
+            {
+              "name": "Brian Gilbert",
+              "affiliations": [
+                "Johns Hopkins University"
+              ]
+            },
+            {
+              "name": "Abhirup Datta",
+              "affiliations": [
+                "Johns Hopkins University"
+              ]
+            },
+            {
+              "name": "Joan A. Casey",
+              "affiliations": [
+                "University of Washington"
+              ]
+            },
+            {
+              "name": "Elizabeth L. Ogburn",
+              "affiliations": [
+                "Johns Hopkins University"
+              ]
+            }
+          ],
+          "keywords": [
+            "spatial confounding",
+            "causal inference",
+            "unmeasured confounding",
+            "spatial structure",
+            "nonparametric identification",
+            "positivity",
+            "double machine learning",
+            "birth weight",
+            "spatial statistics"
+          ],
+          "journal": "Journal of the Royal Statistical Society Series A (Statistics in Society)",
+          "published": "2026-11-30",
+          "abstract": "‘Spatial confounding’ has become a major topic in spatial statistics. However, definitions conflict, and many solutions are tied to specific analysis models and do not address confounding as understood in causal inference. We offer an analysis-model-agnostic definition of spatial confounding as the existence of an unmeasured causal confounder with spatial structure. We present a framework for nonparametric identification of the causal effect of a continuous exposure under spatial confounding. We identify 2 assumptions that allow spatial coordinates to substitute for the unmeasured confounder—measurability of the confounder as a function of space, required for conditional ignorability, and the presence of a nonspatial component in the exposure, required for positivity. We discuss a 'shift intervention' estimand requiring less stringent identifying assumptions than traditional estimands. For estimation, we study ‘double machine learning’, in which flexible models regress both exposure and outcome on confounders, yielding an estimator with favourable robustness and convergence properties. This avoids restrictive assumptions, such as linearity and effect homogeneity, typically made in spatial models, which can cause bias when violated. We demonstrate the advantages of this approach analytically and via simulation. We apply our methods to estimate the effect of prenatal fine particulate matter exposure on birthweight in California.",
+          "url": "https://doi.org/10.1093/jrsssa/qnag126",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1093/jrsssa/qnag126",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 68,
+          "score": 5.234,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: A causal inference framework for spatial confounding",
+            "method": "‘Spatial confounding’ has become a major topic in spatial statistics. However, definitions conflict, and many solutions are tied to specific analysis models and do not address confounding as understood in causal inference. We offer an analy",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Causal Inference with Differences-in-Differences: Credible Answers to Hard Questions",
+          "authors": [
+            "Clément de Chaisemartin",
+            "Xavier D’Haultfœuille"
+          ],
+          "author_details": [
+            {
+              "name": "Clément de Chaisemartin",
+              "affiliations": []
+            },
+            {
+              "name": "Xavier D’Haultfœuille",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "causal inference",
+            "difference-in-differences",
+            "causal effects",
+            "policy evaluation",
+            "econometrics"
+          ],
+          "journal": "Princeton University Press eBooks",
+          "published": "2026-12-08",
+          "abstract": "",
+          "url": "https://doi.org/10.1515/9780691264196",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1515/9780691264196",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 1,
+          "score": 1.693,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Causal Inference with Differences-in-Differences: Credible Answers to Hard Questions",
+            "method": "The source did not provide an abstract.",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "A continuous-time ensemble Kalman–Bucy smoother for causal inference and model discovery",
+          "authors": [
+            "Zhang Jiang",
+            "Marios Andreou",
+            "Sebastian Reich",
+            "Nan Chen"
+          ],
+          "author_details": [
+            {
+              "name": "Zhang Jiang",
+              "affiliations": [
+                "University of Wisconsin–Madison"
+              ]
+            },
+            {
+              "name": "Marios Andreou",
+              "affiliations": [
+                "University of Wisconsin–Madison"
+              ]
+            },
+            {
+              "name": "Sebastian Reich",
+              "affiliations": [
+                "University of Potsdam"
+              ]
+            },
+            {
+              "name": "Nan Chen",
+              "affiliations": [
+                "University of Wisconsin–Madison"
+              ]
+            }
+          ],
+          "keywords": [
+            "smoothing",
+            "nonlinear dynamical systems",
+            "causal inference",
+            "model discovery",
+            "model reduction",
+            "covariance localization",
+            "covariance inflation",
+            "high-dimensional systems",
+            "iterative learning algorithm"
+          ],
+          "journal": "Nonlinear processes in geophysics",
+          "published": "2026-12-02",
+          "abstract": "Data assimilation (DA) integrates observational information with model predictions to improve state estimation in complex systems. While filtering provides the basis for online forecasts by using only past and present observations, it can exhibit delays and biases when the underlying dynamics evolve rapidly or undergo regime transitions. Smoothing, which additionally incorporates future observations, provides a natural pipeline for hindcasting and reanalysis that yields an uncertainty reduction beyond the filter. This paper introduces an ensemble Kalman–Bucy smoother (EnKBS) for continuous-time DA of nonlinear dynamical systems, where the smoother's conditional distributions are reconstructed using ensemble moments. The result is a derivative-free framework that does not require explicit computation of tangent-linear or adjoint models, which recovers the exact smoothing mean and covariance equations in the infinite-ensemble limit for linear–Gaussian systems. Incorporating standard regularization techniques for high-dimensional systems, such as covariance localization and inflation, the skill of the EnKBS is demonstrated in various important scientific problems. By integrating future observations, which reveal the underlying causal mechanisms for retrospective state updates, the EnKBS is used for Bayesian-based inference of causal relationships and their temporal influence range in a dyadic trigger-feedback model and the development of a causality-driven iterative learning algorithm that identifies the structure and recovers the hidden parameters of a nonlinear reduced-order model mimicking midlatitude atmospheric circulation. Notably, both tasks remain effective with an ensemble size of O (10) under partial observations, suggesting that EnKBS can support the instantaneous discovery of high-dimensional complex systems over time.",
+          "url": "https://doi.org/10.5194/npg-33-605-2026",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.5194/npg-33-605-2026",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 1,
+          "score": 1.693,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: A continuous-time ensemble Kalman–Bucy smoother for causal inference and model discovery",
+            "method": "Data assimilation (DA) integrates observational information with model predictions to improve state estimation in complex systems. While filtering provides the basis for online forecasts by using only past and present observations, it can e",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Optimizing feature selection in causal inference: A three-stage computational framework for unbiased estimation",
+          "authors": [
+            "Tianyu Yang",
+            "Md. Noor‐E‐Alam"
+          ],
+          "author_details": [
+            {
+              "name": "Tianyu Yang",
+              "affiliations": [
+                "Northeastern University"
+              ]
+            },
+            {
+              "name": "Md. Noor‐E‐Alam",
+              "affiliations": [
+                "Northeastern University"
+              ]
+            }
+          ],
+          "keywords": [
+            "feature selection",
+            "causal inference",
+            "causal effect estimation",
+            "propensity score matching",
+            "bias-variance trade-off",
+            "balancing",
+            "large-scale datasets"
+          ],
+          "journal": "IISE Transactions",
+          "published": "2026-11-30",
+          "abstract": "Feature selection is an important but challenging task in causal inference for obtaining unbiased estimates of causal quantities. Properly selected features in causal inference not only significantly reduce the time for matching algorithms but, more importantly, reduce the bias and variance when estimating causal quantities. When feature selection techniques are applied in causal inference, the crucial criterion is to select variables that, when used for matching, can achieve an unbiased and robust estimation of causal quantities. Recent research suggests that balancing only on treatment-associated variables introduces bias while balancing on spurious variables increases variance. To address this issue, we propose an enhanced three-stage framework that demonstrates significant improvements in selecting the desired subset of variables compared to the state-of-the-art feature selection framework for causal inference, resulting in lower bias and variance in estimating causal quantities. We evaluated our proposed framework using state-of-the-art synthetic datasets across various settings and observed superior performance with reasonable computational cost, demonstrating scalability for large-scale datasets. Finally, to demonstrate the applicability of our proposed methodology using large-scale real-world data, we evaluated our framework on several real-world public datasets.",
+          "url": "https://doi.org/10.1080/24725854.2026.2762135",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1080/24725854.2026.2762135",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 1,
+          "score": 1.693,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Optimizing feature selection in causal inference: A three-stage computational framework for unbiased estimation",
+            "method": "Feature selection is an important but challenging task in causal inference for obtaining unbiased estimates of causal quantities. Properly selected features in causal inference not only significantly reduce the time for matching algorithms ",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Causal inference with positive-unlabeled treatments",
+          "authors": [
+            "Youjin Lee",
+            "Young-Geun Choi"
+          ],
+          "author_details": [
+            {
+              "name": "Youjin Lee",
+              "affiliations": []
+            },
+            {
+              "name": "Young-Geun Choi",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "stat.ME"
+          ],
+          "journal": null,
+          "published": "2026-12-04",
+          "abstract": "In many observational studies, treatment status is often incompletely ascertained, such that the observed treatment variable captures only a subset of treated units, while the remaining sample consists of a mixture of untreated units and treated units whose treatment is not observed. This structure corresponds to what the machine learning literature refers to as positive--unlabeled (PU) data, consisting of labeled positive cases and an unlabeled group containing a mixture of positive and negative cases. While PU learning methods aim to distinguish positive cases (e.g., treated units) from negative cases (e.g., controls), methods for estimating causal effects under PU-structured treatments remain underdeveloped. In this work, we establish identification conditions for the average treatment effect under PU-structured treatments and propose doubly robust and semiparametrically efficient estimators. Our results provide asymptotically valid inference when parametric models are used for PU learning and both PU learning and causal effect estimation are performed using the same dataset. Through simulation studies, we evaluate the finite-sample performance of the proposed estimators and investigate how PU learning algorithms developed under different labeling assumptions affect causal effect estimation. We illustrate the proposed methods using data from the Future of Families \\& Child Wellbeing Study to examine the effect of smoking during pregnancy on low birth weight.",
+          "url": "https://arxiv.org/abs/2612.06966v1",
+          "arxiv_id": "2612.06966v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Causal inference with positive-unlabeled treatments",
+            "method": "In many observational studies, treatment status is often incompletely ascertained, such that the observed treatment variable captures only a subset of treated units, while the remaining sample consists of a mixture of untreated units and tr",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Causal Inference in Biomedical Imaging via Functional Linear Structural Equation Models",
+          "authors": [
+            "Ting Ting Li",
+            "Ethan Fan",
+            "Borui Tang",
+            "Hongtu Zhu",
+            "Hongtu Zhu"
+          ],
+          "author_details": [
+            {
+              "name": "Ting Ting Li",
+              "affiliations": [
+                "Shanghai University of Finance and Economics"
+              ]
+            },
+            {
+              "name": "Ethan Fan",
+              "affiliations": [
+                "Duke University"
+              ]
+            },
+            {
+              "name": "Borui Tang",
+              "affiliations": [
+                "University of North Carolina at Chapel Hill"
+              ]
+            },
+            {
+              "name": "Hongtu Zhu",
+              "affiliations": [
+                "University of North Carolina at Chapel Hill"
+              ]
+            },
+            {
+              "name": "Hongtu Zhu",
+              "affiliations": [
+                "University of North Carolina at Chapel Hill"
+              ]
+            }
+          ],
+          "keywords": [
+            "causal inference",
+            "diagnostic imaging",
+            "feature selection",
+            "root finding",
+            "UK Biobank",
+            "clinical outcomes"
+          ],
+          "journal": "Journal of the American Statistical Association",
+          "published": "2026-12-04",
+          "abstract": "Understanding the causal effects of organ-specific features from medical imaging on clinical outcomes is essential for biomedical research and patient care. We propose a novel Functional Linear Structural Equation Model (FLSEM) to capture the relationships among clinical outcomes, functional imaging exposures, and scalar covariates like genetics, sex, and age. Traditional methods struggle with the infinite-dimensional nature of exposures and complex covariates. Our FLSEM overcomes these challenges by establishing identifiable conditions using scalar instrumental variables. We develop the Functional Group Support Detection and Root Finding (FGSDAR) algorithm for efficient variable selection, supported by rigorous theoretical guarantees, including selection consistency and accurate parameter estimation. We further propose a test statistic to test the nullity of the functional coefficient, establishing its null limit distribution. Our approach is validated through extensive simulations and applied to UK Biobank data, demonstrating robust performance in detecting causal relationships from medical imaging.",
+          "url": "https://doi.org/10.1080/01621459.2026.2767165",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1080/01621459.2026.2767165",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Causal Inference in Biomedical Imaging via Functional Linear Structural Equation Models",
+            "method": "Understanding the causal effects of organ-specific features from medical imaging on clinical outcomes is essential for biomedical research and patient care. We propose a novel Functional Linear Structural Equation Model (FLSEM) to capture t",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Causal Inference in Biomedical Imaging via Functional Linear Structural Equation Models",
+          "authors": [
+            "Ting Li",
+            "Ethan Fang",
+            "Borui Tang",
+            "Tengfei Li",
+            "Hongtu Zhu"
+          ],
+          "author_details": [
+            {
+              "name": "Ting Li",
+              "affiliations": []
+            },
+            {
+              "name": "Ethan Fang",
+              "affiliations": []
+            },
+            {
+              "name": "Borui Tang",
+              "affiliations": []
+            },
+            {
+              "name": "Tengfei Li",
+              "affiliations": []
+            },
+            {
+              "name": "Hongtu Zhu",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "causal inference",
+            "diagnostic imaging",
+            "feature selection",
+            "selection consistency",
+            "UK Biobank"
+          ],
+          "journal": "Figshare",
+          "published": "2026-12-04",
+          "abstract": "Understanding the causal effects of organ-specific features from medical imaging on clinical outcomes is essential for biomedical research and patient care. We propose a novel Functional Linear Structural Equation Model (FLSEM) to capture the relationships among clinical outcomes, functional imaging exposures, and scalar covariates like genetics, sex, and age. Traditional methods struggle with the infinite-dimensional nature of exposures and complex covariates. Our FLSEM overcomes these challenges by establishing identifiable conditions using scalar instrumental variables. We develop the Functional Group Support Detection and Root Finding (FGSDAR) algorithm for efficient variable selection, supported by rigorous theoretical guarantees, including selection consistency and accurate parameter estimation. We further propose a test statistic to test the nullity of the functional coefficient, establishing its null limit distribution. Our approach is validated through extensive simulations and applied to UK Biobank data, demonstrating robust performance in detecting causal relationships from medical imaging.",
+          "url": "https://doi.org/10.6084/m9.figshare.35223656",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.6084/m9.figshare.35223656",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Causal Inference in Biomedical Imaging via Functional Linear Structural Equation Models",
+            "method": "Understanding the causal effects of organ-specific features from medical imaging on clinical outcomes is essential for biomedical research and patient care. We propose a novel Functional Linear Structural Equation Model (FLSEM) to capture t",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ope",
+      "name": "Off-Policy Evaluation",
+      "papers": []
+    },
+    {
+      "id": "reinforcement-learning",
+      "name": "Reinforcement Learning",
+      "papers": [
+        {
+          "title": "Toward adaptable multi-agent reinforcement learning: an assumption-aware review",
+          "authors": [
+            "Siyi Hu",
+            "Mohamad Abdul Hady",
+            "Jianglin Qiao",
+            "Jimmy Cao",
+            "Mahardhika Pratama",
+            "Ryszard M. Kowalczyk"
+          ],
+          "author_details": [
+            {
+              "name": "Siyi Hu",
+              "affiliations": [
+                "Curtin University"
+              ]
+            },
+            {
+              "name": "Mohamad Abdul Hady",
+              "affiliations": [
+                "Adelaide University",
+                "The University of Adelaide"
+              ]
+            },
+            {
+              "name": "Jianglin Qiao",
+              "affiliations": [
+                "The University of Sydney"
+              ]
+            },
+            {
+              "name": "Jimmy Cao",
+              "affiliations": [
+                "Adelaide University",
+                "The University of Adelaide"
+              ]
+            },
+            {
+              "name": "Mahardhika Pratama",
+              "affiliations": [
+                "Adelaide University",
+                "The University of Adelaide"
+              ]
+            },
+            {
+              "name": "Ryszard M. Kowalczyk",
+              "affiliations": [
+                "Adelaide University",
+                "The University of Adelaide",
+                "Systems Research Institute",
+                "Polish Academy of Sciences"
+              ]
+            }
+          ],
+          "keywords": [
+            "multi-agent reinforcement learning",
+            "adaptability",
+            "distribution shift",
+            "policy adaptability",
+            "learning adaptability",
+            "scenario design",
+            "asynchronous execution",
+            "transferability",
+            "robustness",
+            "generalization"
+          ],
+          "journal": "Artificial Intelligence Review",
+          "published": "2026-12-02",
+          "abstract": "Multi-Agent Reinforcement Learning (MARL) has achieved strong performance in simulated benchmarks, yet real deployments often violate the assumptions under which algorithms are designed and evaluated. Agent populations may change, objectives may shift, centralized information may be unavailable, execution may become asynchronous, and partner policies may be unfamiliar. Existing surveys discuss related desiderata such as scalability, robustness, generalization, and transferability, but these terms often refer to different objects of analysis and different kinds of distributional or structural shift. This survey proposes adaptability as an assumption-aware taxonomy for organizing these shifts, rather than as a universal requirement that every MARL algorithm should succeed in every setting. We distinguish three complementary perspectives: learning adaptability, which concerns the applicability of learning paradigms under changed training or system assumptions; policy adaptability, which concerns the reuse or adaptation of learned policies under deployment-time changes; and scenario design for adaptability, which concerns how scenarios supply learning experience and expose controlled shifts for evaluation. By separating what changes, when the change occurs, what adaptation is allowed, and what success means, the framework clarifies how established concepts fit together and identifies where current MARL evaluation remains underspecified.",
+          "url": "https://doi.org/10.1007/s10462-026-11775-4",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1007/s10462-026-11775-4",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 5,
+          "score": 2.792,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Toward adaptable multi-agent reinforcement learning: an assumption-aware review",
+            "method": "Multi-Agent Reinforcement Learning (MARL) has achieved strong performance in simulated benchmarks, yet real deployments often violate the assumptions under which algorithms are designed and evaluated. Agent populations may change, objective",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Hierarchical control framework integrating large language models with reinforcement learning for decarbonized HVAC operation",
+          "authors": [
+            "Dianyu Zhong",
+            "Tian Xing",
+            "Kailai Sun",
+            "Xu Yang",
+            "Heye Huang",
+            "Irfan Qaisar",
+            "Tinggang Jia",
+            "Shaobo Wang",
+            "Qianchuan Zhao"
+          ],
+          "author_details": [
+            {
+              "name": "Dianyu Zhong",
+              "affiliations": [
+                "Beijing National Research Center for Information Science and Technology",
+                "Tsinghua University"
+              ]
+            },
+            {
+              "name": "Tian Xing",
+              "affiliations": [
+                "Beijing National Research Center for Information Science and Technology",
+                "Tsinghua University"
+              ]
+            },
+            {
+              "name": "Kailai Sun",
+              "affiliations": [
+                "Singapore-MIT Alliance for Research and Technology",
+                "Massachusetts Institute of Technology"
+              ]
+            },
+            {
+              "name": "Xu Yang",
+              "affiliations": [
+                "Beijing National Research Center for Information Science and Technology",
+                "Tsinghua University"
+              ]
+            },
+            {
+              "name": "Heye Huang",
+              "affiliations": [
+                "Korea Advanced Institute of Science and Technology"
+              ]
+            },
+            {
+              "name": "Irfan Qaisar",
+              "affiliations": [
+                "Beijing National Research Center for Information Science and Technology",
+                "Tsinghua University"
+              ]
+            },
+            {
+              "name": "Tinggang Jia",
+              "affiliations": [
+                "Shanghai Electric (China)"
+              ]
+            },
+            {
+              "name": "Shaobo Wang",
+              "affiliations": [
+                "Shanghai Electric (China)"
+              ]
+            },
+            {
+              "name": "Qianchuan Zhao",
+              "affiliations": [
+                "Beijing National Research Center for Information Science and Technology",
+                "Tsinghua University"
+              ]
+            }
+          ],
+          "keywords": [
+            "HVAC control",
+            "large language models",
+            "reinforcement learning",
+            "hierarchical control",
+            "action masking",
+            "multi-zone buildings",
+            "constrained optimization",
+            "office buildings",
+            "HVAC energy reduction"
+          ],
+          "journal": "Advanced Engineering Informatics",
+          "published": "2026-11-30",
+          "abstract": "",
+          "url": "https://doi.org/10.1016/j.aei.2026.105490",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1016/j.aei.2026.105490",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 3,
+          "score": 2.386,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Hierarchical control framework integrating large language models with reinforcement learning for decarbonized HVAC operation",
+            "method": "The source did not provide an abstract.",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Robustness to Model Approximation, Model Learning from Data, and Sample Complexity in Wasserstein Regular Markov Decision Processes",
+          "authors": [
+            "Yichen Zhou",
+            "Yanglei Song",
+            "Serdar Yüksel"
+          ],
+          "author_details": [
+            {
+              "name": "Yichen Zhou",
+              "affiliations": [
+                "University of Southern California"
+              ]
+            },
+            {
+              "name": "Yanglei Song",
+              "affiliations": [
+                "Queen's University"
+              ]
+            },
+            {
+              "name": "Serdar Yüksel",
+              "affiliations": [
+                "Queen's University"
+              ]
+            }
+          ],
+          "keywords": [
+            "sample complexity",
+            "1-Wasserstein distance",
+            "transition kernel",
+            "stochastic optimal control",
+            "discounted cost criterion",
+            "average cost criterion",
+            "performance degradation",
+            "disturbance estimation"
+          ],
+          "journal": "Mathematics of Operations Research",
+          "published": "2026-11-30",
+          "abstract": "The paper studies the robustness properties of discrete-time stochastic optimal control under Wasserstein model approximation for both discounted-cost and average-cost criteria. Specifically, we study the performance loss when applying an optimal policy designed for an approximate model to the true dynamics compared with the optimal cost for the true model under the sup-norm-induced metric, and relate it to the Wasserstein-1 distance between the approximate and true transition kernels. A primary motivation of this analysis is empirical model learning, as well as empirical noise distribution learning, where Wasserstein convergence holds under mild conditions but stronger convergence criteria, such as total variation, may not. We discuss applications of the results to the disturbance estimation problem, where sample complexity bounds are given, and also to a general empirical model learning approach, obtained under either Markov or i.i.d. learning settings. Funding: This work was supported by the Natural Sciences and Engineering Research Council of Canada [Grant RGPIN-2020-04256]. Supplemental Material: The online appendix is available at https://doi.org/10.1287/moor.2025.1062 .",
+          "url": "https://doi.org/10.1287/moor.2025.1062",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1287/moor.2025.1062",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 8,
+          "score": 2.197,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Robustness to Model Approximation, Model Learning from Data, and Sample Complexity in Wasserstein Regular Markov Decision Processes",
+            "method": "The paper studies the robustness properties of discrete-time stochastic optimal control under Wasserstein model approximation for both discounted-cost and average-cost criteria. Specifically, we study the performance loss when applying an o",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Carbon-aware Deep Reinforcement Learning for DDoS detection and mitigation at edge gateway",
+          "authors": [
+            "Saeid Jamshidi",
+            "Foutse Khomh",
+            "Rolando Herrero",
+            "Omar Abdul Wahab",
+            "Martine Bellaïche"
+          ],
+          "author_details": [
+            {
+              "name": "Saeid Jamshidi",
+              "affiliations": [
+                "Polytechnique Montréal"
+              ]
+            },
+            {
+              "name": "Foutse Khomh",
+              "affiliations": [
+                "Polytechnique Montréal"
+              ]
+            },
+            {
+              "name": "Rolando Herrero",
+              "affiliations": [
+                "Northeastern University"
+              ]
+            },
+            {
+              "name": "Omar Abdul Wahab",
+              "affiliations": [
+                "Polytechnique Montréal"
+              ]
+            },
+            {
+              "name": "Martine Bellaïche",
+              "affiliations": [
+                "Polytechnique Montréal"
+              ]
+            }
+          ],
+          "keywords": [
+            "DDoS attack detection",
+            "deep reinforcement learning",
+            "energy consumption",
+            "multi-objective reward function",
+            "autoencoder",
+            "deep Q-network",
+            "LSTM",
+            "anomaly detection",
+            "zero-day attacks",
+            "edge gateway",
+            "CO2 emissions"
+          ],
+          "journal": "Ad Hoc Networks",
+          "published": "2026-12-01",
+          "abstract": "",
+          "url": "https://doi.org/10.1016/j.adhoc.2026.104514",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1016/j.adhoc.2026.104514",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 2,
+          "score": 2.099,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Carbon-aware Deep Reinforcement Learning for DDoS detection and mitigation at edge gateway",
+            "method": "The source did not provide an abstract.",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "SAMP-HDRL: segmented allocation for multi-agent portfolio management via hierarchical deep reinforcement learning",
+          "authors": [
+            "Xiaotian Ren",
+            "Nuerxiati Abudurexiti",
+            "Zhengyong Jiang",
+            "Angelos Stefanidis",
+            "Hongbin Liu",
+            "J. Su J. Su"
+          ],
+          "author_details": [
+            {
+              "name": "Xiaotian Ren",
+              "affiliations": [
+                "Xi’an Jiaotong-Liverpool University"
+              ]
+            },
+            {
+              "name": "Nuerxiati Abudurexiti",
+              "affiliations": [
+                "Xinjiang University"
+              ]
+            },
+            {
+              "name": "Zhengyong Jiang",
+              "affiliations": [
+                "Xi’an Jiaotong-Liverpool University"
+              ]
+            },
+            {
+              "name": "Angelos Stefanidis",
+              "affiliations": [
+                "Xi’an Jiaotong-Liverpool University"
+              ]
+            },
+            {
+              "name": "Hongbin Liu",
+              "affiliations": [
+                "Xi’an Jiaotong-Liverpool University"
+              ]
+            },
+            {
+              "name": "J. Su J. Su",
+              "affiliations": [
+                "Xi’an Jiaotong-Liverpool University"
+              ]
+            }
+          ],
+          "keywords": [
+            "hierarchical deep reinforcement learning",
+            "market regime shifts",
+            "non-stationary markets",
+            "capital allocation",
+            "utility-based allocation",
+            "dynamic clustering",
+            "SHAP",
+            "S&P 500",
+            "Sharpe ratio",
+            "Sortino ratio",
+            "Omega ratio"
+          ],
+          "journal": "Journal Of Big Data",
+          "published": "2026-12-02",
+          "abstract": "Portfolio optimization in non-stationary markets is challenging due to regime shifts, dynamic correlations, and the limited interpretability of deep reinforcement learning (DRL) policies. We propose a Segmented Allocation for Multi-agent Portfolio Management via Hierarchical Deep Reinforcement Learning (SAMP-HDRL). The framework first applies dynamic asset grouping to partition the market into high-quality and ordinary subsets. An upper-level agent extracts global market signals, while lower-level agents perform intra-group allocation under mask constraints. A utility-based capital allocation mechanism integrates risky and risk-free assets, ensuring coherent coordination between global and local decisions. Backtests across three market regimes (2019–2021) demonstrate that SAMP-HDRL delivers strong and balanced performance against nine traditional strategies and fourteen learning-based approaches. Across the three DJIA backtests, the period-wise relative differences between SAMP-HDRL and the strongest non-SAMP-HDRL competitor in each metric average 7.5%, 11.3%, 12.2%, and 1.2% for Return, Sharpe ratio, Sortino ratio, and Omega ratio, respectively. FTRL achieves the highest values in the upward-trending Backtest 1, whereas SAMP-HDRL leads all four metrics in Backtests 2 and 3. Its margin is largest in the volatile Backtest 2; across these two periods, the corresponding average differences are 19.1%, 19.9%, 21.5%, and 3.3%, respectively. Ablation studies show that upper–lower coordination, dynamic clustering, and capital allocation make complementary contributions across different market regimes. SHAP-based attributions indicate complementary broad and selective allocation patterns across the two lower-level agents. Overall, SAMP-HDRL incorporates structural market constraints into portfolio decisions, showing balanced performance, limited seed-level variation, and interpretable post-hoc behavior across the evaluated settings.",
+          "url": "https://doi.org/10.1186/s40537-026-01624-0",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1186/s40537-026-01624-0",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 1,
+          "score": 1.693,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: SAMP-HDRL: segmented allocation for multi-agent portfolio management via hierarchical deep reinforcement learning",
+            "method": "Portfolio optimization in non-stationary markets is challenging due to regime shifts, dynamic correlations, and the limited interpretability of deep reinforcement learning (DRL) policies. We propose a Segmented Allocation for Multi-agent Po",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Safe Continual Reinforcement Learning in Non-stationary Environments",
+          "authors": [
+            "Austin Coursey",
+            "Abel Diaz-Gonzalez",
+            "Marcos Quiñones-Grueiro",
+            "Gautam Biswas"
+          ],
+          "author_details": [
+            {
+              "name": "Austin Coursey",
+              "affiliations": [
+                "Vanderbilt University"
+              ]
+            },
+            {
+              "name": "Abel Diaz-Gonzalez",
+              "affiliations": [
+                "Vanderbilt University"
+              ]
+            },
+            {
+              "name": "Marcos Quiñones-Grueiro",
+              "affiliations": [
+                "Vanderbilt University"
+              ]
+            },
+            {
+              "name": "Gautam Biswas",
+              "affiliations": [
+                "Vanderbilt University"
+              ]
+            }
+          ],
+          "keywords": [
+            "safe reinforcement learning",
+            "continual reinforcement learning",
+            "non-stationary environments",
+            "catastrophic forgetting",
+            "safety constraints",
+            "regularization",
+            "learning control",
+            "autonomous systems",
+            "benchmark environments"
+          ],
+          "journal": "European Journal of Control",
+          "published": "2026-12-01",
+          "abstract": "Reinforcement learning (RL) offers a compelling data-driven paradigm for synthesizing controllers for complex systems when accurate physical models are unavailable; however, most existing control-oriented RL methods assume stationarity and, therefore, struggle in real-world nonstationary deployments where system dynamics and operating conditions can change unexpectedly. Moreover, RL controllers acting in physical environments must satisfy safety constraints throughout their learning and execution phases, rendering transient violations during adaptation unacceptable. Although continual RL and safe RL have each addressed non-stationarity and safety, respectively, their intersection remains comparatively unexplored, motivating the study of safe continual RL algorithms that can adapt over the system’s lifetime while preserving safety. In this work, we systematically investigate safe continual reinforcement learning by introducing three benchmark environments that capture safety-critical continual adaptation and by evaluating representative approaches from safe RL, continual RL, and their combinations. Our empirical results reveal a fundamental tension between maintaining safety constraints and preventing catastrophic forgetting under non-stationary dynamics, with existing methods generally failing to achieve both objectives simultaneously. To address this shortcoming, we examine regularization-based strategies that partially mitigate this trade-off and characterize their benefits and limitations. Finally, we outline key open challenges and research directions toward developing safe, resilient learning-based controllers capable of sustained autonomous operation in changing environments.",
+          "url": "https://doi.org/10.1016/j.ejcon.2026.101713",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1016/j.ejcon.2026.101713",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 1,
+          "score": 1.693,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Safe Continual Reinforcement Learning in Non-stationary Environments",
+            "method": "Reinforcement learning (RL) offers a compelling data-driven paradigm for synthesizing controllers for complex systems when accurate physical models are unavailable; however, most existing control-oriented RL methods assume stationarity and,",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Dynamic Network Congestion Control: A Reinforcement Learning-based Perspective Review",
+          "authors": [
+            "Ehsan Abedini",
+            "Mohsen Nickray",
+            "Amir Jalaly Bidgoly"
+          ],
+          "author_details": [
+            {
+              "name": "Ehsan Abedini",
+              "affiliations": [
+                "University of Qom"
+              ]
+            },
+            {
+              "name": "Mohsen Nickray",
+              "affiliations": [
+                "University of Qom"
+              ]
+            },
+            {
+              "name": "Amir Jalaly Bidgoly",
+              "affiliations": [
+                "University of Qom"
+              ]
+            }
+          ],
+          "keywords": [
+            "congestion control",
+            "reinforcement learning",
+            "dynamic networks",
+            "transport layer",
+            "TCP",
+            "Q-learning",
+            "deep reinforcement learning",
+            "partially observable Markov decision processes",
+            "network simulation platform",
+            "throughput",
+            "fairness",
+            "delay"
+          ],
+          "journal": "International Journal of Engineering",
+          "published": "2027-01-01",
+          "abstract": "Congestion control is a fundamental challenge in modern computer networks, particularly in the transport layer of the TCP/IP protocol stack. While traditional algorithms such as TCP Reno and CUBIC have provided foundational approaches, their adaptability to dynamic and complex network environments remains limited. Reinforcement learning (RL) offers a promising solution due to its adaptive, data-driven nature and ability to optimize performance through interaction with the environment. This study presents a comprehensive survey of RL-based congestion control algorithms, categorizing and comparing existing research across four key dimensions: 1. the RL algorithms used (e.g., Q-learning, Deep RL, POMDP); 2. the parameters defined as state, action, and reward; 3. the simulation platforms employed (e.g., NS-3, Pantheon, Mininet); and 4. performance outcomes. The analysis highlights dominant trends in algorithm selection, parameter usage, and implementation environments. Our findings confirm that RL-based approaches often outperform traditional methods in terms of throughput, delay, fairness, and adaptability. Finally, we outline the current research gaps and propose directions for future work in this evolving field.",
+          "url": "https://doi.org/10.5829/ije.2027.40.03c.17",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.5829/ije.2027.40.03c.17",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Dynamic Network Congestion Control: A Reinforcement Learning-based Perspective Review",
+            "method": "Congestion control is a fundamental challenge in modern computer networks, particularly in the transport layer of the TCP/IP protocol stack. While traditional algorithms such as TCP Reno and CUBIC have provided foundational approaches, thei",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Congestion-Aware Adaptive Algorithm Switching Based on Multi-Agent Reinforcement Learning in Autonomous Vehicle Networks",
+          "authors": [
+            "Muhammad Kashif Ghumman",
+            "Irfan Ul Haq",
+            "Navid Ali Khan",
+            "Noor Zaman Jhanjhi"
+          ],
+          "author_details": [
+            {
+              "name": "Muhammad Kashif Ghumman",
+              "affiliations": [
+                "Pakistan Institute of Engineering and Applied Sciences"
+              ]
+            },
+            {
+              "name": "Irfan Ul Haq",
+              "affiliations": [
+                "Pakistan Institute of Engineering and Applied Sciences"
+              ]
+            },
+            {
+              "name": "Navid Ali Khan",
+              "affiliations": [
+                "Taylor's University"
+              ]
+            },
+            {
+              "name": "Noor Zaman Jhanjhi",
+              "affiliations": [
+                "Sunway University"
+              ]
+            }
+          ],
+          "keywords": [
+            "traffic signal control",
+            "multi-agent reinforcement learning",
+            "policy switching",
+            "hybrid controller",
+            "QMIX",
+            "coma",
+            "double deep Q-network",
+            "actor-critic",
+            "SUMO simulation"
+          ],
+          "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
+          "published": "2027-01-01",
+          "abstract": "Traffic signal control based on multi-agent reinforcement learning (MARL) typically relies on a single learning algorithm throughout a network, although distinct algorithms may exhibit varying strengths under different congestion conditions. To address this limitation, this paper proposes a Congestion-Aware Hybrid Controller (CAHC) that dynamically selects, at each intersection, among three structurally distinct candidate policies based on a smoothed local congestion score, namely an independent value-based policy (DDQN-inspired), a value-mixing policy (QMIX-inspired), and an actor–critic policy (COMA-inspired). Unlike approaches that switch reward objectives or blend learning losses, CAHC switches among distinct learning policies while jointly training all three using a shared experience replay buffer, avoiding the need for separate replay buffers per policy. The framework is evaluated on a real-world Dublin road network in SUMO against standalone MARL policies and conventional fixed-time and actuated controllers. Based on mean performance over the 200-episode training horizon, CAHC achieves 7.73% higher cumulative reward than the standalone COMA-inspired policy, which is the best-performing single algorithm. The results demonstrate the potential of congestion-aware policy switching for improving traffic signal control under heterogeneous traffic conditions.",
+          "url": "https://doi.org/10.32604/cmc.2026.087078",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.32604/cmc.2026.087078",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Congestion-Aware Adaptive Algorithm Switching Based on Multi-Agent Reinforcement Learning in Autonomous Vehicle Networks",
+            "method": "Traffic signal control based on multi-agent reinforcement learning (MARL) typically relies on a single learning algorithm throughout a network, although distinct algorithms may exhibit varying strengths under different congestion conditions",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "multi-agent-reinforcement-learning",
+      "name": "Multi-Agent Reinforcement Learning",
+      "papers": [
+        {
+          "title": "Toward adaptable multi-agent reinforcement learning: an assumption-aware review",
+          "authors": [
+            "Siyi Hu",
+            "Mohamad Abdul Hady",
+            "Jianglin Qiao",
+            "Jimmy Cao",
+            "Mahardhika Pratama",
+            "Ryszard M. Kowalczyk"
+          ],
+          "author_details": [
+            {
+              "name": "Siyi Hu",
+              "affiliations": [
+                "Curtin University"
+              ]
+            },
+            {
+              "name": "Mohamad Abdul Hady",
+              "affiliations": [
+                "Adelaide University",
+                "The University of Adelaide"
+              ]
+            },
+            {
+              "name": "Jianglin Qiao",
+              "affiliations": [
+                "The University of Sydney"
+              ]
+            },
+            {
+              "name": "Jimmy Cao",
+              "affiliations": [
+                "Adelaide University",
+                "The University of Adelaide"
+              ]
+            },
+            {
+              "name": "Mahardhika Pratama",
+              "affiliations": [
+                "Adelaide University",
+                "The University of Adelaide"
+              ]
+            },
+            {
+              "name": "Ryszard M. Kowalczyk",
+              "affiliations": [
+                "Adelaide University",
+                "The University of Adelaide",
+                "Systems Research Institute",
+                "Polish Academy of Sciences"
+              ]
+            }
+          ],
+          "keywords": [
+            "multi-agent reinforcement learning",
+            "adaptability",
+            "distribution shift",
+            "policy adaptability",
+            "learning adaptability",
+            "scenario design",
+            "asynchronous execution",
+            "transferability",
+            "robustness",
+            "generalization"
+          ],
+          "journal": "Artificial Intelligence Review",
+          "published": "2026-12-02",
+          "abstract": "Multi-Agent Reinforcement Learning (MARL) has achieved strong performance in simulated benchmarks, yet real deployments often violate the assumptions under which algorithms are designed and evaluated. Agent populations may change, objectives may shift, centralized information may be unavailable, execution may become asynchronous, and partner policies may be unfamiliar. Existing surveys discuss related desiderata such as scalability, robustness, generalization, and transferability, but these terms often refer to different objects of analysis and different kinds of distributional or structural shift. This survey proposes adaptability as an assumption-aware taxonomy for organizing these shifts, rather than as a universal requirement that every MARL algorithm should succeed in every setting. We distinguish three complementary perspectives: learning adaptability, which concerns the applicability of learning paradigms under changed training or system assumptions; policy adaptability, which concerns the reuse or adaptation of learned policies under deployment-time changes; and scenario design for adaptability, which concerns how scenarios supply learning experience and expose controlled shifts for evaluation. By separating what changes, when the change occurs, what adaptation is allowed, and what success means, the framework clarifies how established concepts fit together and identifies where current MARL evaluation remains underspecified.",
+          "url": "https://doi.org/10.1007/s10462-026-11775-4",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1007/s10462-026-11775-4",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 5,
+          "score": 2.792,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Toward adaptable multi-agent reinforcement learning: an assumption-aware review",
+            "method": "Multi-Agent Reinforcement Learning (MARL) has achieved strong performance in simulated benchmarks, yet real deployments often violate the assumptions under which algorithms are designed and evaluated. Agent populations may change, objective",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Congestion-Aware Adaptive Algorithm Switching Based on Multi-Agent Reinforcement Learning in Autonomous Vehicle Networks",
+          "authors": [
+            "Muhammad Kashif Ghumman",
+            "Irfan Ul Haq",
+            "Navid Ali Khan",
+            "Noor Zaman Jhanjhi"
+          ],
+          "author_details": [
+            {
+              "name": "Muhammad Kashif Ghumman",
+              "affiliations": [
+                "Pakistan Institute of Engineering and Applied Sciences"
+              ]
+            },
+            {
+              "name": "Irfan Ul Haq",
+              "affiliations": [
+                "Pakistan Institute of Engineering and Applied Sciences"
+              ]
+            },
+            {
+              "name": "Navid Ali Khan",
+              "affiliations": [
+                "Taylor's University"
+              ]
+            },
+            {
+              "name": "Noor Zaman Jhanjhi",
+              "affiliations": [
+                "Sunway University"
+              ]
+            }
+          ],
+          "keywords": [
+            "traffic signal control",
+            "multi-agent reinforcement learning",
+            "policy switching",
+            "hybrid controller",
+            "QMIX",
+            "coma",
+            "double deep Q-network",
+            "actor-critic",
+            "SUMO simulation"
+          ],
+          "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
+          "published": "2027-01-01",
+          "abstract": "Traffic signal control based on multi-agent reinforcement learning (MARL) typically relies on a single learning algorithm throughout a network, although distinct algorithms may exhibit varying strengths under different congestion conditions. To address this limitation, this paper proposes a Congestion-Aware Hybrid Controller (CAHC) that dynamically selects, at each intersection, among three structurally distinct candidate policies based on a smoothed local congestion score, namely an independent value-based policy (DDQN-inspired), a value-mixing policy (QMIX-inspired), and an actor–critic policy (COMA-inspired). Unlike approaches that switch reward objectives or blend learning losses, CAHC switches among distinct learning policies while jointly training all three using a shared experience replay buffer, avoiding the need for separate replay buffers per policy. The framework is evaluated on a real-world Dublin road network in SUMO against standalone MARL policies and conventional fixed-time and actuated controllers. Based on mean performance over the 200-episode training horizon, CAHC achieves 7.73% higher cumulative reward than the standalone COMA-inspired policy, which is the best-performing single algorithm. The results demonstrate the potential of congestion-aware policy switching for improving traffic signal control under heterogeneous traffic conditions.",
+          "url": "https://doi.org/10.32604/cmc.2026.087078",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.32604/cmc.2026.087078",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Congestion-Aware Adaptive Algorithm Switching Based on Multi-Agent Reinforcement Learning in Autonomous Vehicle Networks",
+            "method": "Traffic signal control based on multi-agent reinforcement learning (MARL) typically relies on a single learning algorithm throughout a network, although distinct algorithms may exhibit varying strengths under different congestion conditions",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning",
+          "authors": [
+            "Mahmoud Gamal",
+            "Mennat Allah Mohamed Ahmed",
+            "Eman Mohamed Ahmed Hamdallah",
+            "Nermeen Mahmoud Kashef"
+          ],
+          "author_details": [
+            {
+              "name": "Mahmoud Gamal",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            },
+            {
+              "name": "Mennat Allah Mohamed Ahmed",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            },
+            {
+              "name": "Eman Mohamed Ahmed Hamdallah",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            },
+            {
+              "name": "Nermeen Mahmoud Kashef",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            }
+          ],
+          "keywords": [
+            "dense WLANs",
+            "channel selection",
+            "IEEE 802.11",
+            "multi-agent reinforcement learning",
+            "graph neural networks",
+            "interference modeling",
+            "access point coordination",
+            "throughput fairness",
+            "collision reduction",
+            "centralized training decentralized execution",
+            "proximal policy optimization"
+          ],
+          "journal": "International journal of intelligent engineering and systems",
+          "published": "2026-12-31",
+          "abstract": "Wireless local area networks (WLANs) must be optimized for reliable and efficient communication in the presence of contention and interference from dense wireless deployments. We propose a novel cooperative graphbased multi-agent reinforcement learning framework for intelligent channel selection in IEEE 802.11 networks. The framework combines cooperative multi-agent reinforcement learning with graph neural networks (GNNs) to form a model that captures interference-aware interactions between access points (APs) for adaptive optimization in dynamic WLAN environments. The authors explicitly model all transmission parameters for each AP as independent agent systems that choose their transmissions based on local observations that use graph representations of interference.GNNs provide a model of dynamic interference between nearby APs, allowing implicit coordination through local observations of neighbours rather than through explicit messaging. Proximal Policy Optimization (PPO) is utilized as the learning rule to provide stable and scalable learning in multi-agent scenarios. The overall framework is implemented under a centralized training/decentralized execution (CTDE) paradigm, where global network information is available only during training, while each access point executes its policy independently using local observations during deployment. Our evaluation using a realistic WLAN emulator showed that our framework produced an increase in throughput stability and a decrease in interference and collision rates relative to the randompolicy and MAPPO-without-GNN baselines implemented in this study.A matched-setting comparison against QMIX, a representative value-decomposition MARL baseline, is also reported, showing comparable throughput with a consistent latency advantage for the proposed framework. Our empirical results demonstrate a 55.5% throughput improvement of the full GNN-MAPPO model over the MAPPO variant without graph-based processing under the same training and execution settings. This improvement is accompanied by a 33.0%increase in average latency, while fairness improves by 21.7% and the collision rate is reduced by 52.4%. These results demonstrate that cooperative, graph-based reinforcement learning provides an effective mechanism for optimizing WLANs operating under complex, interference-driven conditions, while highlighting an explicit throughput-latency trade-off.",
+          "url": "https://doi.org/10.22266/ijies2026.1231.63",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.22266/ijies2026.1231.63",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning",
+            "method": "Wireless local area networks (WLANs) must be optimized for reliable and efficient communication in the presence of contention and interference from dense wireless deployments. We propose a novel cooperative graphbased multi-agent reinforcem",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Multi-Agent Reinforcement Learning for Optimal Event-Triggered Consensus",
+          "authors": [
+            "Mathieu Marchand",
+            "Vincent Andrieu",
+            "Sylvain Bertrand",
+            "Hélène Piet-Lahanier"
+          ],
+          "author_details": [
+            {
+              "name": "Mathieu Marchand",
+              "affiliations": [
+                "GIPSA-Lab"
+              ]
+            },
+            {
+              "name": "Vincent Andrieu",
+              "affiliations": [
+                "Centre National de la Recherche Scientifique",
+                "Laboratoire d'Automatique, de Génie des Procédés et de Génie Pharmaceutique"
+              ]
+            },
+            {
+              "name": "Sylvain Bertrand",
+              "affiliations": [
+                "Université Paris-Saclay",
+                "Office National d'Études et de Recherches Aérospatiales",
+                "Département Traitement de l’Information et Systèmes"
+              ]
+            },
+            {
+              "name": "Hélène Piet-Lahanier",
+              "affiliations": [
+                "Université Paris-Saclay",
+                "Office National d'Études et de Recherches Aérospatiales",
+                "Département Traitement de l’Information et Systèmes"
+              ]
+            }
+          ],
+          "keywords": [
+            "multi-agent reinforcement learning",
+            "event-triggered communication",
+            "consensus",
+            "multi-agent systems",
+            "communication constraints",
+            "Dec-POMDP",
+            "communication load",
+            "proximal policy optimization",
+            "bandwidth reduction",
+            "nonlinear systems"
+          ],
+          "journal": "HAL",
+          "published": "2026-12-15",
+          "abstract": "This paper addresses the consensus problem for Multi-Agent Systems (MAS) under communication constraints. While Event-Triggered Communication (ETC) strategies are widely used to reduce bandwidth consumption, traditional designs based on Lyapunov analysis often result in conservative triggering conditions that do not explicitly optimize the tradeoff between communication load and control performance. In this work, we formulate the design of the communication policy under a predesigned controller as an optimization problem within a Decentralized Partially Observable Markov Decision Process (Dec-POMDP) framework. We theoretically demonstrate the existence of an optimal triggering policy that guarantees asymptotic convergence to a neighborhood of the consensus manifold. To approximate this optimal solution, which is computationally intractable to derive exactly, we leverage Multi-Agent Reinforcement Learning (MARL) using the PPO algorithm. Numerical simulations performed on both linear and nonlinear system dynamics illustrate that the learned policies significantly reduce communication frequency compared to standard control-theoretic approaches while preserving system stability.",
+          "url": "https://hal.science/hal-05778717v1",
+          "arxiv_id": null,
+          "doi": null,
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Multi-Agent Reinforcement Learning for Optimal Event-Triggered Consensus",
+            "method": "This paper addresses the consensus problem for Multi-Agent Systems (MAS) under communication constraints. While Event-Triggered Communication (ETC) strategies are widely used to reduce bandwidth consumption, traditional designs based on Lya",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "FSC-PPO: Multi-Agent Reinforcement Learning on ORCA Feasible Velocity Sets for Safe Navigation",
+          "authors": [
+            "Jialin Ying",
+            "Guohua Wu",
+            "Yihuan Liao"
+          ],
+          "author_details": [
+            {
+              "name": "Jialin Ying",
+              "affiliations": []
+            },
+            {
+              "name": "Guohua Wu",
+              "affiliations": []
+            },
+            {
+              "name": "Yihuan Liao",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "cs.RO",
+            "cs.MA"
+          ],
+          "journal": null,
+          "published": "2026-12-03",
+          "abstract": "In multi-agent systems such as warehouse mobile robots, drone swarms, and autonomous vehicle fleets, agents must avoid collisions and reach their goals cooperatively using only local sensing. However, existing safe reinforcement learning methods either rely on heuristic reward shaping, expected cost constraints, or learned barrier functions whose safety is difficult to verify rigorously, or apply post-hoc projection to policy outputs, introducing gradient aliasing and entropy regularization distortion. To address these limitations, we propose Feasible-Set-Coordinate Proximal Policy Optimization (FSC-PPO). Each agent constructs its feasible velocity set online, uses a gauge map to establish a bijection between a fixed latent sampling space and the interior of the feasible velocity set, and invokes a fallback mechanism when the set is degenerate or empty. This enables the policy to sample and train directly within the feasible velocity set, so that safety is governed structurally by the set construction. Theoretical analysis establishes problem equivalence before and after the mapping, derives online-checkable safety criteria, and bounds the suboptimality gap of the restricted policy class. Experiments demonstrate that FSC-PPO achieves high safety alongside superior sample efficiency and task completion, and generalizes zero-shot to substantially larger teams.",
+          "url": "https://arxiv.org/abs/2612.05478v1",
+          "arxiv_id": "2612.05478v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: FSC-PPO: Multi-Agent Reinforcement Learning on ORCA Feasible Velocity Sets for Safe Navigation",
+            "method": "In multi-agent systems such as warehouse mobile robots, drone swarms, and autonomous vehicle fleets, agents must avoid collisions and reach their goals cooperatively using only local sensing. However, existing safe reinforcement learning me",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Multi-Agent Reinforcement Learning Integrated with Edge-Enhanced GNNs for Dynamic Last-Mile Delivery",
+          "authors": [
+            "Megan Whitaker",
+            "Jiahao Liu",
+            "Nattapong Srisuwan"
+          ],
+          "author_details": [
+            {
+              "name": "Megan Whitaker",
+              "affiliations": [
+                "Southeastern Community College - Iowa"
+              ]
+            },
+            {
+              "name": "Jiahao Liu",
+              "affiliations": [
+                "Pingdingshan University"
+              ]
+            },
+            {
+              "name": "Nattapong Srisuwan",
+              "affiliations": [
+                "Buriram Rajabhat University"
+              ]
+            }
+          ],
+          "keywords": [
+            "last-mile delivery",
+            "multi-agent reinforcement learning",
+            "spatio-temporal graph learning",
+            "hierarchical coordination",
+            "urban logistics",
+            "demand shocks",
+            "communication cost reduction",
+            "reward function design",
+            "sim-to-real transfer"
+          ],
+          "journal": "Journal of Technology, Culture & Sustainability",
+          "published": "2026-12-03",
+          "abstract": "Last-mile delivery in dense urban environments remains a stubborn operational bottleneck, where fluctuating demand, heterogeneous fleets, and tight service windows strain conventional dispatching heuristics [1]. This study develops a multi-agent reinforcement learning framework that couples decentralized delivery-vehicle policies with an edge-enhanced graph representation of the road network, allowing agents to reason over local topology while remaining responsive to city-wide dynamics. The architecture embeds spatio-temporal graph learning at the network edge, so that congestion signals and demand surges are encoded close to where decisions are made, reducing communication overhead and policy latency. A hierarchical coordination scheme distributes routing authority across neighborhood and district levels, enabling scalable joint action selection without centralized bottlenecks. We further ground the system in interoperable data-exchange conventions so that heterogeneous robotic and vehicular assets can share state information consistently across warehouse and street segments. Experiments on synthetic and semi-real urban delivery scenarios compare the proposed method against centralized reinforcement baselines and static routing heuristics. Results indicate improved on-time delivery rates, reduced average travel distance, and more stable load balancing under demand shocks, with the largest gains observed in high-variance demand regimes. Ablation analysis isolates the contribution of edge-side graph enhancement and hierarchical coordination, showing that both components are necessary for robust performance. The findings suggest that combining decentralized learning with edge-enhanced relational representations offers a practical pathway toward adaptive, scalable last-mile logistics, while also highlighting open challenges in reward design, sim-to-real transfer, and fleet heterogeneity.",
+          "url": "https://westminstersp.com/index.php/JTCS/article/view/94",
+          "arxiv_id": null,
+          "doi": null,
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Multi-Agent Reinforcement Learning Integrated with Edge-Enhanced GNNs for Dynamic Last-Mile Delivery",
+            "method": "Last-mile delivery in dense urban environments remains a stubborn operational bottleneck, where fluctuating demand, heterogeneous fleets, and tight service windows strain conventional dispatching heuristics [1]. This study develops a multi-",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "FSC-PPO: Multi-Agent Reinforcement Learning on ORCA Feasible Velocity Sets for Safe Navigation",
+          "authors": [
+            "Jialin Ying",
+            "Guohua Wu",
+            "Yihuan Liao"
+          ],
+          "author_details": [
+            {
+              "name": "Jialin Ying",
+              "affiliations": [
+                "Central South University"
+              ]
+            },
+            {
+              "name": "Guohua Wu",
+              "affiliations": [
+                "Central South University"
+              ]
+            },
+            {
+              "name": "Yihuan Liao",
+              "affiliations": [
+                "Central South University"
+              ]
+            }
+          ],
+          "keywords": [
+            "multi-agent reinforcement learning",
+            "safe reinforcement learning",
+            "ORCA",
+            "proximal policy optimization",
+            "collision avoidance",
+            "UAV swarms",
+            "autonomous vehicle fleets",
+            "fallback mechanisms",
+            "zero-shot generalization"
+          ],
+          "journal": "arXiv",
+          "published": "2026-12-03",
+          "abstract": "In multi-agent systems such as warehouse mobile robots, drone swarms, and autonomous vehicle fleets, agents must avoid collisions and reach their goals cooperatively using only local sensing. However, existing safe reinforcement learning methods either rely on heuristic reward shaping, expected cost constraints, or learned barrier functions whose safety is difficult to verify rigorously, or apply post-hoc projection to policy outputs, introducing gradient aliasing and entropy regularization distortion. To address these limitations, we propose Feasible-Set-Coordinate Proximal Policy Optimization (FSC-PPO). Each agent constructs its feasible velocity set online, uses a gauge map to establish a bijection between a fixed latent sampling space and the interior of the feasible velocity set, and invokes a fallback mechanism when the set is degenerate or empty. This enables the policy to sample and train directly within the feasible velocity set, so that safety is governed structurally by the set construction. Theoretical analysis establishes problem equivalence before and after the mapping, derives online-checkable safety criteria, and bounds the suboptimality gap of the restricted policy class. Experiments demonstrate that FSC-PPO achieves high safety alongside superior sample efficiency and task completion, and generalizes zero-shot to substantially larger teams.",
+          "url": "https://arxiv.org/abs/2612.05478",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.48550/arxiv.2612.05478",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: FSC-PPO: Multi-Agent Reinforcement Learning on ORCA Feasible Velocity Sets for Safe Navigation",
+            "method": "In multi-agent systems such as warehouse mobile robots, drone swarms, and autonomous vehicle fleets, agents must avoid collisions and reach their goals cooperatively using only local sensing. However, existing safe reinforcement learning me",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Orchestrator–Expert Multi-Agent Reinforcement Learning for Cyber Network Defense",
+          "authors": [
+            "Hua Huang",
+            "Weite Liu",
+            "Fuyang Wei",
+            "Haizhuang Liu",
+            "Haobo Zhao"
+          ],
+          "author_details": [
+            {
+              "name": "Hua Huang",
+              "affiliations": [
+                "State Grid Shandong Electric Power Company (China)"
+              ]
+            },
+            {
+              "name": "Weite Liu",
+              "affiliations": [
+                "State Grid Shandong Electric Power Company (China)"
+              ]
+            },
+            {
+              "name": "Fuyang Wei",
+              "affiliations": [
+                "State Grid Shandong Electric Power Company (China)"
+              ]
+            },
+            {
+              "name": "Haizhuang Liu",
+              "affiliations": [
+                "State Grid Shandong Electric Power Company (China)"
+              ]
+            },
+            {
+              "name": "Haobo Zhao",
+              "affiliations": [
+                "State Grid Shandong Electric Power Company (China)"
+              ]
+            }
+          ],
+          "keywords": [
+            "multi-agent reinforcement learning",
+            "task scheduling",
+            "target selection",
+            "decentralized decision-making"
+          ],
+          "journal": "Symmetry",
+          "published": "2026-12-03",
+          "abstract": "Distributed cyber network defense presents complex decision-making challenges for reinforcement learning. As networks expand, the action space grows rapidly, making policy exploration and convergence more difficult. Security events and defensive operations may also span multiple time steps, so defense performance depends on both action selection and task timing and execution order. Existing studies primarily address task or policy decomposition, while the distinct roles of task scheduling and target selection remain insufficiently differentiated. We find that treating task scheduling and specific target selection as separate decision components can reduce the complexity of policy exploration and enable better optimization of when and in what order defensive tasks are executed. Motivated by this insight, we propose an orchestrator–expert multi-agent reinforcement learning framework. Task-specific experts generate concrete operation–target proposals from relevant observations. The orchestrator combines the mission phase, demand summaries, and proposal features to score candidate calls and select tasks under action constraints. Continuously updated historical information tracks unresolved security issues and task states to support defensive decisions across time steps. To reduce interference between decision levels during training, we adopt a staged procedure: experts are first trained through supervised learning on rule-based demonstrations, after which their parameters are frozen and subnet orchestrators are optimized using IPPO. We evaluate the proposed method in the CAGE 4 cyber defense environment. Compared with existing methods, our method converges faster and improves the average return by 54.81 return points over the best-performing baseline, showing better training efficiency and defense performance.",
+          "url": "https://doi.org/10.3390/sym18122034",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.3390/sym18122034",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Orchestrator–Expert Multi-Agent Reinforcement Learning for Cyber Network Defense",
+            "method": "Distributed cyber network defense presents complex decision-making challenges for reinforcement learning. As networks expand, the action space grows rapidly, making policy exploration and convergence more difficult. Security events and defe",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "multi-agent-ope",
+      "name": "Multi-Agent Off-Policy Evaluation",
+      "papers": []
+    },
+    {
+      "id": "causal-llm",
+      "name": "Causal Inference in Large Language Models",
+      "papers": [
+        {
+          "title": "MiguMusic V1.0: Full-Song Generation and Rearrangement via Dual-Codebook Modeling and Cascaded Acoustic Refinement",
+          "authors": [
+            "Zongcai Du",
+            "Guilin Deng",
+            "Siyu Yang",
+            "Xin Gao",
+            "Fubo Han",
+            "Zhan Zhang",
+            "Binzhe Fu",
+            "Yunhao Wang",
+            "Donglin Xie",
+            "Yan Lu",
+            "Kaichang Cheng",
+            "Linke Li",
+            "Li Zhang",
+            "Qiang Fu",
+            "Hong Zhu"
+          ],
+          "author_details": [
+            {
+              "name": "Zongcai Du",
+              "affiliations": []
+            },
+            {
+              "name": "Guilin Deng",
+              "affiliations": []
+            },
+            {
+              "name": "Siyu Yang",
+              "affiliations": []
+            },
+            {
+              "name": "Xin Gao",
+              "affiliations": []
+            },
+            {
+              "name": "Fubo Han",
+              "affiliations": []
+            },
+            {
+              "name": "Zhan Zhang",
+              "affiliations": []
+            },
+            {
+              "name": "Binzhe Fu",
+              "affiliations": []
+            },
+            {
+              "name": "Yunhao Wang",
+              "affiliations": []
+            },
+            {
+              "name": "Donglin Xie",
+              "affiliations": []
+            },
+            {
+              "name": "Yan Lu",
+              "affiliations": []
+            },
+            {
+              "name": "Kaichang Cheng",
+              "affiliations": []
+            },
+            {
+              "name": "Linke Li",
+              "affiliations": []
+            },
+            {
+              "name": "Li Zhang",
+              "affiliations": []
+            },
+            {
+              "name": "Qiang Fu",
+              "affiliations": []
+            },
+            {
+              "name": "Hong Zhu",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "cs.SD",
+            "cs.AI"
+          ],
+          "journal": null,
+          "published": "2026-12-01",
+          "abstract": "Full-song generation from lyrics and style descriptions requires audio tokens that are predictable over long sequences yet retain enough acoustic detail for high-fidelity stereo synthesis. To meet both requirements, we introduce the Dual-Objective Music Tokenizer (DoMT), a dual-codebook codec jointly trained for next-token prediction and flow-matching reconstruction. DoMT represents musical content in a semantic stream and complementary acoustic detail in an aligned residual stream. Building on this alignment, a shared causal language model predicts both streams in parallel. We render the generated streams with two cascaded diffusion transformers. The first performs cross-domain reconstruction, using both discrete token streams to condition a flow from noise to a continuous stereo audio latent. The second performs in-domain refinement, starting from the noise-perturbed reconstruction and applying a learned flow within the same latent space to improve timbre, transients, and spatial detail. Feedback on rendered songs supports both preference optimization and iterative rearrangement. We combine scores from SongBench, CMI-RM, and AudioBox into a composite reward and use the resulting candidate rankings for offline direct preference optimization. For rearrangement, a music creation harness plans and renders candidate arrangements, then evaluates prompt adherence and musical quality separately. The harness uses this feedback to identify passages for revision, applies a masked chain of thought in ABC notation to guide the edits, and renders the revised arrangement for another round of evaluation. User selections, ratings, and edits inform subsequent updates to the workflow. On the Artificial Analysis music generation leaderboard, our model ranks close to Mureka V9.5.",
+          "url": "https://arxiv.org/abs/2612.01638v1",
+          "arxiv_id": "2612.01638v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 0.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: MiguMusic V1.0: Full-Song Generation and Rearrangement via Dual-Codebook Modeling and Cascaded Acoustic Refinement",
+            "method": "Full-song generation from lyrics and style descriptions requires audio tokens that are predictable over long sequences yet retain enough acoustic detail for high-fidelity stereo synthesis. To meet both requirements, we introduce the Dual-Ob",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Speaker Separation via Audio Language Modeling",
+          "authors": [
+            "Luca A. Lanzendörfer",
+            "Constantin Pinkl",
+            "Florian Grötschla",
+            "Roger Wattenhofer"
+          ],
+          "author_details": [
+            {
+              "name": "Luca A. Lanzendörfer",
+              "affiliations": []
+            },
+            {
+              "name": "Constantin Pinkl",
+              "affiliations": []
+            },
+            {
+              "name": "Florian Grötschla",
+              "affiliations": []
+            },
+            {
+              "name": "Roger Wattenhofer",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "cs.SD"
+          ],
+          "journal": null,
+          "published": "2026-12-01",
+          "abstract": "We propose LlaSep, an autoregressive approach for speaker separation. LlaSep uses discrete audio tokens with a causal language model to generatively separate mixed speech signals. Unlike existing methods that rely on continuous spectral representations and task-specific components our system operates entirely in the discrete token domain. LlaSep generates per-speaker codec token streams in a single decoding pass, conditioned on the tokenized mixture and semantic features from a pretrained speech encoder. LlaSep is trained via supervised fine-tuning on ground-truth speaker tokens from a large-scale synthetic multilingual conversation dataset spanning seven languages and 15k hours. Evaluation on LibriCSS and CallHome demonstrates competitive separation and diarization performance and substantially higher audio quality compared to previous baselines, demonstrating that token-level language modeling is a viable paradigm for multi-speaker speech processing.",
+          "url": "https://arxiv.org/abs/2612.01470v1",
+          "arxiv_id": "2612.01470v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 0.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Speaker Separation via Audio Language Modeling",
+            "method": "We propose LlaSep, an autoregressive approach for speaker separation. LlaSep uses discrete audio tokens with a causal language model to generatively separate mixed speech signals. Unlike existing methods that rely on continuous spectral rep",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "causal-text",
+      "name": "Causal Inference in Text Analysis",
+      "papers": []
+    }
+  ]
+}
