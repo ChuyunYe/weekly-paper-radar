@@ -1,0 +1,1769 @@
+{
+  "week": "2026-W51",
+  "generated_at": "2026-12-14T15:16:24.329338Z",
+  "topics": [
+    {
+      "id": "causal-inference",
+      "name": "Causal Inference",
+      "papers": [
+        {
+          "title": "A Causal Perspective on the Role of Training Dynamics for Interpreting Privacy Risks in Code Models",
+          "authors": [
+            "Hua Yang",
+            "Alejandro Velasco",
+            "Sen Fang",
+            "Bowen Xu",
+            "Denys Poshyvanyk"
+          ],
+          "author_details": [
+            {
+              "name": "Hua Yang",
+              "affiliations": [
+                "North Carolina State University"
+              ]
+            },
+            {
+              "name": "Alejandro Velasco",
+              "affiliations": [
+                "William & Mary"
+              ]
+            },
+            {
+              "name": "Sen Fang",
+              "affiliations": [
+                "North Carolina State University"
+              ]
+            },
+            {
+              "name": "Bowen Xu",
+              "affiliations": [
+                "North Carolina State University"
+              ]
+            },
+            {
+              "name": "Denys Poshyvanyk",
+              "affiliations": [
+                "William & Mary"
+              ]
+            }
+          ],
+          "keywords": [
+            "code large language models",
+            "privacy risks",
+            "personally identifiable information",
+            "training dynamics",
+            "structural causal models",
+            "causal effect estimation",
+            "learning difficulties",
+            "Java code",
+            "open-source repositories"
+          ],
+          "journal": "ACM Transactions on Software Engineering and Methodology",
+          "published": "2026-12-11",
+          "abstract": "Large Language Models for Code (LLM4Code) have significantly enhanced developer productivity in real-world software engineering. However, their reliance on open-source repositories (e.g., GitHub) introduces severe privacy risks, as these repositories contain abundant Personally Identifiable Information (PII), such as Key, Username, Email, Password, Name, and IP Address. Sensitive PII can be memorized during training and later resurfaced during inference, leading to critical privacy breaches. Prior studies have shown that commercial code completion models are indeed capable of reproducing sensitive PII, further exacerbating concerns about the trustworthiness and compliance of LLM4Code in sensitive industries. Nonetheless, existing work has largely treated PII as a homogeneous category, overlooking the heterogeneous risks posed by different PII types. To fill this gap, we investigate whether different types of PII vary in their likelihood of being learned and leaked by LLM4Code. More specifically, we examine whether the training dynamics of LLM4Code on each type influence its leakage risk at inference time, and whether this relationship is causal. Our methodology consists of four stages: (i) constructing a high-quality dataset with a diverse set of PII types sourced from real-world Java repositories (the Java subset of The Stack v2); (ii) fine-tuning representative LLM4Code of different scales and architectures to capture cross-family patterns; (iii) computing training dynamics on real PII data and (iv) formulating a structural causal model to estimate the causal effect of learning difficulty on leakage, validated through multiple refutation strategies. Our experimental results demonstrate that leakage risks vary significantly across PII types and that correlation and causation do not always align. In the correlation analysis, easy-to-learn instances such as IP Address leak more often, while hard-to-learn instances such as Key and Password leak less frequently. The causal analysis shows that ease of learning has a clear causal effect on leakage for the Username, the strongest and most consistent effect we observe, while the high leakage of IP Address is not matched by a comparable causal effect. Ambiguous instances display more complex effects, reducing leakage in some settings while increasing it in others. This study provides the first causal evidence, established on Java code, that leakage risks differ by PII type, offering actionable insights for designing type-aware and learnability-aware defense mechanisms in LLM4Code.",
+          "url": "https://doi.org/10.1145/3864446",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1145/3864446",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 5,
+          "score": 1.792,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: A Causal Perspective on the Role of Training Dynamics for Interpreting Privacy Risks in Code Models",
+            "method": "Large Language Models for Code (LLM4Code) have significantly enhanced developer productivity in real-world software engineering. However, their reliance on open-source repositories (e.g., GitHub) introduces severe privacy risks, as these re",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Causal Inference with Differences-in-Differences: Credible Answers to Hard Questions",
+          "authors": [
+            "Clément de Chaisemartin",
+            "Xavier D’Haultfœuille"
+          ],
+          "author_details": [
+            {
+              "name": "Clément de Chaisemartin",
+              "affiliations": []
+            },
+            {
+              "name": "Xavier D’Haultfœuille",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "causal inference",
+            "difference-in-differences",
+            "causal effects",
+            "policy evaluation",
+            "econometrics"
+          ],
+          "journal": "Princeton University Press eBooks",
+          "published": "2026-12-08",
+          "abstract": "",
+          "url": "https://doi.org/10.1515/9780691264196",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1515/9780691264196",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 1,
+          "score": 1.693,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Causal Inference with Differences-in-Differences: Credible Answers to Hard Questions",
+            "method": "The source did not provide an abstract.",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Causal Inference with AI Agents: Empirical Analysis in Python with StatsPAI",
+          "authors": [
+            "Biaoyue Wang",
+            "Scott Douglas Rozelle"
+          ],
+          "author_details": [
+            {
+              "name": "Biaoyue Wang",
+              "affiliations": [
+                "Stanford University"
+              ]
+            },
+            {
+              "name": "Scott Douglas Rozelle",
+              "affiliations": [
+                "Stanford University"
+              ]
+            }
+          ],
+          "keywords": [
+            "causal inference",
+            "AI agents",
+            "randomized experiments",
+            "natural experiment",
+            "Claude Code",
+            "codices",
+            "coding agents",
+            "Python",
+            "Stata"
+          ],
+          "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+          "published": "2026-12-13",
+          "abstract": "An open textbook on causal inference in Python with StatsPAI, with Stata alongside, from randomized experiments to natural experiments, for readers who do empirical work with coding agents such as Claude Code and Codex. It has 34 chapters and six appendices, in English and in Chinese, with executed code, exercises with solutions, and a Jupyter notebook for every chapter. This archive holds the Quarto sources, the stored results of every code cell, the notebooks, and the reports, forms and scores of the 120 agent sessions evaluated in Chapter 34 (folder evaluation/). The readable book is at brycewang-stanford.github.io/statspai-book; quarto render rebuilds it from this archive without running the code again. Results were produced with StatsPAI 1.49.0. The correctness checks of this edition were made by AI agents. It has not yet been reviewed by outside readers. Text and figures are licensed under CC BY 4.0, code under the MIT License (file LICENSE-CODE). The logos on the cover belong to their owners and are covered by neither license; the libraries in theme/vendor/ carry their own licenses.",
+          "url": "https://doi.org/10.5281/zenodo.25148345",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.5281/zenodo.25148345",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Causal Inference with AI Agents: Empirical Analysis in Python with StatsPAI",
+            "method": "An open textbook on causal inference in Python with StatsPAI, with Stata alongside, from randomized experiments to natural experiments, for readers who do empirical work with coding agents such as Claude Code and Codex. It has 34 chapters a",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "drcmd: Doubly-Robust Causal Inference with Missing Data",
+          "authors": [
+            "Keith Barnatchez",
+            "Griffin DesRoches"
+          ],
+          "author_details": [
+            {
+              "name": "Keith Barnatchez",
+              "affiliations": []
+            },
+            {
+              "name": "Griffin DesRoches",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "doubly robust estimation",
+            "causal inference",
+            "missing data",
+            "R package",
+            "treatment effect estimation"
+          ],
+          "journal": null,
+          "published": "2026-12-12",
+          "abstract": "Doubly-robust estimation of counterfactual means and average treatment effects for binary point treatments when outcomes, treatments, or covariates are incompletely observed, with risk ratios and odds ratios available for binary outcomes. Identification relies on consistency, conditional treatment exchangeability, treatment positivity, and independence of the complete-case indicator and partially observed variables conditional on fully observed variables, with positive complete-case probabilities. Missing-data methods follow the semiparametric framework described by Tsiatis (2006) <doi:10.1007/0-387-37345-4>. Nuisance functions are estimated using 'SuperLearner' with user-specified libraries and optional cross-fitting. Known complete-case probabilities can be supplied for two-phase sampling designs, and fully observed auxiliary variables can be included in the missingness and augmentation regressions.",
+          "url": "https://doi.org/10.32614/cran.package.drcmd",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.32614/cran.package.drcmd",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: drcmd: Doubly-Robust Causal Inference with Missing Data",
+            "method": "Doubly-robust estimation of counterfactual means and average treatment effects for binary point treatments when outcomes, treatments, or covariates are incompletely observed, with risk ratios and odds ratios available for binary outcomes. I",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "TANI: Tabular Foundation Model Adaptation for Causal Inference under Network Interference",
+          "authors": [
+            "Lei Shi",
+            "Pengfei Tian",
+            "David Arbour",
+            "Tung Mai",
+            "Anup Rao"
+          ],
+          "author_details": [
+            {
+              "name": "Lei Shi",
+              "affiliations": []
+            },
+            {
+              "name": "Pengfei Tian",
+              "affiliations": []
+            },
+            {
+              "name": "David Arbour",
+              "affiliations": []
+            },
+            {
+              "name": "Tung Mai",
+              "affiliations": []
+            },
+            {
+              "name": "Anup Rao",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "stat.ME"
+          ],
+          "journal": null,
+          "published": "2026-12-11",
+          "abstract": "Tabular foundation models (TabFMs) are powerful in-context predictors and have shown strong performance on causal inference tasks. Under network interference, however, outcomes can depend on both a node's treatment and its neighbors' treatments. Estimating direct- and peer-treatment effects also requires accounting for graph-dependent confounding. Tabular foundation models may not directly capture these dependencies. We study how to use a frozen tabular foundation model as an outcome learner for heterogeneous treatment effect estimation under network interference. We first establish the causal estimands and identification conditions under network interference, which include both direct- and peer-treatment effects and the necessary adjustments for graph-dependent confounding. Then, for estimation, we train a graph encoding adapter that learns to represent the graph structure and neighbor covariates and treatments into features that can be used by the frozen TabFM outcome decoder. The training process is optimized through the frozen TabFM outcome decoder against the target population. At inference time, the adapter encodes graph structure into the input treatments and features, and then feeds them into the frozen TabFM to predict counterfactual outcomes. The whole framework is agnostic to how the graph is structured and how outcomes depend on the treatments and covariates. We evaluate the methods on semi-synthetic network-confounding and interference benchmarks as well as a real-world study, which show stronger performance than many classical estimators.",
+          "url": "https://arxiv.org/abs/2612.18119v1",
+          "arxiv_id": "2612.18119v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: TANI: Tabular Foundation Model Adaptation for Causal Inference under Network Interference",
+            "method": "Tabular foundation models (TabFMs) are powerful in-context predictors and have shown strong performance on causal inference tasks. Under network interference, however, outcomes can depend on both a node's treatment and its neighbors' treatm",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Deep Learning and Causal Inference in Preclinical Drug Discovery: From Prediction to Causal Evidence",
+          "authors": [
+            "Siddhesh Kulkarni",
+            "Carter Allen",
+            "Miles Xi",
+            "Leon Shi",
+            "Yushi Liu"
+          ],
+          "author_details": [
+            {
+              "name": "Siddhesh Kulkarni",
+              "affiliations": []
+            },
+            {
+              "name": "Carter Allen",
+              "affiliations": []
+            },
+            {
+              "name": "Miles Xi",
+              "affiliations": []
+            },
+            {
+              "name": "Leon Shi",
+              "affiliations": []
+            },
+            {
+              "name": "Yushi Liu",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "stat.ME",
+            "cs.AI",
+            "cs.LG",
+            "math.ST",
+            "stat.ML"
+          ],
+          "journal": null,
+          "published": "2026-12-11",
+          "abstract": "Introduction: Deep learning is increasingly used in preclinical research, yet predicting a phenotype, forecasting a perturbation response, estimating an intervention effect, and identifying a biological mechanism are distinct scientific tasks. Areas covered: This critical narrative review introduces causal inference concepts and examines deep learning, causal representations, single-cell perturbation experiments, dose-response modeling, and biological knowledge graphs. An illustrative purposive assessment of eight studies and methodological benchmarks informs an estimand-first framework linking scientific questions, experimental design, identification assumptions, model comparisons, and validation. The evidence sample is not a systematic literature search or a validated scoring instrument. Expert opinion: Deep learning can support nonlinear modeling and prediction across biological contexts, but predictive performance does not establish causal identification. Model choice should depend on the intended experimental decision, credible alternatives, and evidence appropriate to the claim. Independent biological validation, uncertainty assessment, and prospective comparisons of model-guided interventions are priorities for translating predictive advances into reliable preclinical decisions.",
+          "url": "https://arxiv.org/abs/2612.17861v1",
+          "arxiv_id": "2612.17861v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Deep Learning and Causal Inference in Preclinical Drug Discovery: From Prediction to Causal Evidence",
+            "method": "Introduction: Deep learning is increasingly used in preclinical research, yet predicting a phenotype, forecasting a perturbation response, estimating an intervention effect, and identifying a biological mechanism are distinct scientific tas",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Deep Learning and Causal Inference in Preclinical Drug Discovery: From Prediction to Causal Evidence",
+          "authors": [
+            "Siddhesh Kulkarni",
+            "Carter Allen",
+            "Miles Xi",
+            "Leon Shi",
+            "Yushi Liu"
+          ],
+          "author_details": [
+            {
+              "name": "Siddhesh Kulkarni",
+              "affiliations": [
+                "Bristol-Myers Squibb (United States)"
+              ]
+            },
+            {
+              "name": "Carter Allen",
+              "affiliations": [
+                "Eli Lilly (United States)"
+              ]
+            },
+            {
+              "name": "Miles Xi",
+              "affiliations": [
+                "Eli Lilly (United States)"
+              ]
+            },
+            {
+              "name": "Leon Shi",
+              "affiliations": [
+                "Pfizer (United States)"
+              ]
+            },
+            {
+              "name": "Yushi Liu",
+              "affiliations": [
+                "Eli Lilly (United States)"
+              ]
+            }
+          ],
+          "keywords": [
+            "deep learning",
+            "causal inference",
+            "preclinical drug discovery",
+            "dose-response modeling",
+            "biological knowledge graphs",
+            "causal identification",
+            "intervention effect estimation",
+            "model validation",
+            "uncertainty analysis"
+          ],
+          "journal": "arXiv",
+          "published": "2026-12-11",
+          "abstract": "Introduction: Deep learning is increasingly used in preclinical research, yet predicting a phenotype, forecasting a perturbation response, estimating an intervention effect, and identifying a biological mechanism are distinct scientific tasks. Areas covered: This critical narrative review introduces causal inference concepts and examines deep learning, causal representations, single-cell perturbation experiments, dose-response modeling, and biological knowledge graphs. An illustrative purposive assessment of eight studies and methodological benchmarks informs an estimand-first framework linking scientific questions, experimental design, identification assumptions, model comparisons, and validation. The evidence sample is not a systematic literature search or a validated scoring instrument. Expert opinion: Deep learning can support nonlinear modeling and prediction across biological contexts, but predictive performance does not establish causal identification. Model choice should depend on the intended experimental decision, credible alternatives, and evidence appropriate to the claim. Independent biological validation, uncertainty assessment, and prospective comparisons of model-guided interventions are priorities for translating predictive advances into reliable preclinical decisions.",
+          "url": "https://arxiv.org/abs/2612.17861",
+          "arxiv_id": null,
+          "doi": null,
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Deep Learning and Causal Inference in Preclinical Drug Discovery: From Prediction to Causal Evidence",
+            "method": "Introduction: Deep learning is increasingly used in preclinical research, yet predicting a phenotype, forecasting a perturbation response, estimating an intervention effect, and identifying a biological mechanism are distinct scientific tas",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "TANI: Tabular Foundation Model Adaptation for Causal Inference under Network Interference",
+          "authors": [
+            "Lei Shi",
+            "Pengfei Tian",
+            "David T. Arbour",
+            "Tung Mai",
+            "Anup Rao"
+          ],
+          "author_details": [
+            {
+              "name": "Lei Shi",
+              "affiliations": [
+                "Adobe Systems (United States)"
+              ]
+            },
+            {
+              "name": "Pengfei Tian",
+              "affiliations": [
+                "Tsinghua University"
+              ]
+            },
+            {
+              "name": "David T. Arbour",
+              "affiliations": [
+                "Adobe Systems (United States)"
+              ]
+            },
+            {
+              "name": "Tung Mai",
+              "affiliations": []
+            },
+            {
+              "name": "Anup Rao",
+              "affiliations": [
+                "Adobe Systems (United States)"
+              ]
+            }
+          ],
+          "keywords": [
+            "tabular foundation models",
+            "network interference",
+            "causal inference",
+            "treatment effect heterogeneity"
+          ],
+          "journal": "arXiv",
+          "published": "2026-12-11",
+          "abstract": "Tabular foundation models (TabFMs) are powerful in-context predictors and have shown strong performance on causal inference tasks. Under network interference, however, outcomes can depend on both a node's treatment and its neighbors' treatments. Estimating direct- and peer-treatment effects also requires accounting for graph-dependent confounding. Tabular foundation models may not directly capture these dependencies. We study how to use a frozen tabular foundation model as an outcome learner for heterogeneous treatment effect estimation under network interference. We first establish the causal estimands and identification conditions under network interference, which include both direct- and peer-treatment effects and the necessary adjustments for graph-dependent confounding. Then, for estimation, we train a graph encoding adapter that learns to represent the graph structure and neighbor covariates and treatments into features that can be used by the frozen TabFM outcome decoder. The training process is optimized through the frozen TabFM outcome decoder against the target population. At inference time, the adapter encodes graph structure into the input treatments and features, and then feeds them into the frozen TabFM to predict counterfactual outcomes. The whole framework is agnostic to how the graph is structured and how outcomes depend on the treatments and covariates. We evaluate the methods on semi-synthetic network-confounding and interference benchmarks as well as a real-world study, which show stronger performance than many classical estimators.",
+          "url": "https://arxiv.org/abs/2612.18119",
+          "arxiv_id": null,
+          "doi": null,
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: TANI: Tabular Foundation Model Adaptation for Causal Inference under Network Interference",
+            "method": "Tabular foundation models (TabFMs) are powerful in-context predictors and have shown strong performance on causal inference tasks. Under network interference, however, outcomes can depend on both a node's treatment and its neighbors' treatm",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ope",
+      "name": "Off-Policy Evaluation",
+      "papers": [
+        {
+          "title": "The Interval Is the Decision: Coverage Auditing and Abstention Gates for Off-Policy Evaluation — reproducibility pack",
+          "authors": [
+            "Mahdi Pourabdollah Meynagh"
+          ],
+          "author_details": [
+            {
+              "name": "Mahdi Pourabdollah Meynagh",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "off-policy evaluation",
+            "confidence intervals",
+            "reproducibility"
+          ],
+          "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+          "published": "2026-12-13",
+          "abstract": "Reproducibility pack for the paper 'The Interval Is the Decision: Coverage Auditing and Abstention Gates for Off-Policy Evaluation'. Contains code, results, numerical audit (189/189) and rerun scripts for a coverage audit of off-policy evaluation confidence intervals across exact tabular MDPs, Minari MuJoCo logged trajectories (simulator-generated, labelled as such) and the Open Bandit Dataset (real A/B logs), including abstention-gate evaluation. Third-party datasets are fetched from their public sources under their own licences and are not redistributed beyond derived results.",
+          "url": "https://doi.org/10.5281/zenodo.25138703",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.5281/zenodo.25138703",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: The Interval Is the Decision: Coverage Auditing and Abstention Gates for Off-Policy Evaluation — reproducibility pack",
+            "method": "Reproducibility pack for the paper 'The Interval Is the Decision: Coverage Auditing and Abstention Gates for Off-Policy Evaluation'. Contains code, results, numerical audit (189/189) and rerun scripts for a coverage audit of off-policy eval",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "How Much Logger Memory Can Off-Policy Evaluation Tolerate? A Sharp Threshold in Partially Observable Environments",
+          "authors": [
+            "Anonymous"
+          ],
+          "author_details": [
+            {
+              "name": "Anonymous",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "off-policy evaluation",
+            "partially observable environments",
+            "sharp threshold",
+            "sample complexity"
+          ],
+          "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+          "published": "2026-12-12",
+          "abstract": "Preliminary preprint. This research draft is released for discussion. AI tools assisted in its preparation. The mathematical results and priority claims remain subject to review. In covered and observable partially observed models, L steps of logger memory can raise the off-policy sample cost to exp(Θ(min{L, √H})) up to polynomial factors in horizon H. Two states suffice for the obstruction.",
+          "url": "https://doi.org/10.5281/zenodo.25131003",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.5281/zenodo.25131003",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: How Much Logger Memory Can Off-Policy Evaluation Tolerate? A Sharp Threshold in Partially Observable Environments",
+            "method": "Preliminary preprint. This research draft is released for discussion. AI tools assisted in its preparation. The mathematical results and priority claims remain subject to review. In covered and observable partially observed models, L steps ",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Development and external validation of a reinforcement learning model for intraoperative mechanical ventilation: a retrospective multicohort study",
+          "authors": [
+            "Yangyang Jiao",
+            "Hailiang Zhang",
+            "Jun Zheng",
+            "Leilei Bai",
+            "Hui Gao"
+          ],
+          "author_details": [
+            {
+              "name": "Yangyang Jiao",
+              "affiliations": [
+                "Yan'an University"
+              ]
+            },
+            {
+              "name": "Hailiang Zhang",
+              "affiliations": [
+                "Yanan University Affiliated Hospital"
+              ]
+            },
+            {
+              "name": "Jun Zheng",
+              "affiliations": [
+                "Yanan University Affiliated Hospital"
+              ]
+            },
+            {
+              "name": "Leilei Bai",
+              "affiliations": [
+                "Yanan University Affiliated Hospital"
+              ]
+            },
+            {
+              "name": "Hui Gao",
+              "affiliations": [
+                "Yanan University Affiliated Hospital"
+              ]
+            }
+          ],
+          "keywords": [
+            "intraoperative mechanical ventilation",
+            "reinforcement learning",
+            "Q-learning",
+            "general anesthesia",
+            "offline reinforcement learning",
+            "off-policy evaluation",
+            "SHAP",
+            "external validation"
+          ],
+          "journal": "Research Square",
+          "published": "2026-12-11",
+          "abstract": "Background During mechanical ventilation under general anesthesia, patients’ physiological states change continuously, and inappropriate ventilation parameter settings adversely affect clinical outcomes. Intraoperative mechanical ventilation therefore requires dynamic adjustment to evolving patient physiology. However, the dynamic optimization of mechanical ventilation during general anesthesia remains underexplored. This study aimed to develop and validate a reinforcement learning (RL)-based artificial intelligence ventilation model (AIV) for sequential ventilation decisions and to evaluate its performance and clinical value. Methods We trained the AIV on the Medical Informatics Operating Room Vitals and Events Repository (MOVER)–EPIC subset using the conservative Q-learning algorithm and evaluated it on a held-out internal test set and two independent external test sets from the INformative Surgical Patient dataset for Innovative Research Environment (INSPIRE)–VitalDB linked dataset and the Yan’an Database, respectively. The values of the AIV and clinician policies were estimated using fitted Q evaluation (FQE), an off-policy evaluation (OPE) method. Using historical data, we performed action audits and SHapley additive explanations (SHAP) analyses to characterize and explain the actions of the AIV and clinician policies. Results The study included 20,215 eligible patients. In the internal, INSPIRE–VitalDB, and Yan’an test sets, FQE showed higher policy values for the AIV than for the clinician policy, with mean differences of 0.676 (95% CI 0.615–0.738), 2.057 (1.979–2.132), and 0.315 (0.236–0.390), respectively. Action audits showed that the AIV learned context-specific ventilation strategies across subgroups and tended to recommend ventilator-setting changes more frequently than clinicians. SHAP analyses indicated that the AIV and clinicians relied on different feature patterns for ventilation-management decisions. Conclusions The AIV demonstrates the feasibility of using offline RL to derive an individualized multiparameter intraoperative mechanical ventilation policy and achieves higher policy values than routine clinician practice under OPE. By generating patient-specific mechanical ventilation parameter recommendations, the study provides a multicohort framework for developing and validating intraoperative mechanical ventilation policies and lays the groundwork for further clinical translation of AIV.",
+          "url": "https://doi.org/10.21203/rs.3.rs-11701099/v1",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.21203/rs.3.rs-11701099/v1",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 0.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Development and external validation of a reinforcement learning model for intraoperative mechanical ventilation: a retrospective multicohort study",
+            "method": "Background During mechanical ventilation under general anesthesia, patients’ physiological states change continuously, and inappropriate ventilation parameter settings adversely affect clinical outcomes. Intraoperative mechanical ventilatio",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "reinforcement-learning",
+      "name": "Reinforcement Learning",
+      "papers": [
+        {
+          "title": "Reinforcement Learning to Disentangle Multiqubit Quantum States from Partial Observations",
+          "authors": [
+            "Pavel Tashev",
+            "Stefan Petrov",
+            "Matthew T. Diaz",
+            "Friederike Metz",
+            "Alaina M. Green",
+            "Norbert M. Linke",
+            "Marin Bukov"
+          ],
+          "author_details": [
+            {
+              "name": "Pavel Tashev",
+              "affiliations": [
+                "Sofia University \"St. Kliment Ohridski\""
+              ]
+            },
+            {
+              "name": "Stefan Petrov",
+              "affiliations": [
+                "Sofia University \"St. Kliment Ohridski\""
+              ]
+            },
+            {
+              "name": "Matthew T. Diaz",
+              "affiliations": [
+                "University of Maryland, College Park"
+              ]
+            },
+            {
+              "name": "Friederike Metz",
+              "affiliations": [
+                "Okinawa Institute of Science and Technology Graduate University",
+                "École Polytechnique Fédérale de Lausanne"
+              ]
+            },
+            {
+              "name": "Alaina M. Green",
+              "affiliations": [
+                "University of Maryland, College Park"
+              ]
+            },
+            {
+              "name": "Norbert M. Linke",
+              "affiliations": [
+                "Duke University",
+                "University of Maryland, College Park"
+              ]
+            },
+            {
+              "name": "Marin Bukov",
+              "affiliations": [
+                "Max Planck Institute for the Physics of Complex Systems"
+              ]
+            }
+          ],
+          "keywords": [
+            "multiqubit entanglement",
+            "reduced density matrix",
+            "quantum control",
+            "actor-critic reinforcement learning",
+            "Haar random states",
+            "NISQ devices",
+            "trapped-ion quantum computer",
+            "noise robustness"
+          ],
+          "journal": "Physical Review X",
+          "published": "2026-12-07",
+          "abstract": "Using partial knowledge of a quantum state to control multiqubit entanglement is a largely unexplored paradigm in the emerging field of quantum interactive dynamics with the potential to address outstanding challenges in quantum state preparation and compression, quantum control, and quantum complexity. We present a deep reinforcement learning approach using an actor-critic algorithm for constructing short disentangling circuits for states with up to 16 qubits. With access to only two-qubit reduced density matrices, our agent decides which pairs of qubits to apply two-qubit gates on; requiring only local information makes it directly applicable on modern noisy intermediate-scale quantum devices, as we demonstrate experimentally on a trapped-ion quantum computer. Utilizing a permutation-equivariant transformer architecture, the agent can autonomously identify qubit permutations within the state and adjusts the disentangling protocol accordingly. Once trained, it provides circuits from different initial states without further optimization. We demonstrate the agent’s ability to identify and exploit the entanglement structure of multiqubit states. We analyze the disentangling circuits constructed by the agent for four- and five-qubit Haar-random states and observe strong correlations between consecutive gates and among the qubits involved. Through extensive benchmarking, we show the efficacy of the reinforcement learning approach to find disentangling protocols with minimal gate resources. We explore the resilience of our trained agents to noise, highlighting their potential for real-world quantum computing applications.",
+          "url": "https://doi.org/10.1103/byp8-29dg",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1103/byp8-29dg",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 10,
+          "score": 3.398,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Reinforcement Learning to Disentangle Multiqubit Quantum States from Partial Observations",
+            "method": "Using partial knowledge of a quantum state to control multiqubit entanglement is a largely unexplored paradigm in the emerging field of quantum interactive dynamics with the potential to address outstanding challenges in quantum state prepa",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "On a reinforcement learning methodology for epidemic control, with application to COVID-19",
+          "authors": [
+            "Giacomo Iannucci",
+            "Petros Barmpounakis",
+            "Alexandros Beskos",
+            "Nikolaos Demiris"
+          ],
+          "author_details": [
+            {
+              "name": "Giacomo Iannucci",
+              "affiliations": [
+                "University College London"
+              ]
+            },
+            {
+              "name": "Petros Barmpounakis",
+              "affiliations": [
+                "University of Cambridge"
+              ]
+            },
+            {
+              "name": "Alexandros Beskos",
+              "affiliations": [
+                "University College London"
+              ]
+            },
+            {
+              "name": "Nikolaos Demiris",
+              "affiliations": [
+                "Athens University of Economics and Business"
+              ]
+            }
+          ],
+          "keywords": [
+            "epidemic control",
+            "COVID-19 pandemic",
+            "reinforcement learning",
+            "decision support",
+            "socioeconomic costs",
+            "cost estimation",
+            "Q-learning",
+            "epidemic modeling"
+          ],
+          "journal": "Statistics and Computing",
+          "published": "2026-12-08",
+          "abstract": "This paper presents a real-time, data-driven decision-support framework for epidemic control. We combine a suitably tailored epidemic model with sequential Bayesian inference and reinforcement-learning (RL) controllers that adaptively choose intervention levels to balance disease burden, such as Intensive Care Unit (ICU) load, against socio-economic costs. We develop a context-specific cost estimation method via empirical experiments and expert feedback. Two RL policies are implemented: an ICU-threshold rule carried out via Monte Carlo grid search and a policy involving a posterior-averaged Q -learning agent. We validate the framework by fitting the epidemic model on publicly available ICU real data from the COVID-19 pandemic in England and then generating roll-out scenarios under each RL controller allowing to contrast the effectiveness of the RL approaches against the actual government strategy. Over a 300-day COVID-19 period and across varying cost parameters, both controllers substantially reduce ICU burden compared to historical interventions, demonstrating the power of integrating Bayesian sequential learning with RL for optimisation of epidemic control policies.",
+          "url": "https://doi.org/10.1007/s11222-026-10983-w",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.1007/s11222-026-10983-w",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 4,
+          "score": 2.609,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: On a reinforcement learning methodology for epidemic control, with application to COVID-19",
+            "method": "This paper presents a real-time, data-driven decision-support framework for epidemic control. We combine a suitably tailored epidemic model with sequential Bayesian inference and reinforcement-learning (RL) controllers that adaptively choos",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Optimizing Resource Allocation in Cloud Computing Environments using Reinforcement Learning",
+          "authors": [
+            "MSR Prasad"
+          ],
+          "author_details": [
+            {
+              "name": "MSR Prasad",
+              "affiliations": [
+                "Koneru Lakshmaiah Education Foundation"
+              ]
+            }
+          ],
+          "keywords": [
+            "cloud resource allocation",
+            "deep reinforcement learning",
+            "soft actor-critic",
+            "multi-objective reward function",
+            "SLA compliance",
+            "energy efficiency",
+            "auto-scaling",
+            "virtual machine migration",
+            "Markov decision process"
+          ],
+          "journal": "International Journal of Technology Management and Humanities",
+          "published": "2026-12-25",
+          "abstract": "Cloud computing resource allocation remains a critical challenge, with organizations wasting an estimated $109 billion annually on idle or over-provisioned resources. Traditional allocation strategies—static provisioning, threshold-based autoscaling, and time-series forecasting—fail to capture the complex, non-stationary dynamics of modern cloud workloads characterized by bursty arrivals, heterogeneous resource demands, and multi-tenant interference effects. This paper presents CloudRL, a deep reinforcement learning framework for intelligent cloud resource allocation that jointly optimizes resource utilization, Service Level Agreement (SLA) compliance, infrastructure cost, and energy efficiency. CloudRL formulates resource allocation as a continuous-action Markov Decision Process (MDP) and employs a Soft Actor-Critic (SAC) agent with a multi-objective reward function that balances competing optimization goals through adaptive weighting. The system observes a high-dimensional state space comprising real-time CPU, memory, GPU, storage I/O, and network utilization metrics alongside workload arrival patterns and SLA parameters, and outputs fine-grained scaling, migration, and configuration actions. We evaluate CloudRL on a production-scale testbed comprising 500 virtual machines processing six diverse workload traces (web serving, batch analytics, machine learning training, video transcoding, database, and microservices) over 30 days. Results demonstrate that CloudRL achieves 88% average resource utilization (compared to 42% for static allocation and 65% for predictive methods), reduces SLA violations by 91.7% (from 12% to 0.98%), decreases infrastructure costs by 37.5%, and lowers energy consumption by 59% compared to static provisioning. CloudRL converges within 3,000 training episodes and adapts to workload distribution shifts within 200 episodes without manual retuning.",
+          "url": "https://doi.org/10.21590/ijtmh.11.04.26",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.21590/ijtmh.11.04.26",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 1,
+          "score": 1.693,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Optimizing Resource Allocation in Cloud Computing Environments using Reinforcement Learning",
+            "method": "Cloud computing resource allocation remains a critical challenge, with organizations wasting an estimated $109 billion annually on idle or over-provisioned resources. Traditional allocation strategies—static provisioning, threshold-based au",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Dynamic Network Congestion Control: A Reinforcement Learning-based Perspective Review",
+          "authors": [
+            "Ehsan Abedini",
+            "Mohsen Nickray",
+            "Amir Jalaly Bidgoly"
+          ],
+          "author_details": [
+            {
+              "name": "Ehsan Abedini",
+              "affiliations": [
+                "University of Qom"
+              ]
+            },
+            {
+              "name": "Mohsen Nickray",
+              "affiliations": [
+                "University of Qom"
+              ]
+            },
+            {
+              "name": "Amir Jalaly Bidgoly",
+              "affiliations": [
+                "University of Qom"
+              ]
+            }
+          ],
+          "keywords": [
+            "congestion control",
+            "reinforcement learning",
+            "dynamic networks",
+            "transport layer",
+            "TCP",
+            "Q-learning",
+            "deep reinforcement learning",
+            "partially observable Markov decision processes",
+            "network simulation platform",
+            "throughput",
+            "fairness",
+            "delay"
+          ],
+          "journal": "International Journal of Engineering",
+          "published": "2027-01-01",
+          "abstract": "Congestion control is a fundamental challenge in modern computer networks, particularly in the transport layer of the TCP/IP protocol stack. While traditional algorithms such as TCP Reno and CUBIC have provided foundational approaches, their adaptability to dynamic and complex network environments remains limited. Reinforcement learning (RL) offers a promising solution due to its adaptive, data-driven nature and ability to optimize performance through interaction with the environment. This study presents a comprehensive survey of RL-based congestion control algorithms, categorizing and comparing existing research across four key dimensions: 1. the RL algorithms used (e.g., Q-learning, Deep RL, POMDP); 2. the parameters defined as state, action, and reward; 3. the simulation platforms employed (e.g., NS-3, Pantheon, Mininet); and 4. performance outcomes. The analysis highlights dominant trends in algorithm selection, parameter usage, and implementation environments. Our findings confirm that RL-based approaches often outperform traditional methods in terms of throughput, delay, fairness, and adaptability. Finally, we outline the current research gaps and propose directions for future work in this evolving field.",
+          "url": "https://doi.org/10.5829/ije.2027.40.03c.17",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.5829/ije.2027.40.03c.17",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Dynamic Network Congestion Control: A Reinforcement Learning-based Perspective Review",
+            "method": "Congestion control is a fundamental challenge in modern computer networks, particularly in the transport layer of the TCP/IP protocol stack. While traditional algorithms such as TCP Reno and CUBIC have provided foundational approaches, thei",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Congestion-Aware Adaptive Algorithm Switching Based on Multi-Agent Reinforcement Learning in Autonomous Vehicle Networks",
+          "authors": [
+            "Muhammad Kashif Ghumman",
+            "Irfan Ul Haq",
+            "Navid Ali Khan",
+            "Noor Zaman Jhanjhi"
+          ],
+          "author_details": [
+            {
+              "name": "Muhammad Kashif Ghumman",
+              "affiliations": [
+                "Pakistan Institute of Engineering and Applied Sciences"
+              ]
+            },
+            {
+              "name": "Irfan Ul Haq",
+              "affiliations": [
+                "Pakistan Institute of Engineering and Applied Sciences"
+              ]
+            },
+            {
+              "name": "Navid Ali Khan",
+              "affiliations": [
+                "Taylor's University"
+              ]
+            },
+            {
+              "name": "Noor Zaman Jhanjhi",
+              "affiliations": [
+                "Sunway University"
+              ]
+            }
+          ],
+          "keywords": [
+            "traffic signal control",
+            "multi-agent reinforcement learning",
+            "policy switching",
+            "hybrid controller",
+            "QMIX",
+            "coma",
+            "double deep Q-network",
+            "actor-critic",
+            "SUMO simulation"
+          ],
+          "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
+          "published": "2027-01-01",
+          "abstract": "Traffic signal control based on multi-agent reinforcement learning (MARL) typically relies on a single learning algorithm throughout a network, although distinct algorithms may exhibit varying strengths under different congestion conditions. To address this limitation, this paper proposes a Congestion-Aware Hybrid Controller (CAHC) that dynamically selects, at each intersection, among three structurally distinct candidate policies based on a smoothed local congestion score, namely an independent value-based policy (DDQN-inspired), a value-mixing policy (QMIX-inspired), and an actor–critic policy (COMA-inspired). Unlike approaches that switch reward objectives or blend learning losses, CAHC switches among distinct learning policies while jointly training all three using a shared experience replay buffer, avoiding the need for separate replay buffers per policy. The framework is evaluated on a real-world Dublin road network in SUMO against standalone MARL policies and conventional fixed-time and actuated controllers. Based on mean performance over the 200-episode training horizon, CAHC achieves 7.73% higher cumulative reward than the standalone COMA-inspired policy, which is the best-performing single algorithm. The results demonstrate the potential of congestion-aware policy switching for improving traffic signal control under heterogeneous traffic conditions.",
+          "url": "https://doi.org/10.32604/cmc.2026.087078",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.32604/cmc.2026.087078",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Congestion-Aware Adaptive Algorithm Switching Based on Multi-Agent Reinforcement Learning in Autonomous Vehicle Networks",
+            "method": "Traffic signal control based on multi-agent reinforcement learning (MARL) typically relies on a single learning algorithm throughout a network, although distinct algorithms may exhibit varying strengths under different congestion conditions",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Deep Reinforcement Learning for Intraday Cryptocurrency Scalping: A PPO-Based Pipeline on Binance Market Data",
+          "authors": [
+            "Soham Raut",
+            "Suryanshu Zilpe",
+            "Shubham Rangari",
+            "Tarul Borkar",
+            "Tushar Manerao",
+            "Taniya Sarate",
+            "Binay Kumar"
+          ],
+          "author_details": [
+            {
+              "name": "Soham Raut",
+              "affiliations": [
+                "Raisoni Group of Institutions"
+              ]
+            },
+            {
+              "name": "Suryanshu Zilpe",
+              "affiliations": [
+                "Raisoni Group of Institutions"
+              ]
+            },
+            {
+              "name": "Shubham Rangari",
+              "affiliations": [
+                "Raisoni Group of Institutions"
+              ]
+            },
+            {
+              "name": "Tarul Borkar",
+              "affiliations": [
+                "Raisoni Group of Institutions"
+              ]
+            },
+            {
+              "name": "Tushar Manerao",
+              "affiliations": [
+                "Raisoni Group of Institutions"
+              ]
+            },
+            {
+              "name": "Taniya Sarate",
+              "affiliations": [
+                "Raisoni Group of Institutions"
+              ]
+            },
+            {
+              "name": "Binay Kumar",
+              "affiliations": [
+                "Raisoni Group of Institutions"
+              ]
+            }
+          ],
+          "keywords": [
+            "intraday trading",
+            "proximal policy optimization",
+            "deep reinforcement learning",
+            "Markov decision process",
+            "reward function design",
+            "technical indicators",
+            "Binance",
+            "paper trading",
+            "backtesting"
+          ],
+          "journal": "International Journal for Research in Applied Science and Engineering Technology",
+          "published": "2026-12-31",
+          "abstract": "Manual intraday trading of cryptocurrency pairs is fast, stressful, and hard to carry out consistently. This paper presents the design of an intraday crypto scalping pipeline that treats short-horizon trade decisions as a sequential decision problem and trains a Proximal Policy Optimization (PPO) agent to make them, instead of hand-coding a fixed rule-based strategy. The pipeline has five stages: collecting historical and streaming market data from Binance; engineering features from standard technical indicators (RSI, EMA, MACD, VWAP, and ATR); building a custom OpenAI Gym-compatible trading environment that captures market state, position, and transaction cost; training a PPO agent in that environment with the FinRL framework; and validating it through offline backtesting, then risk-free forward testing on the Binance Testnet before any live capital is considered. We formalize the environment as a Markov Decision Process, define the reward function explicitly, and explain the reasoning behind each design choice, in particular the decision to validate only on historical backtests and a papertrading testnet before any live run. At the time of writing, the pipeline components are implemented up to the stages described in Section V. Quantitative backtest and paper-trading results are still pending completion of the evaluation protocol in Section VII, and we say so plainly instead of filling in placeholder numbers.",
+          "url": "https://doi.org/10.22214/ijraset.2026.86138",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.22214/ijraset.2026.86138",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Deep Reinforcement Learning for Intraday Cryptocurrency Scalping: A PPO-Based Pipeline on Binance Market Data",
+            "method": "Manual intraday trading of cryptocurrency pairs is fast, stressful, and hard to carry out consistently. This paper presents the design of an intraday crypto scalping pipeline that treats short-horizon trade decisions as a sequential decisio",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning",
+          "authors": [
+            "Mahmoud Gamal",
+            "Mennat Allah Mohamed Ahmed",
+            "Eman Mohamed Ahmed Hamdallah",
+            "Nermeen Mahmoud Kashef"
+          ],
+          "author_details": [
+            {
+              "name": "Mahmoud Gamal",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            },
+            {
+              "name": "Mennat Allah Mohamed Ahmed",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            },
+            {
+              "name": "Eman Mohamed Ahmed Hamdallah",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            },
+            {
+              "name": "Nermeen Mahmoud Kashef",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            }
+          ],
+          "keywords": [
+            "dense WLANs",
+            "channel selection",
+            "IEEE 802.11",
+            "multi-agent reinforcement learning",
+            "graph neural networks",
+            "interference modeling",
+            "access point coordination",
+            "throughput fairness",
+            "collision reduction",
+            "centralized training decentralized execution",
+            "proximal policy optimization"
+          ],
+          "journal": "International journal of intelligent engineering and systems",
+          "published": "2026-12-31",
+          "abstract": "Wireless local area networks (WLANs) must be optimized for reliable and efficient communication in the presence of contention and interference from dense wireless deployments. We propose a novel cooperative graphbased multi-agent reinforcement learning framework for intelligent channel selection in IEEE 802.11 networks. The framework combines cooperative multi-agent reinforcement learning with graph neural networks (GNNs) to form a model that captures interference-aware interactions between access points (APs) for adaptive optimization in dynamic WLAN environments. The authors explicitly model all transmission parameters for each AP as independent agent systems that choose their transmissions based on local observations that use graph representations of interference.GNNs provide a model of dynamic interference between nearby APs, allowing implicit coordination through local observations of neighbours rather than through explicit messaging. Proximal Policy Optimization (PPO) is utilized as the learning rule to provide stable and scalable learning in multi-agent scenarios. The overall framework is implemented under a centralized training/decentralized execution (CTDE) paradigm, where global network information is available only during training, while each access point executes its policy independently using local observations during deployment. Our evaluation using a realistic WLAN emulator showed that our framework produced an increase in throughput stability and a decrease in interference and collision rates relative to the randompolicy and MAPPO-without-GNN baselines implemented in this study.A matched-setting comparison against QMIX, a representative value-decomposition MARL baseline, is also reported, showing comparable throughput with a consistent latency advantage for the proposed framework. Our empirical results demonstrate a 55.5% throughput improvement of the full GNN-MAPPO model over the MAPPO variant without graph-based processing under the same training and execution settings. This improvement is accompanied by a 33.0%increase in average latency, while fairness improves by 21.7% and the collision rate is reduced by 52.4%. These results demonstrate that cooperative, graph-based reinforcement learning provides an effective mechanism for optimizing WLANs operating under complex, interference-driven conditions, while highlighting an explicit throughput-latency trade-off.",
+          "url": "https://doi.org/10.22266/ijies2026.1231.63",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.22266/ijies2026.1231.63",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning",
+            "method": "Wireless local area networks (WLANs) must be optimized for reliable and efficient communication in the presence of contention and interference from dense wireless deployments. We propose a novel cooperative graphbased multi-agent reinforcem",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "A Hybrid Federated Reinforcement Learning and Game-theoretic Framework for Energy-aware Clustering and Fault Diagnosis in IoT-enabled Wireless Sensor Networks",
+          "authors": [
+            "Lateef Abd Zaid Qudr"
+          ],
+          "author_details": [
+            {
+              "name": "Lateef Abd Zaid Qudr",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "federated learning",
+            "reinforcement learning",
+            "game theory",
+            "wireless sensor networks",
+            "Internet of Things",
+            "energy-aware clustering",
+            "cluster head selection",
+            "fault diagnosis",
+            "fault detection",
+            "distributed clustering",
+            "privacy preservation",
+            "energy consumption"
+          ],
+          "journal": "International journal of intelligent engineering and systems",
+          "published": "2026-12-31",
+          "abstract": "Wireless Sensor Networks (WSNs) are essential for IoT applications, yet conventional clustering protocols suffer from suboptimal cluster-head selection, ignoring node cooperation, privacy, and fault diagnosis. This study proposes a hybrid framework integrating Federated Learning (FL), Reinforcement Learning (RL), and Game Theory (GT) for cluster-head selection and fault diagnosis. The results show that FL, RL and GT are suitable for an effective, scalable and communication-efficient clustering solution for IoT-enabled WSNs.The energy saving results show that the energy saving can reach 9.1% with it compared with the best baseline (FL-DQN-DP-LEACH), 19.0% in Half Node Death.A 97.2% accuracy in fault detection and a 94.8% accuracy in classification with an Area Under the Receiver Operating Characteristic Curve (AUC of the ROC curve) of 0.97. Ablation results show that the performance would be reduced by removing FL, RL and GT with an overall energy consumption of the network increased by 20.3%, 16.3%, and 11.3% respectively from the complete proposed architecture. Statistically significance differences in performance are reported through deployment-level p aired comparisons and exact p-values are reported according to the adjusted significance thresholds. The study ensures full reproducibility through public source code and seed documentation. The results show that the integration of FL, RL and GT is a good decentralized clustering solution for WSNs enabled by IoT devices in terms of being effective, scalable and raw-data-local.",
+          "url": "https://doi.org/10.22266/ijies2026.1231.74",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.22266/ijies2026.1231.74",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: A Hybrid Federated Reinforcement Learning and Game-theoretic Framework for Energy-aware Clustering and Fault Diagnosis in IoT-enabled Wireless Sensor Networks",
+            "method": "Wireless Sensor Networks (WSNs) are essential for IoT applications, yet conventional clustering protocols suffer from suboptimal cluster-head selection, ignoring node cooperation, privacy, and fault diagnosis. This study proposes a hybrid f",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "multi-agent-reinforcement-learning",
+      "name": "Multi-Agent Reinforcement Learning",
+      "papers": [
+        {
+          "title": "Congestion-Aware Adaptive Algorithm Switching Based on Multi-Agent Reinforcement Learning in Autonomous Vehicle Networks",
+          "authors": [
+            "Muhammad Kashif Ghumman",
+            "Irfan Ul Haq",
+            "Navid Ali Khan",
+            "Noor Zaman Jhanjhi"
+          ],
+          "author_details": [
+            {
+              "name": "Muhammad Kashif Ghumman",
+              "affiliations": [
+                "Pakistan Institute of Engineering and Applied Sciences"
+              ]
+            },
+            {
+              "name": "Irfan Ul Haq",
+              "affiliations": [
+                "Pakistan Institute of Engineering and Applied Sciences"
+              ]
+            },
+            {
+              "name": "Navid Ali Khan",
+              "affiliations": [
+                "Taylor's University"
+              ]
+            },
+            {
+              "name": "Noor Zaman Jhanjhi",
+              "affiliations": [
+                "Sunway University"
+              ]
+            }
+          ],
+          "keywords": [
+            "traffic signal control",
+            "multi-agent reinforcement learning",
+            "policy switching",
+            "hybrid controller",
+            "QMIX",
+            "coma",
+            "double deep Q-network",
+            "actor-critic",
+            "SUMO simulation"
+          ],
+          "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
+          "published": "2027-01-01",
+          "abstract": "Traffic signal control based on multi-agent reinforcement learning (MARL) typically relies on a single learning algorithm throughout a network, although distinct algorithms may exhibit varying strengths under different congestion conditions. To address this limitation, this paper proposes a Congestion-Aware Hybrid Controller (CAHC) that dynamically selects, at each intersection, among three structurally distinct candidate policies based on a smoothed local congestion score, namely an independent value-based policy (DDQN-inspired), a value-mixing policy (QMIX-inspired), and an actor–critic policy (COMA-inspired). Unlike approaches that switch reward objectives or blend learning losses, CAHC switches among distinct learning policies while jointly training all three using a shared experience replay buffer, avoiding the need for separate replay buffers per policy. The framework is evaluated on a real-world Dublin road network in SUMO against standalone MARL policies and conventional fixed-time and actuated controllers. Based on mean performance over the 200-episode training horizon, CAHC achieves 7.73% higher cumulative reward than the standalone COMA-inspired policy, which is the best-performing single algorithm. The results demonstrate the potential of congestion-aware policy switching for improving traffic signal control under heterogeneous traffic conditions.",
+          "url": "https://doi.org/10.32604/cmc.2026.087078",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.32604/cmc.2026.087078",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Congestion-Aware Adaptive Algorithm Switching Based on Multi-Agent Reinforcement Learning in Autonomous Vehicle Networks",
+            "method": "Traffic signal control based on multi-agent reinforcement learning (MARL) typically relies on a single learning algorithm throughout a network, although distinct algorithms may exhibit varying strengths under different congestion conditions",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning",
+          "authors": [
+            "Mahmoud Gamal",
+            "Mennat Allah Mohamed Ahmed",
+            "Eman Mohamed Ahmed Hamdallah",
+            "Nermeen Mahmoud Kashef"
+          ],
+          "author_details": [
+            {
+              "name": "Mahmoud Gamal",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            },
+            {
+              "name": "Mennat Allah Mohamed Ahmed",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            },
+            {
+              "name": "Eman Mohamed Ahmed Hamdallah",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            },
+            {
+              "name": "Nermeen Mahmoud Kashef",
+              "affiliations": [
+                "Alexandria University"
+              ]
+            }
+          ],
+          "keywords": [
+            "dense WLANs",
+            "channel selection",
+            "IEEE 802.11",
+            "multi-agent reinforcement learning",
+            "graph neural networks",
+            "interference modeling",
+            "access point coordination",
+            "throughput fairness",
+            "collision reduction",
+            "centralized training decentralized execution",
+            "proximal policy optimization"
+          ],
+          "journal": "International journal of intelligent engineering and systems",
+          "published": "2026-12-31",
+          "abstract": "Wireless local area networks (WLANs) must be optimized for reliable and efficient communication in the presence of contention and interference from dense wireless deployments. We propose a novel cooperative graphbased multi-agent reinforcement learning framework for intelligent channel selection in IEEE 802.11 networks. The framework combines cooperative multi-agent reinforcement learning with graph neural networks (GNNs) to form a model that captures interference-aware interactions between access points (APs) for adaptive optimization in dynamic WLAN environments. The authors explicitly model all transmission parameters for each AP as independent agent systems that choose their transmissions based on local observations that use graph representations of interference.GNNs provide a model of dynamic interference between nearby APs, allowing implicit coordination through local observations of neighbours rather than through explicit messaging. Proximal Policy Optimization (PPO) is utilized as the learning rule to provide stable and scalable learning in multi-agent scenarios. The overall framework is implemented under a centralized training/decentralized execution (CTDE) paradigm, where global network information is available only during training, while each access point executes its policy independently using local observations during deployment. Our evaluation using a realistic WLAN emulator showed that our framework produced an increase in throughput stability and a decrease in interference and collision rates relative to the randompolicy and MAPPO-without-GNN baselines implemented in this study.A matched-setting comparison against QMIX, a representative value-decomposition MARL baseline, is also reported, showing comparable throughput with a consistent latency advantage for the proposed framework. Our empirical results demonstrate a 55.5% throughput improvement of the full GNN-MAPPO model over the MAPPO variant without graph-based processing under the same training and execution settings. This improvement is accompanied by a 33.0%increase in average latency, while fairness improves by 21.7% and the collision rate is reduced by 52.4%. These results demonstrate that cooperative, graph-based reinforcement learning provides an effective mechanism for optimizing WLANs operating under complex, interference-driven conditions, while highlighting an explicit throughput-latency trade-off.",
+          "url": "https://doi.org/10.22266/ijies2026.1231.63",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.22266/ijies2026.1231.63",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Enhancing throughput and Fairness in Dense WLANs Using Graph Neural Network-driven Multi-agent Reinforcement Learning",
+            "method": "Wireless local area networks (WLANs) must be optimized for reliable and efficient communication in the presence of contention and interference from dense wireless deployments. We propose a novel cooperative graphbased multi-agent reinforcem",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Multi-Agent Reinforcement Learning for Optimal Event-Triggered Consensus",
+          "authors": [
+            "Mathieu Marchand",
+            "Vincent Andrieu",
+            "Sylvain Bertrand",
+            "Hélène Piet-Lahanier"
+          ],
+          "author_details": [
+            {
+              "name": "Mathieu Marchand",
+              "affiliations": [
+                "GIPSA-Lab"
+              ]
+            },
+            {
+              "name": "Vincent Andrieu",
+              "affiliations": [
+                "Centre National de la Recherche Scientifique",
+                "Laboratoire d'Automatique, de Génie des Procédés et de Génie Pharmaceutique"
+              ]
+            },
+            {
+              "name": "Sylvain Bertrand",
+              "affiliations": [
+                "Université Paris-Saclay",
+                "Office National d'Études et de Recherches Aérospatiales",
+                "Département Traitement de l’Information et Systèmes"
+              ]
+            },
+            {
+              "name": "Hélène Piet-Lahanier",
+              "affiliations": [
+                "Université Paris-Saclay",
+                "Office National d'Études et de Recherches Aérospatiales",
+                "Département Traitement de l’Information et Systèmes"
+              ]
+            }
+          ],
+          "keywords": [
+            "multi-agent reinforcement learning",
+            "event-triggered communication",
+            "consensus",
+            "multi-agent systems",
+            "communication constraints",
+            "Dec-POMDP",
+            "communication load",
+            "proximal policy optimization",
+            "bandwidth reduction",
+            "nonlinear systems"
+          ],
+          "journal": "HAL",
+          "published": "2026-12-15",
+          "abstract": "This paper addresses the consensus problem for Multi-Agent Systems (MAS) under communication constraints. While Event-Triggered Communication (ETC) strategies are widely used to reduce bandwidth consumption, traditional designs based on Lyapunov analysis often result in conservative triggering conditions that do not explicitly optimize the tradeoff between communication load and control performance. In this work, we formulate the design of the communication policy under a predesigned controller as an optimization problem within a Decentralized Partially Observable Markov Decision Process (Dec-POMDP) framework. We theoretically demonstrate the existence of an optimal triggering policy that guarantees asymptotic convergence to a neighborhood of the consensus manifold. To approximate this optimal solution, which is computationally intractable to derive exactly, we leverage Multi-Agent Reinforcement Learning (MARL) using the PPO algorithm. Numerical simulations performed on both linear and nonlinear system dynamics illustrate that the learned policies significantly reduce communication frequency compared to standard control-theoretic approaches while preserving system stability.",
+          "url": "https://hal.science/hal-05778717v1",
+          "arxiv_id": null,
+          "doi": null,
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Multi-Agent Reinforcement Learning for Optimal Event-Triggered Consensus",
+            "method": "This paper addresses the consensus problem for Multi-Agent Systems (MAS) under communication constraints. While Event-Triggered Communication (ETC) strategies are widely used to reduce bandwidth consumption, traditional designs based on Lya",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "A Multi-Agent Reinforcement Learning Framework for Vertiport Gate Assignment and Ground Movement Coordination",
+          "authors": [
+            "Eunji Kim",
+            "Hojong Baik"
+          ],
+          "author_details": [
+            {
+              "name": "Eunji Kim",
+              "affiliations": [
+                "Korea Aerospace University"
+              ]
+            },
+            {
+              "name": "Hojong Baik",
+              "affiliations": [
+                "Korea Aerospace University"
+              ]
+            }
+          ],
+          "keywords": [
+            "gate assignment",
+            "multi-agent reinforcement learning",
+            "action masking",
+            "conflict avoidance",
+            "curriculum learning",
+            "value decomposition networks",
+            "mixed-integer linear programming",
+            "taxi time",
+            "operational delays"
+          ],
+          "journal": "Aerospace",
+          "published": "2026-12-11",
+          "abstract": "Gate assignment and aircraft ground movement are interdependent decisions in vertiport operations, yet they are commonly addressed separately or through explicitly formulated optimization models. This study develops a multi-agent reinforcement learning framework that integrates these decisions within a single control process, in which gate assignments emerge from sequential aircraft movement decisions. The proposed framework employs parameter-sharing independent Q-learning (PS-IQL) with local aircraft observations, action masking, a rule-based conflict shield, and curriculum learning. The framework is evaluated using training and test schedules in a simulated vertiport with one final approach and takeoff area (FATO) and three gates. The results show that PS-IQL completes all scheduled operations without conflict-inducing action proposals and with a near-zero stationary rate. Comparative experiments are conducted with a mixed-integer linear programming (MILP) model and two value decomposition network (VDN) variants. The trained PS-IQL policy achieves taxi times and operational delays comparable to those of MILP while requiring shorter average solution times. Among the evaluated reinforcement learning methods, PS-IQL exhibits the lowest mean stationary rate on the test schedules. Ablation studies are also conducted to examine the effects of curriculum learning and the conflict shield, with the results indicating their contributions to operational performance and policy consistency across training runs. Finally, an additional experiment examines the applicability of the proposed learning approach to a larger vertiport layout. Overall, these results suggest that multi-agent reinforcement learning can serve as an alternative approach to integrated gate assignment and ground movement coordination in vertiport operations.",
+          "url": "https://doi.org/10.3390/aerospace13121167",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.3390/aerospace13121167",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: A Multi-Agent Reinforcement Learning Framework for Vertiport Gate Assignment and Ground Movement Coordination",
+            "method": "Gate assignment and aircraft ground movement are interdependent decisions in vertiport operations, yet they are commonly addressed separately or through explicitly formulated optimization models. This study develops a multi-agent reinforcem",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Cross-Shift Fatigue Carryover in Robotic Mobile Fulfillment Systems: A Multi-Agent Reinforcement Learning Approach to Robot Assignment",
+          "authors": [
+            "Yaxu Niu",
+            "Jinying Huang",
+            "Zhenfang Fan",
+            "Yuxuan Wang"
+          ],
+          "author_details": [
+            {
+              "name": "Yaxu Niu",
+              "affiliations": [
+                "North University of China"
+              ]
+            },
+            {
+              "name": "Jinying Huang",
+              "affiliations": [
+                "North University of China"
+              ]
+            },
+            {
+              "name": "Zhenfang Fan",
+              "affiliations": [
+                "North University of China"
+              ]
+            },
+            {
+              "name": "Yuxuan Wang",
+              "affiliations": [
+                "North University of China"
+              ]
+            }
+          ],
+          "keywords": [
+            "robotic mobile fulfillment systems",
+            "worker fatigue",
+            "multi-agent reinforcement learning",
+            "QMIX",
+            "warehouse automation"
+          ],
+          "journal": "Applied Sciences",
+          "published": "2026-12-11",
+          "abstract": "Assignment policies for human-aware order picking in robotic mobile fulfillment systems (RMFS) are optimized shift by shift, assuming fatigue resets overnight; in saturated weeks, unrecovered fatigue accumulates across shifts and erodes end-of-week capacity. We formulate weekly robot-to-station assignment as a multi-agent reinforcement learning problem with within-shift acute and cross-shift chronic fatigue components. A fatigue-aware policy, trained by heuristic-guided QMIX with chronic-fatigue observations and a shift-end settlement for the chronic debt, is evaluated against a matched short-horizon control and rule-based policies under common random numbers, at demand and carryover levels beyond training. Under the saturated main scenario, it completes slightly more weekly orders (12,729 versus 12,434, +2.4%) while reducing cumulative fatigue exposure by 25.1% and preserving 3.53 pods/min more Friday opening capacity; its daily output overtakes the control mid-week, and on Friday completes about 12.2% more orders than the control. The benefit is absent while spare capacity remains, and the throughput advantage appears only in the tested stronger-carryover saturated regime. These results argue for treating worker fatigue as a weekly rather than per-shift quantity, protecting worker capacity when demand saturates.",
+          "url": "https://doi.org/10.3390/app162412327",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.3390/app162412327",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Cross-Shift Fatigue Carryover in Robotic Mobile Fulfillment Systems: A Multi-Agent Reinforcement Learning Approach to Robot Assignment",
+            "method": "Assignment policies for human-aware order picking in robotic mobile fulfillment systems (RMFS) are optimized shift by shift, assuming fatigue resets overnight; in saturated weeks, unrecovered fatigue accumulates across shifts and erodes end",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Semi-Online Open-Dimension Three-Dimensional Packing Problem in Cross-Border Warehouses: A Hierarchical Multi-Agent Reinforcement Learning Approach",
+          "authors": [
+            "Xueqin Wang",
+            "Q. Liu",
+            "Zongsheng Su"
+          ],
+          "author_details": [
+            {
+              "name": "Xueqin Wang",
+              "affiliations": [
+                "Wuhan University of Technology",
+                "Eindhoven University of Technology"
+              ]
+            },
+            {
+              "name": "Q. Liu",
+              "affiliations": [
+                "Wuhan University of Technology"
+              ]
+            },
+            {
+              "name": "Zongsheng Su",
+              "affiliations": [
+                "Wuhan University of Technology"
+              ]
+            }
+          ],
+          "keywords": [
+            "three-dimensional packing",
+            "multi-agent reinforcement learning",
+            "hierarchical reinforcement learning",
+            "proximal policy optimization",
+            "item selection",
+            "placement heuristics",
+            "shipping costs",
+            "logistics cost reduction"
+          ],
+          "journal": "Mathematics",
+          "published": "2026-12-11",
+          "abstract": "Three-dimensional parcel packing is important for reducing logistics costs in cross-border warehouses. This study focuses on a packing setting with open-dimension parcels and limited information about upcoming items. Existing three-dimensional packing studies have rarely considered these two characteristics jointly. This study therefore formulates a semi-online three-dimensional open-dimension packing problem (SO3D-ODPP) that minimizes packaging material and delivery costs. To solve the SO3D-ODPP, a hierarchical multi-agent proximal policy optimization method (HMA-PPO) is developed. Three specialized agents sequentially perform item selection, parcel assignment, and placement. An empty maximal space heuristic is embedded in the placement stage to generate feasible placement candidates, thereby reducing the action space explored by the placement agent. Numerical experiments show that HMA-PPO achieves better performance than representative heuristic and reinforcement-learning methods. Specifically, it reduces total cost by at least 1.67% compared with all reinforcement learning baselines and by at least 19.24% compared with all heuristic baselines. Sensitivity analysis shows that increasing the preview window reduces total cost, with a 7.86% reduction from the smallest to the largest tested window. HMA-PPO also shows a greater advantage over the baselines as the order size increases.",
+          "url": "https://doi.org/10.3390/math14244600",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.3390/math14244600",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Semi-Online Open-Dimension Three-Dimensional Packing Problem in Cross-Border Warehouses: A Hierarchical Multi-Agent Reinforcement Learning Approach",
+            "method": "Three-dimensional parcel packing is important for reducing logistics costs in cross-border warehouses. This study focuses on a packing setting with open-dimension parcels and limited information about upcoming items. Existing three-dimensio",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Mapless Asynchronous Coordination of Heterogeneous Robot Teams via Multi-Agent Reinforcement Learning",
+          "authors": [
+            "Milad Farjadnasab",
+            "Shahin Sirouspour"
+          ],
+          "author_details": [
+            {
+              "name": "Milad Farjadnasab",
+              "affiliations": []
+            },
+            {
+              "name": "Shahin Sirouspour",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "cs.RO",
+            "cs.MA"
+          ],
+          "journal": null,
+          "published": "2026-12-10",
+          "abstract": "Deploying heterogeneous multi-agent systems in dynamic, unknown environments poses significant coordination challenges, particularly when global state information is unavailable and communication is intermittent. Traditional map-based and synchronous coordination methods are inherently fragile in these settings, often failing when moving obstacles corrupt occupancy grids or variable task execution times disrupt step-by-step planning. To bridge this gap, we introduce the Memory-augmented Asynchronous Class-based Multi-Agent Transformer (MACMAT) framework, a decentralized architecture for mapless, target-driven navigation of heterogeneous robotic teams via multi-agent reinforcement learning (MARL). To balance sample efficiency with specialized behavior, MACMAT uses a hybrid parameter-sharing paradigm, pairing a shared neural network backbone for state estimation with class-specific action heads for heterogeneous decision-making. Agents achieve asynchronous coordination by learning to select high-level, temporally extended macro-actions (egocentric navigational waypoints) that advance the team objective. Within this framework, we investigate two primary MARL strategies: decentralized training, where agents act as independent learners optimizing local policies, and centralized training, which uses a transformer-based graph attention network to integrate peer state estimates. We also evaluate different memory architectures--Continuous-Time, Discrete-Time, and Mixed-Memory Recurrent Neural Networks (RNNs)--for handling the variable temporal gaps inherent in asynchronous execution. Evaluated in simulated search and rescue missions with severe communication loss, localization failures, and dynamic obstacles, our framework demonstrates high task reliability, temporal efficiency, and zero-shot adaptability to novel environment scales and team compositions.",
+          "url": "https://arxiv.org/abs/2612.17761v1",
+          "arxiv_id": "2612.17761v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Mapless Asynchronous Coordination of Heterogeneous Robot Teams via Multi-Agent Reinforcement Learning",
+            "method": "Deploying heterogeneous multi-agent systems in dynamic, unknown environments poses significant coordination challenges, particularly when global state information is unavailable and communication is intermittent. Traditional map-based and s",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "A Structure-Aware Gradient Conflict Mitigation Framework for Parameter Sharing in Multi-Agent Reinforcement Learning",
+          "authors": [
+            "Qi Xiang",
+            "Mingsheng Fu",
+            "Liwei Huang",
+            "Naizhuo Zeng",
+            "Hong Qu"
+          ],
+          "author_details": [
+            {
+              "name": "Qi Xiang",
+              "affiliations": []
+            },
+            {
+              "name": "Mingsheng Fu",
+              "affiliations": []
+            },
+            {
+              "name": "Liwei Huang",
+              "affiliations": []
+            },
+            {
+              "name": "Naizhuo Zeng",
+              "affiliations": []
+            },
+            {
+              "name": "Hong Qu",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "cs.LG"
+          ],
+          "journal": null,
+          "published": "2026-12-09",
+          "abstract": "Parameter sharing (PS) is widely used in multi-agent reinforcement learning (MARL). However, PS couples different agent-wise optimization processes by forcing heterogeneous gradients to update the same parameters, which can induce conflicting optimization interference and suboptimal learning. In this paper, we analyze gradient conflicts in MARL and reveal key structural patterns: conflicts are localized across layers and tensors, conflict-prone regions dynamically change during training, and full-network aggregation can obscure fine-grained interference. Motivated by these observations, we propose AL-GCM-MARL, a general structure-aware gradient conflict mitigation framework that exploits conflict structures through adaptive layer localization and tensor-level conflict resolution. The framework is compatible with different conflict resolution operators, and applicable to both value-decomposition and policy-gradient MARL methods. Extensive experiments demonstrate that AL-GCM-MARL consistently improves cooperative performance across diverse MARL backbones, while preserving PS parameter efficiency without additional agent-specific parameters.",
+          "url": "https://arxiv.org/abs/2612.15094v1",
+          "arxiv_id": "2612.15094v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 1.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: A Structure-Aware Gradient Conflict Mitigation Framework for Parameter Sharing in Multi-Agent Reinforcement Learning",
+            "method": "Parameter sharing (PS) is widely used in multi-agent reinforcement learning (MARL). However, PS couples different agent-wise optimization processes by forcing heterogeneous gradients to update the same parameters, which can induce conflicti",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "multi-agent-ope",
+      "name": "Multi-Agent Off-Policy Evaluation",
+      "papers": []
+    },
+    {
+      "id": "causal-llm",
+      "name": "Causal Inference in Large Language Models",
+      "papers": [
+        {
+          "title": "Early-Stopped Teacher-Free Mid-Layer Auxiliary Targets in Causal Language Model Pretraining",
+          "authors": [
+            "Michael Wetzel"
+          ],
+          "author_details": [
+            {
+              "name": "Michael Wetzel",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "language model pretraining",
+            "pointwise mutual information",
+            "early stopping",
+            "next-token prediction",
+            "cosine loss",
+            "cross-entropy loss",
+            "training efficiency",
+            "covariance matching",
+            "zero-shot inference",
+            "effective rank"
+          ],
+          "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+          "published": "2026-12-11",
+          "abstract": "We train a mid-layer projector for the first 10% of next-token pretraining, using cosine loss against the mean of static positive pointwise mutual information embeddings for the next 16 tokens (PPMI-10%). At shutoff, training switches to compiled cross-entropy and drops the projector's optimizer state; the frozen projector is kept only for diagnostic probes. Inference omits the projector and incurs zero auxiliary cost. With a 123M-parameter decoder trained on 2.46B input positions, three pairs at a shared learning rate average 0.9792 versus 0.9852 bits per byte (bpb) (−5.92 × 10⁻³ bpb). Every PPMI-10% run beats its paired 110%-budget next-token cross-entropy baseline (Baseline). Direct brackets span 1.09×–1.20×. Interpolation gives 1.156× unamortized single-GPU speedup (13.5% less matched-loss time, +0.73% equal-budget overhead including codebook construction). At 33M parameters, five pairs at unequal learning rates (0.0014 versus 0.0020) yield 1.1436 versus 1.1467 bpb and 1.078× speedup. Covariance-matched random targets (Random-10%) recover roughly two-thirds of the observed 33M gain over Baseline. The same-rate gap is −1.13 × 10⁻³ bpb (95% interval [−2.74, +0.48] × 10⁻³ bpb). Against Baseline, sealed FineWeb-Edu and the respective 5M-token English C4 validation subsets improve at both scales. The PPMI-10% versus Baseline WikiText-103 comparisons and the primary 123M zero-shot macro-average remain unresolved. Mid-layer variance concentrates after shutoff, with little change in singular-value effective rank. The confirmation runs evaluate the combined recipe and leave the separate effects of shutoff and future-directed supervision open.",
+          "url": "https://doi.org/10.5281/zenodo.25093668",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.5281/zenodo.25093668",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 0.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Early-Stopped Teacher-Free Mid-Layer Auxiliary Targets in Causal Language Model Pretraining",
+            "method": "We train a mid-layer projector for the first 10% of next-token pretraining, using cosine loss against the mean of static positive pointwise mutual information embeddings for the next 16 tokens (PPMI-10%). At shutoff, training switches to co",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Language Denoising Objectives Extend the Value of Limited Data",
+          "authors": [
+            "Justin Lovelace",
+            "Christian Belardi",
+            "Srivatsa Kundurthy",
+            "Shriya Sudhakar",
+            "Kilian Q. Weinberger"
+          ],
+          "author_details": [
+            {
+              "name": "Justin Lovelace",
+              "affiliations": []
+            },
+            {
+              "name": "Christian Belardi",
+              "affiliations": []
+            },
+            {
+              "name": "Srivatsa Kundurthy",
+              "affiliations": []
+            },
+            {
+              "name": "Shriya Sudhakar",
+              "affiliations": []
+            },
+            {
+              "name": "Kilian Q. Weinberger",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "cs.CL"
+          ],
+          "journal": null,
+          "published": "2026-12-10",
+          "abstract": "Causal language modeling (CLM) became the dominant pretraining objective when high-quality training data was abundant relative to compute. Now that compute outpaces the supply of unique data, modern training recipes routinely repeat data, and under repetition CLM is prone to overfitting. In this work, we propose to supplement CLM with denoising objectives, such as span masking, which resample corruptions on every pass to resist overfitting. Through a scaling study across model sizes, unique data budgets, and repetition counts, we show that supplementing CLM with denoising objectives reduces overfitting by nearly half at a negligible cost in single-epoch training. Models can therefore train for more epochs on the same data and reach lower loss than with CLM alone. These gains carry over to downstream math reasoning when a small domain corpus is repeated during pretraining or midtraining. Supplementing CLM with denoising is a drop-in change that extends the value of limited data.",
+          "url": "https://arxiv.org/abs/2612.16107v1",
+          "arxiv_id": "2612.16107v1",
+          "doi": null,
+          "sources": [
+            "arXiv"
+          ],
+          "cited_by_count": 0,
+          "score": 0.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Language Denoising Objectives Extend the Value of Limited Data",
+            "method": "Causal language modeling (CLM) became the dominant pretraining objective when high-quality training data was abundant relative to compute. Now that compute outpaces the supply of unique data, modern training recipes routinely repeat data, a",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        },
+        {
+          "title": "Selective Future Attention for Training Strictly Causal Language Models: A Privileged Teacher-Student Framework",
+          "authors": [
+            "Abhinaav Prem"
+          ],
+          "author_details": [
+            {
+              "name": "Abhinaav Prem",
+              "affiliations": []
+            }
+          ],
+          "keywords": [
+            "teacher-student models",
+            "autoregressive language models",
+            "knowledge distillation",
+            "inference efficiency",
+            "language model training"
+          ],
+          "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+          "published": "2026-12-10",
+          "abstract": "This working paper introduces Selective Future Attention, a teacher-student framework designed to improve the training of strictly causal (autoregressive) language models. While causal attention masks are necessary for inference, they discard valuable future context available during training. This framework bridges that gap by allowing a teacher network to attend to a carefully selected subset of future tokens, while the student network remains strictly causal. After training, the teacher is discarded, leaving a standard, efficient causal model with unchanged inference costs. Current Status & Disclaimer: This manuscript is a pre-empirical working paper. It presents the theoretical foundation, mathematical formalization, and experimental protocol. Full-scale empirical validation is currently ongoing, with a pilot implementation under active development.",
+          "url": "https://doi.org/10.5281/zenodo.25055726",
+          "arxiv_id": null,
+          "doi": "https://doi.org/10.5281/zenodo.25055726",
+          "sources": [
+            "OpenAlex"
+          ],
+          "cited_by_count": 0,
+          "score": 0.0,
+          "featured": false,
+          "summary": {
+            "question": "This paper examines: Selective Future Attention for Training Strictly Causal Language Models: A Privileged Teacher-Student Framework",
+            "method": "This working paper introduces Selective Future Attention, a teacher-student framework designed to improve the training of strictly causal (autoregressive) language models. While causal attention masks are necessary for inference, they disca",
+            "contribution": "Check the full paper for its identification assumptions, setting, and empirical details.",
+            "caveat": "This is a conservative fallback generated from the title and source abstract.",
+            "why_read": "It matches one of the configured research topics and is worth triaging this week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "causal-text",
+      "name": "Causal Inference in Text Analysis",
+      "papers": []
+    }
+  ]
+}
